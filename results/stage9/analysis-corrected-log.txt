@@ -1,0 +1,4 @@
+analysis started 2026-11-28T08:19:29+02:00
+hypotheses: 468 rows
+wrote 19 tables to results\stage9\analysis
+analysis ended 2026-11-28T17:04:03+02:00 (exit 0)

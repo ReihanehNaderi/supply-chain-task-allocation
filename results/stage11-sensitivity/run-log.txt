@@ -1,0 +1,136 @@
+﻿sensitivity runs started 2026-12-02T14:38:25 with python 3.12.10
+--- layer posthoc-C-reviewer started 2026-12-02T14:38:25
+== posthoc-C-reviewer
+phase 1: 6 planning jobs on 6 workers
+phase 2: 5400 replications in 18 groups on 6 workers
+simulation 97/5400 replications; 1.1 min
+simulation 201/5400 replications; 2.1 min
+simulation 313/5400 replications; 3.1 min
+simulation 538/5400 replications; 4.1 min
+simulation 752/5400 replications; 5.1 min
+simulation 931/5400 replications; 6.1 min
+simulation 1038/5400 replications; 7.1 min
+simulation 1146/5400 replications; 8.2 min
+simulation 1318/5400 replications; 9.2 min
+simulation 1529/5400 replications; 10.2 min
+simulation 1673/5400 replications; 11.2 min
+simulation 1807/5400 replications; 12.2 min
+simulation 1880/5400 replications; 13.2 min
+simulation 1953/5400 replications; 14.3 min
+simulation 2031/5400 replications; 15.3 min
+simulation 2114/5400 replications; 16.3 min
+simulation 2273/5400 replications; 17.3 min
+simulation 2430/5400 replications; 18.3 min
+simulation 2584/5400 replications; 19.3 min
+simulation 2718/5400 replications; 20.3 min
+simulation 2793/5400 replications; 21.3 min
+simulation 2868/5400 replications; 22.3 min
+simulation 2944/5400 replications; 23.3 min
+simulation 3042/5400 replications; 24.3 min
+simulation 3197/5400 replications; 25.3 min
+simulation 3350/5400 replications; 26.3 min
+simulation 3499/5400 replications; 27.4 min
+simulation 3619/5400 replications; 28.4 min
+simulation 3685/5400 replications; 29.4 min
+simulation 3751/5400 replications; 30.4 min
+simulation 3817/5400 replications; 31.5 min
+simulation 3883/5400 replications; 32.5 min
+simulation 3991/5400 replications; 33.5 min
+simulation 4111/5400 replications; 34.5 min
+simulation 4220/5400 replications; 35.5 min
+simulation 4340/5400 replications; 36.5 min
+simulation 4458/5400 replications; 37.5 min
+simulation 4543/5400 replications; 38.5 min
+simulation 4614/5400 replications; 39.6 min
+simulation 4685/5400 replications; 40.6 min
+simulation 4756/5400 replications; 41.6 min
+simulation 4845/5400 replications; 42.6 min
+simulation 4967/5400 replications; 43.6 min
+simulation 5092/5400 replications; 44.6 min
+simulation 5214/5400 replications; 45.6 min
+simulation 5336/5400 replications; 46.6 min
+done: {'cells': 6, 'plan_jobs': 6, 'planning_failures': {}, 'replications': 5400, 'seconds_plan': 5.3, 'seconds_sim': 2824.0, 'retried': 0, 'crashed': 0}
+--- layer posthoc-C-reviewer ended 2026-12-02T15:25:35 (exit 0)
+--- layer posthoc-D-tail started 2026-12-02T15:25:35
+== posthoc-D-tail
+phase 1: 18 planning jobs on 6 workers
+phase 2: 10800 replications in 36 groups on 6 workers
+simulation 142/10800 replications; 1.4 min
+simulation 287/10800 replications; 2.4 min
+simulation 434/10800 replications; 3.4 min
+simulation 578/10800 replications; 4.4 min
+simulation 731/10800 replications; 5.4 min
+simulation 887/10800 replications; 6.4 min
+simulation 1035/10800 replications; 7.4 min
+simulation 1180/10800 replications; 8.4 min
+simulation 1346/10800 replications; 9.4 min
+simulation 1517/10800 replications; 10.4 min
+simulation 1672/10800 replications; 11.4 min
+simulation 1830/10800 replications; 12.4 min
+simulation 2010/10800 replications; 13.4 min
+simulation 2183/10800 replications; 14.4 min
+simulation 2347/10800 replications; 15.5 min
+simulation 2508/10800 replications; 16.5 min
+simulation 2664/10800 replications; 17.5 min
+simulation 2814/10800 replications; 18.5 min
+simulation 2948/10800 replications; 19.5 min
+simulation 3093/10800 replications; 20.5 min
+simulation 3249/10800 replications; 21.5 min
+simulation 3399/10800 replications; 22.5 min
+simulation 3548/10800 replications; 23.5 min
+simulation 3694/10800 replications; 24.5 min
+simulation 3838/10800 replications; 25.5 min
+simulation 3981/10800 replications; 26.5 min
+simulation 4125/10800 replications; 27.5 min
+simulation 4270/10800 replications; 28.5 min
+simulation 4421/10800 replications; 29.5 min
+simulation 4566/10800 replications; 30.5 min
+simulation 4714/10800 replications; 31.6 min
+simulation 4869/10800 replications; 32.6 min
+simulation 5036/10800 replications; 33.6 min
+simulation 5195/10800 replications; 34.6 min
+simulation 5355/10800 replications; 35.6 min
+simulation 5528/10800 replications; 36.6 min
+simulation 5709/10800 replications; 37.6 min
+simulation 5873/10800 replications; 38.6 min
+simulation 6035/10800 replications; 39.6 min
+simulation 6194/10800 replications; 40.6 min
+simulation 6351/10800 replications; 41.6 min
+simulation 6506/10800 replications; 42.6 min
+simulation 6664/10800 replications; 43.6 min
+simulation 6824/10800 replications; 44.6 min
+simulation 6981/10800 replications; 45.6 min
+simulation 7139/10800 replications; 46.7 min
+simulation 7277/10800 replications; 47.7 min
+simulation 7404/10800 replications; 48.7 min
+simulation 7531/10800 replications; 49.7 min
+simulation 7659/10800 replications; 50.7 min
+simulation 7784/10800 replications; 51.7 min
+simulation 7909/10800 replications; 52.7 min
+simulation 8034/10800 replications; 53.7 min
+simulation 8161/10800 replications; 54.7 min
+simulation 8284/10800 replications; 55.7 min
+simulation 8410/10800 replications; 56.7 min
+simulation 8539/10800 replications; 57.7 min
+simulation 8668/10800 replications; 58.8 min
+simulation 8798/10800 replications; 59.8 min
+simulation 8927/10800 replications; 60.8 min
+simulation 9058/10800 replications; 61.8 min
+simulation 9190/10800 replications; 62.8 min
+simulation 9320/10800 replications; 63.8 min
+simulation 9451/10800 replications; 64.8 min
+simulation 9579/10800 replications; 65.8 min
+simulation 9708/10800 replications; 66.8 min
+simulation 9838/10800 replications; 67.8 min
+simulation 9968/10800 replications; 68.8 min
+simulation 10092/10800 replications; 69.8 min
+simulation 10217/10800 replications; 70.8 min
+simulation 10346/10800 replications; 71.9 min
+simulation 10476/10800 replications; 72.9 min
+simulation 10600/10800 replications; 73.9 min
+simulation 10724/10800 replications; 74.9 min
+done: {'cells': 18, 'plan_jobs': 18, 'planning_failures': {}, 'replications': 10800, 'seconds_plan': 20.9, 'seconds_sim': 4509.6, 'retried': 0, 'crashed': 0}
+--- layer posthoc-D-tail ended 2026-12-02T16:41:07 (exit 0)
+--- analysis started 2026-12-02T16:41:07
+groups 108, paired 108, criteria 108, modes 54, modes_tasks 1890, vs_layer_a 60
+sensitivity runs finished 2026-12-02T16:55:41 (exit 0)

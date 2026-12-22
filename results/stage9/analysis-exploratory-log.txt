@@ -1,0 +1,4 @@
+e1_h1_sides: 108 rows
+e2_plans: 42 rows
+e2_truth: 90 rows
+wrote 3 exploratory tables and the manifest to results\stage9\analysis-exploratory

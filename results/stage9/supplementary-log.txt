@@ -1,0 +1,7 @@
+supplementary started 2026-11-27T20:37:53+02:00
+extra_milp: 504 rows
+extra_rq: 1638 rows
+extra_ops: 1260 rows
+extra_h2: 1152 rows
+wrote 4 tables and the manifest to results\stage9\analysis-extra
+supplementary ended 2026-11-27T20:38:45+02:00 (exit 0)

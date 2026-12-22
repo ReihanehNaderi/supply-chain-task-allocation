@@ -1,0 +1,2919 @@
+# The numbers of the article and its online supplement: where each is read from the result tables or data
+# files of this package. scripts/article_numbers.py resolves them into results/article-numbers.yml and .csv.
+numbers:
+  ci_level:
+    literal: '95'
+    source: 'pre-specified: 95% BCa intervals (src/experiments/stats.py, LEVEL)'
+  rope_pct:
+    literal: '1'
+    source: pre-specified region of practical equivalence, ±1% of J(P6) (src/experiments/analysis.py; online supplement S4.7)
+  axis_linear_pct:
+    literal: '2'
+    source: figure axis, linear within ±2% and logarithmic beyond (scripts/figures.py)
+  alpha:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: alpha
+    column: base
+    digits: 2
+  lambda:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: lambda
+    column: base
+    digits: 0
+  sim_overtime_days:
+    file: data/raw/stage8-assumptions.csv
+    where:
+      id: S18
+    column: base
+    digits: 0
+  sim_load_window:
+    file: data/raw/stage8-assumptions.csv
+    where:
+      id: S21
+    column: base
+    digits: 0
+  sim_warmup:
+    file: data/raw/stage8-assumptions.csv
+    where:
+      id: S03
+    column: base
+    digits: 0
+  sim_measured:
+    file: data/raw/stage8-assumptions.csv
+    where:
+      id: S04
+    column: base
+    digits: 0
+  sim_event_month:
+    file: data/raw/stage8-assumptions.csv
+    where:
+      id: S36
+    column: base
+    digits: 0
+  sim_shock_pct:
+    file: data/raw/stage8-assumptions.csv
+    where:
+      id: S33
+    column: base
+    scale: 100
+    digits: 0
+  sim_event_months:
+    file: data/raw/stage8-assumptions.csv
+    where:
+      id: S34
+    column: base
+    digits: 0
+  sim_drift:
+    file: data/raw/stage8-assumptions.csv
+    where:
+      id: S31
+    column: base
+    digits: 1
+  sim_drift_months:
+    file: data/raw/stage8-assumptions.csv
+    where:
+      id: S32
+    column: base
+    digits: 0
+  sim_shortage_pct:
+    file: data/raw/stage8-assumptions.csv
+    where:
+      id: S35
+    column: base
+    scale: 100
+    digits: 0
+  sim_mser_synth:
+    file: results/stage8-validation.csv
+    where:
+      test: warmup
+      statistic: largest_truncation_days
+    column: value
+    digits: 0
+  sim_mser_limit:
+    file: results/stage8-validation.csv
+    where:
+      test: warmup
+      statistic: largest_truncation_days
+    column: bound
+    digits: 0
+  sim_mser_calib:
+    file: results/stage9/warmup-check.csv
+    where: {}
+    column: truncation_days
+    agg: max
+    digits: 0
+  plan_q:
+    literal: 1,000
+    source: planning scenarios per plan (data/calibrated_params/stage6-parameters.csv, q_scenarios)
+  eval_q:
+    literal: 10,000
+    source: evaluation scenarios of the model-evaluated J (src/experiments/plans.py, eval_q)
+  milp_gap:
+    literal: 10⁻⁶
+    source: relative MILP gap (src/allocation/milp.py, gap)
+  highs_version:
+    literal: 1.12.0
+    source: HiGHS version recorded in every cell row (results/stage9/cells-*.csv, column highs)
+  lhs_points:
+    literal: '128'
+    source: Layer C design (data/experiments/stage9-layer-c-design.csv)
+  lhs_spool_lo:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: s_pool
+    column: low
+    digits: 2
+  lhs_spool_hi:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: s_pool
+    column: high
+    digits: 2
+  lhs_pscale_lo:
+    literal: '0.5'
+    source: Layer C design (data/experiments/stage9-layer-c-design.csv)
+  lhs_pscale_hi:
+    literal: '1.75'
+    source: Layer C design (data/experiments/stage9-layer-c-design.csv)
+  lhs_rhod_lo:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: rho_D
+    column: low
+    digits: 0
+  lhs_rhod_hi:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: rho_D
+    column: high
+    digits: 3
+  lhs_beta0_lo:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: beta0
+    column: low
+    digits: 0
+  lhs_beta0_hi:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: beta0
+    column: high
+    digits: 3
+  lhs_mindist:
+    literal: '0.196'
+    source: Layer C design, header (data/experiments/stage9-layer-c-design.csv)
+  lhs_cd:
+    literal: '0.000817'
+    source: Layer C design, header (data/experiments/stage9-layer-c-design.csv)
+  grid_levels:
+    literal: '5'
+    source: phase grids of five by five levels (src/experiments/design.py)
+  boot_B:
+    literal: 10,000
+    source: bootstrap resamples (src/experiments/stats.py, B_REPORT)
+  holm_level:
+    literal: '0.025'
+    source: one-sided family-wise level of Holm's procedure (src/experiments/stats.py, HOLM_ALPHA)
+  pilot_R0:
+    file: results/stage9/seed-rule.json
+    key: R_A.R0.0
+    digits: 0
+  seed_R_min:
+    literal: '30'
+    source: the seed rule (results/stage9/seed-rule.json)
+  seed_R_cap:
+    literal: '300'
+    source: the seed rule (results/stage9/seed-rule.json)
+  seed_hw_ab:
+    literal: '0.5'
+    source: the seed rule (results/stage9/seed-rule.json)
+  seed_hw_c:
+    literal: '1'
+    source: the seed rule (results/stage9/seed-rule.json)
+  R_A:
+    file: results/stage9/seed-rule.json
+    key: R_A.R
+    digits: 0
+  R_C:
+    file: results/stage9/seed-rule.json
+    key: R_C.R
+    digits: 0
+  v2_pct:
+    literal: '0.4'
+    source: verification check V2 (online supplement S4.8; tests/test_sim_chain.py)
+  v8_tail_lo:
+    file: results/stage8-validation.csv
+    where:
+      test: V8
+      item: round0
+      statistic: bias_cvar_loss
+    where_in:
+      instance:
+      - calibrated-opus
+      - calibrated-gemini
+      - calibrated-luna
+    column: value
+    agg: min
+    scale: 100
+    digits: 1
+  v8_tail_hi:
+    file: results/stage8-validation.csv
+    where:
+      test: V8
+      item: round0
+      statistic: bias_cvar_loss
+    where_in:
+      instance:
+      - calibrated-opus
+      - calibrated-gemini
+      - calibrated-luna
+    column: value
+    agg: max
+    scale: 100
+    digits: 1
+  n_tasks:
+    file: data/raw/task-catalogue.csv
+    where: {}
+    agg: count
+    digits: 0
+  n_links:
+    file: data/raw/propagation-links.csv
+    where: {}
+    agg: count
+    digits: 0
+  n_links_assumed:
+    file: data/raw/propagation-links.csv
+    where:
+      basis: assumption
+    agg: count
+    digits: 0
+  arm_opus:
+    literal: Claude Opus 5.5
+    source: measured model (results/experiment_logs/20261114T102748-main-meta.json)
+  arm_gemini:
+    literal: Gemini 3.8 Flash
+    source: measured model (results/experiment_logs/20261114T102748-main-meta.json)
+  arm_luna:
+    literal: GPT-6 Luna
+    source: measured model (results/experiment_logs/20261114T102748-main-meta.json)
+  jev_name:
+    literal: Jev 1.13
+    source: measured decision engine (results/experiment_logs/20261114T102748-main-meta.json)
+  cutoff_date:
+    literal: 1 July 2026
+    source: customs decisions issued after this date form the post-cutoff set (data/instances/A1.jsonl; online supplement
+      S3.1)
+  main_date:
+    literal: 14 November 2026
+    source: date of the main measurement run (results/experiment_logs/20261114T102748-main-meta.json)
+  n_calls:
+    literal: 27,229
+    source: scored single calls of the main run (results/experiment_logs/20261114T102748-main-scored.jsonl)
+  n_episodes:
+    literal: 1,200
+    source: agent episodes of the main run (results/experiment_logs/20261114T102748-main-agents.jsonl)
+  n_main:
+    literal: '300'
+    source: instances per main variant and arm (data/instances/)
+  n_sec_lo:
+    literal: '150'
+    source: instances per secondary variant (data/instances/)
+  n_sec_hi:
+    literal: '200'
+    source: instances per secondary variant (data/instances/)
+  a1_post_n:
+    literal: 1,000
+    source: post-cutoff customs decisions (data/instances/A1.jsonl)
+  a1_contam_n:
+    file: data/calibrated_params/stage5-error-rates.csv
+    where:
+      arm: anthropic/claude-opus-5.5@anthropic
+      archetype: A1
+      variant: contamination
+    column: n
+    digits: 0
+  ea1_opus:
+    file: data/calibrated_params/stage5-error-rates.csv
+    where:
+      arm: anthropic/claude-opus-5.5@anthropic
+      archetype: A1
+      variant: post_cutoff
+    column: error_rate
+    digits: 3
+  auc_opus:
+    file: data/calibrated_params/stage5-error-rates.csv
+    where:
+      arm: anthropic/claude-opus-5.5@anthropic
+      archetype: A1
+      variant: post_cutoff
+    column: auroc
+    digits: 3
+  ez_opus:
+    file: data/calibrated_params/stage6-task-parameters.csv
+    where:
+      param: eAI
+      arm: anthropic/claude-opus-5.5@anthropic
+      base: '0'
+    agg: count
+    digits: 0
+  ea1_gemini:
+    file: data/calibrated_params/stage5-error-rates.csv
+    where:
+      arm: google/gemini-3.8-flash@google-ai-studio
+      archetype: A1
+      variant: post_cutoff
+    column: error_rate
+    digits: 3
+  auc_gemini:
+    file: data/calibrated_params/stage5-error-rates.csv
+    where:
+      arm: google/gemini-3.8-flash@google-ai-studio
+      archetype: A1
+      variant: post_cutoff
+    column: auroc
+    digits: 3
+  ez_gemini:
+    file: data/calibrated_params/stage6-task-parameters.csv
+    where:
+      param: eAI
+      arm: google/gemini-3.8-flash@google-ai-studio
+      base: '0'
+    agg: count
+    digits: 0
+  ea1_luna:
+    file: data/calibrated_params/stage5-error-rates.csv
+    where:
+      arm: openai/gpt-6-luna@openai
+      archetype: A1
+      variant: post_cutoff
+    column: error_rate
+    digits: 3
+  auc_luna:
+    file: data/calibrated_params/stage5-error-rates.csv
+    where:
+      arm: openai/gpt-6-luna@openai
+      archetype: A1
+      variant: post_cutoff
+    column: auroc
+    digits: 3
+  ez_luna:
+    file: data/calibrated_params/stage6-task-parameters.csv
+    where:
+      param: eAI
+      arm: openai/gpt-6-luna@openai
+      base: '0'
+    agg: count
+    digits: 0
+  ea1c_lo:
+    file: data/calibrated_params/stage5-error-rates.csv
+    where:
+      archetype: A1
+      variant: contamination
+    where_in:
+      arm:
+      - anthropic/claude-opus-5.5@anthropic
+      - google/gemini-3.8-flash@google-ai-studio
+      - openai/gpt-6-luna@openai
+    column: error_rate
+    agg: min
+    digits: 2
+  ea1c_hi:
+    file: data/calibrated_params/stage5-error-rates.csv
+    where:
+      archetype: A1
+      variant: contamination
+    where_in:
+      arm:
+      - anthropic/claude-opus-5.5@anthropic
+      - google/gemini-3.8-flash@google-ai-studio
+      - openai/gpt-6-luna@openai
+    column: error_rate
+    agg: max
+    digits: 2
+  erule_max:
+    file: data/calibrated_params/stage5-error-rates.csv
+    where: {}
+    where_in:
+      arm:
+      - anthropic/claude-opus-5.5@anthropic
+      - google/gemini-3.8-flash@google-ai-studio
+      - openai/gpt-6-luna@openai
+      archetype:
+      - A3
+      - A4
+      - A5
+      - A6
+      - A7
+      - A8
+    column: error_rate
+    agg: max
+    digits: 3
+  auc_lo:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: A
+      scope: A3 domestic
+      arm: anthropic/claude-opus-5.5@anthropic
+    column: low
+    digits: 2
+  m4_episodes:
+    file: data/calibrated_params/stage5-m4.csv
+    where:
+      arm: anthropic/claude-opus-5.5@anthropic
+      archetype: A3
+    column: episodes
+    digits: 0
+  kappa_lo:
+    file: data/calibrated_params/stage5-m4.csv
+    where: {}
+    column: kappa_cost_ratio
+    agg: min
+    digits: 2
+  kappa_hi:
+    file: data/calibrated_params/stage5-m4.csv
+    where: {}
+    column: kappa_cost_ratio
+    agg: max
+    digits: 2
+  ea_luna:
+    file: data/calibrated_params/stage5-m4.csv
+    where:
+      arm: openai/gpt-6-luna@openai
+      archetype: A5
+    column: e_A
+    digits: 3
+  ea_hi:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: eA
+      scope: A3 (measured)
+      arm: anthropic/claude-opus-5.5@anthropic
+    column: high
+    digits: 3
+  pi_lo:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: pi
+      scope: A3 (measured)
+      arm: anthropic/claude-opus-5.5@anthropic
+    column: low
+    digits: 3
+  phi_lo:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: phi_within_A1
+    column: base
+    agg: min
+    digits: 2
+  phi_hi:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: phi_within_A1
+    column: base
+    agg: max
+    digits: 2
+  rhoD_base:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: rho_D
+    column: base
+    digits: 3
+  rhoD_hi:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: rho_D
+    column: high
+    digits: 3
+  rhoS_base:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: rho_S
+    column: base
+    digits: 3
+  rhoS_hi:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: rho_S
+    column: high
+    digits: 3
+  n_threads:
+    file: data/calibrated_params/stage5-threads.csv
+    where:
+      arm: anthropic/claude-opus-5.5@anthropic
+    column: threads
+    digits: 0
+  thr_lo:
+    file: data/calibrated_params/stage5-threads.csv
+    where: {}
+    column: mean_pairwise_correlation
+    agg: min
+    digits: 2
+  thr_hi:
+    file: data/calibrated_params/stage5-threads.csv
+    where: {}
+    column: mean_pairwise_correlation
+    agg: max
+    digits: 2
+  stale_lo:
+    file: data/calibrated_params/stage5-staleness.csv
+    where:
+      condition: none
+    where_in:
+      arm:
+      - anthropic/claude-opus-5.5@anthropic
+      - google/gemini-3.8-flash@google-ai-studio
+      - openai/gpt-6-luna@openai
+    column: stale_share
+    agg: min
+    digits: 2
+  stale_hi:
+    file: data/calibrated_params/stage5-staleness.csv
+    where:
+      condition: none
+    where_in:
+      arm:
+      - anthropic/claude-opus-5.5@anthropic
+      - google/gemini-3.8-flash@google-ai-studio
+      - openai/gpt-6-luna@openai
+    column: stale_share
+    agg: max
+    digits: 2
+  upd_lo:
+    file: data/calibrated_params/stage5-staleness.csv
+    where: {}
+    where_in:
+      arm:
+      - anthropic/claude-opus-5.5@anthropic
+      - google/gemini-3.8-flash@google-ai-studio
+      - openai/gpt-6-luna@openai
+      condition:
+      - partial
+      - full
+    column: new_rule_share
+    agg: min
+    digits: 2
+  upd_hi:
+    file: data/calibrated_params/stage5-staleness.csv
+    where: {}
+    where_in:
+      arm:
+      - anthropic/claude-opus-5.5@anthropic
+      - google/gemini-3.8-flash@google-ai-studio
+      - openai/gpt-6-luna@openai
+      condition:
+      - partial
+      - full
+    column: new_rule_share
+    agg: max
+    digits: 2
+  rep_n:
+    file: data/calibrated_params/stage5-consistency.csv
+    where:
+      arm: anthropic/claude-opus-5.5@anthropic
+    column: instances_repeated
+    thousands: true
+    digits: 0
+  rep_lo:
+    file: data/calibrated_params/stage5-consistency.csv
+    where: {}
+    where_in:
+      arm:
+      - anthropic/claude-opus-5.5@anthropic
+      - google/gemini-3.8-flash@google-ai-studio
+      - openai/gpt-6-luna@openai
+    column: identical_correctness_share
+    agg: min
+    digits: 2
+  rep_hi:
+    file: data/calibrated_params/stage5-consistency.csv
+    where: {}
+    where_in:
+      arm:
+      - anthropic/claude-opus-5.5@anthropic
+      - google/gemini-3.8-flash@google-ai-studio
+      - openai/gpt-6-luna@openai
+    column: identical_correctness_share
+    agg: max
+    digits: 2
+  eh_class:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: eH
+      scope: classification
+    column: base
+    digits: 3
+  eh_hi:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: eH
+      scope_type: decision_type
+    column: base
+    agg: max
+    digits: 2
+  hr_ratio:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: hR_ratio
+    column: base
+    digits: 2
+  beta0:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: beta0
+    column: base
+    digits: 3
+  beta0_lo:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: beta0
+    column: low
+    digits: 0
+  beta0_hi:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: beta0
+    column: high
+    digits: 3
+  s:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: s
+    column: base
+    digits: 2
+  s_lo:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: s
+    column: low
+    digits: 0
+  s_hi:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: s
+    column: high
+    digits: 2
+  m:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: m
+    column: base
+    digits: 2
+  m_lo:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: m
+    column: low
+    digits: 0
+  m_hi:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: m
+    column: high
+    digits: 2
+  rho0:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: rho0
+    column: base
+    digits: 1
+  rho0_lo:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: rho0
+    column: low
+    digits: 1
+  rho0_hi:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: rho0
+    column: high
+    digits: 1
+  bmax:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: beta_max
+    column: base
+    digits: 2
+  bmax_lo:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: beta_max
+    column: low
+    digits: 2
+  bmax_hi:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: beta_max
+    column: high
+    digits: 2
+  spool:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: s_pool
+    column: base
+    digits: 2
+  spool_lo:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: s_pool
+    column: low
+    digits: 2
+  spool_hi:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: s_pool
+    column: high
+    digits: 2
+  wage:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: w
+    column: base
+    digits: 0
+  wage_lo:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: w
+    column: low
+    digits: 0
+  wage_hi:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: w
+    column: high
+    digits: 0
+  r0_v1:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: r0_robustness
+    column: base
+    digits: 2
+  o_v1:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: o_robustness
+    column: base
+    digits: 3
+  cai_lo:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: cAI
+    where_in:
+      arm:
+      - anthropic/claude-opus-5.5@anthropic
+      - google/gemini-3.8-flash@google-ai-studio
+      - openai/gpt-6-luna@openai
+    column: base
+    agg: min
+    digits: 4
+  cai_hi:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: cAI
+    where_in:
+      arm:
+      - anthropic/claude-opus-5.5@anthropic
+      - google/gemini-3.8-flash@google-ai-studio
+      - openai/gpt-6-luna@openai
+    column: base
+    agg: max
+    digits: 3
+  L1:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: L_i
+      scope: L1
+    column: base
+    digits: 0
+  L4:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: L_i
+      scope: L4
+    column: base
+    thousands: true
+    digits: 0
+  rhomax:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: rho_max
+    column: base
+    digits: 0
+  chi_window:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: chi_window
+    column: base
+    digits: 3
+  nu:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: rule_volatility
+    column: base
+    digits: 4
+  chi_window_lo:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: chi_window
+    column: low
+    digits: 3
+  nu_lo:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: rule_volatility
+    column: low
+    digits: 4
+  chi_window_hi:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: chi_window
+    column: high
+    digits: 3
+  nu_hi:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: rule_volatility
+    column: high
+    digits: 4
+  chi_class:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: chi_event
+      scope: classification rules
+    column: base
+    digits: 2
+  chi_other:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: chi_event
+      scope: non-customs rules
+    column: base
+    digits: 1
+  tau1:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: tau_rules
+    column: base
+    digits: 0
+  tau_hi:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: tau_rules
+    column: high
+    digits: 0
+  tau0:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: tau_0
+    column: base
+    digits: 1
+  gamma:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: gamma
+    column: base
+    digits: 1
+  eta:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      param: eta
+    column: base
+    digits: 2
+  n_measured:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      provenance: measured
+    agg: count
+    digits: 0
+  n_sourced:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      provenance: sourced
+    agg: count
+    digits: 0
+  n_sourced_assumed:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      provenance: sourced+assumption
+    agg: count
+    digits: 0
+  n_assumed:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      provenance: assumption
+    agg: count
+    digits: 0
+  n_stage4:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      provenance: assumption (Stage 4)
+    agg: count
+    digits: 0
+  n_design:
+    file: data/calibrated_params/stage6-parameters.csv
+    where:
+      provenance: design
+    agg: count
+    digits: 0
+  n_rows:
+    file: data/calibrated_params/stage6-parameters.csv
+    where: {}
+    agg: count
+    digits: 0
+  gC_hw_max:
+    literal: '0.69'
+    source: achieved precision of the Layer C intervals of G (results/stage9/analysis/paired.csv)
+  milp_gap_lo:
+    table: analysis-extra/extra_milp
+    where: {}
+    where_in:
+      policy:
+      - P6
+      - P6-n
+      - P7
+      - P7-d
+      - P7-p
+      - P8
+      - P8-c
+    column: rel_gap
+    agg: max
+    scale: 100
+    digits: 0
+    abs: true
+  milp_gap_hi:
+    table: analysis-extra/extra_milp
+    where: {}
+    where_in:
+      policy:
+      - P6
+      - P6-n
+      - P7
+      - P7-d
+      - P7-p
+      - P8
+      - P8-c
+    column: rel_gap
+    agg: min
+    scale: 100
+    digits: 0
+    abs: true
+  milp_rule_lo:
+    table: analysis-extra/extra_milp
+    where: {}
+    where_in:
+      policy:
+      - P1
+      - P2
+      - P3
+      - P4
+      - P5
+      - P5-r
+      - P-Mahala
+    column: rel_gap
+    agg: min
+    scale: 100
+    digits: 0
+  milp_rule_hi:
+    table: analysis-extra/extra_milp
+    where: {}
+    where_in:
+      policy:
+      - P1
+      - P2
+      - P3
+      - P4
+      - P5
+      - P5-r
+      - P-Mahala
+    column: rel_gap
+    agg: max
+    scale: 100
+    digits: 0
+  trunc_lo:
+    table: analysis-extra/extra_ops
+    where:
+      measure: truncation_share
+      scenario: baseline
+      echelon: all
+    column: estimate
+    agg: min
+    scale: 100
+    digits: 1
+  trunc_hi:
+    table: analysis-extra/extra_ops
+    where:
+      measure: truncation_share
+      scenario: baseline
+      echelon: all
+    column: estimate
+    agg: max
+    scale: 100
+    digits: 1
+  bd_points:
+    table: analysis/boundary
+    where:
+      variant: main
+      arm: opus
+      basis: base
+    column: points_lowest_decile
+    digits: 0
+  bd_G_lo:
+    table: analysis/boundary
+    where: {}
+    column: G_lowest_decile
+    agg: min
+    scale: 100
+    digits: 2
+  bd_G_hi:
+    table: analysis/boundary
+    where: {}
+    column: G_lowest_decile
+    agg: max
+    scale: 100
+    digits: 2
+  h4_max:
+    table: analysis/h4
+    where: {}
+    column: estimate
+    agg: max
+    scale: 100
+    digits: 2
+  mm_m4_lo:
+    table: analysis/modemap
+    where:
+      policy: P8
+      variant: measured
+      mode: M4
+    where_in:
+      arm:
+      - opus
+      - gemini
+      a:
+      - '0.25'
+      - '0.5'
+      - '0.75'
+      - '1.0'
+      - '1.5'
+      - '2.0'
+      - '3.0'
+      - '4.0'
+    agg: count
+    group:
+    - arm
+    - s_pool
+    - a
+    outer: min
+    digits: 0
+  mm_m4_hi:
+    table: analysis/modemap
+    where:
+      policy: P8
+      variant: measured
+      mode: M4
+    where_in:
+      arm:
+      - opus
+      - gemini
+      a:
+      - '0.25'
+      - '0.5'
+      - '0.75'
+      - '1.0'
+      - '1.5'
+      - '2.0'
+      - '3.0'
+      - '4.0'
+    agg: count
+    group:
+    - arm
+    - s_pool
+    - a
+    outer: max
+    digits: 0
+  mm_lift_m4_hi:
+    table: analysis/modemap
+    where:
+      policy: P8
+      variant: lifted
+      mode: M4
+    where_in:
+      a:
+      - '0.25'
+      - '0.5'
+      - '0.75'
+      - '1.0'
+      - '1.5'
+      - '2.0'
+      - '3.0'
+      - '4.0'
+    agg: count
+    group:
+    - arm
+    - s_pool
+    - a
+    outer: max
+    digits: 0
+  mm_lift_m1_lo:
+    table: analysis/modemap
+    where:
+      policy: P8
+      variant: lifted
+      mode: M1
+    where_in:
+      a:
+      - '0.25'
+      - '0.5'
+      - '0.75'
+      - '1.0'
+      - '1.5'
+      - '2.0'
+      - '3.0'
+      - '4.0'
+    agg: count
+    group:
+    - arm
+    - s_pool
+    - a
+    outer: min
+    digits: 0
+  mm_lift_m1_hi:
+    table: analysis/modemap
+    where:
+      policy: P8
+      variant: lifted
+      mode: M1
+    where_in:
+      a:
+      - '0.25'
+      - '0.5'
+      - '0.75'
+      - '1.0'
+      - '1.5'
+      - '2.0'
+      - '3.0'
+      - '4.0'
+    agg: count
+    group:
+    - arm
+    - s_pool
+    - a
+    outer: max
+    digits: 0
+  mm_differ_lo:
+    literal: '3'
+    source: the mode map (results/stage9/analysis/modemap.csv)
+  mm_differ_hi:
+    literal: '9'
+    source: the mode map (results/stage9/analysis/modemap.csv)
+  nu_star_luna:
+    table: analysis/pvmap
+    where:
+      arm: luna
+      family: classification
+      a: '1.0'
+      policy: P8
+      task: E3-10
+    column: nu_star
+    digits: 3
+  stab_min:
+    table: analysis/stability
+    where:
+      policy: P8
+    column: share_same_mode
+    agg: min
+    scale: 100
+    digits: 0
+  stab_J_max:
+    table: analysis/stability
+    where:
+      policy: P8
+    column: milp_J_rel_diff
+    agg: min
+    digits: 5
+    abs: true
+  p6_m3_max:
+    table: analysis/points
+    where:
+      layer: C
+    column: nM3_6
+    agg: max
+    digits: 0
+  e2_m4_P8_og_lo:
+    table: analysis-exploratory/e2_plans
+    where:
+      policy: P8
+    where_in:
+      arm:
+      - opus
+      - gemini
+    column: M4
+    agg: min
+    digits: 0
+  e2_m4_P8_og_hi:
+    table: analysis-exploratory/e2_plans
+    where:
+      policy: P8
+    where_in:
+      arm:
+      - opus
+      - gemini
+    column: M4
+    agg: max
+    digits: 0
+  e2_m4_P8_luna:
+    table: analysis-exploratory/e2_plans
+    where:
+      policy: P8
+      arm: luna
+    column: M4
+    digits: 0
+  e2_m4_P7_lo:
+    table: analysis-exploratory/e2_plans
+    where:
+      policy: P7
+    where_in:
+      arm:
+      - opus
+      - gemini
+    column: M4
+    agg: min
+    digits: 0
+  e2_m4_P7_hi:
+    table: analysis-exploratory/e2_plans
+    where:
+      policy: P7
+    where_in:
+      arm:
+      - opus
+      - gemini
+    column: M4
+    agg: max
+    digits: 0
+  e2_m4_rules_og:
+    table: analysis-exploratory/e2_plans
+    where: {}
+    where_in:
+      arm:
+      - opus
+      - gemini
+      policy:
+      - P2
+      - P5
+      - P5-r
+      - P-Mahala
+    column: M4
+    agg: max
+    digits: 0
+  g_med_lo:
+    table: analysis/paired
+    where:
+      comparison: G
+    where_in:
+      layer:
+      - C
+      - robust-v1-C
+      - robust-gamma-C
+    column: estimate
+    agg: median
+    group:
+    - layer
+    - arm
+    - basis
+    outer: min
+    scale: 100
+    digits: 2
+  g_med_hi:
+    table: analysis/paired
+    where:
+      comparison: G
+    where_in:
+      layer:
+      - C
+      - robust-v1-C
+      - robust-gamma-C
+    column: estimate
+    agg: median
+    group:
+    - layer
+    - arm
+    - basis
+    outer: max
+    scale: 100
+    digits: 2
+  g_max_lo:
+    table: analysis/paired
+    where:
+      comparison: G
+    where_in:
+      layer:
+      - C
+      - robust-v1-C
+      - robust-gamma-C
+    column: estimate
+    agg: max
+    group:
+    - layer
+    - arm
+    - basis
+    outer: min
+    scale: 100
+    digits: 2
+  g_max_hi:
+    table: analysis/paired
+    where:
+      comparison: G
+    where_in:
+      layer:
+      - C
+      - robust-v1-C
+      - robust-gamma-C
+    column: estimate
+    agg: max
+    group:
+    - layer
+    - arm
+    - basis
+    outer: max
+    scale: 100
+    digits: 2
+  g_better_hi:
+    table: analysis/paired
+    where:
+      comparison: P8-vs-P6
+      cls: better
+    where_in:
+      layer:
+      - C
+      - robust-v1-C
+      - robust-gamma-C
+    agg: count
+    group:
+    - layer
+    - arm
+    - basis
+    outer: max
+    digits: 0
+  rq2_points_hi:
+    table: analysis/rq2
+    where:
+      externality: dilution
+    column: points
+    agg: max
+    digits: 0
+  rq2_dil_max:
+    table: analysis/rq2
+    where:
+      externality: dilution
+    column: pooled_share
+    agg: max
+    scale: 100
+    digits: 0
+  rq2_tail_lo:
+    table: analysis/rq2
+    where:
+      externality: tail aversion
+    column: pooled_share
+    agg: min
+    scale: 100
+    digits: 0
+  rq2_tail_hi:
+    table: analysis/rq2
+    where:
+      externality: tail aversion
+    column: pooled_share
+    agg: max
+    scale: 100
+    digits: 0
+  delta_p68:
+    table: analysis-extra/extra_rq
+    where:
+      measure: delta
+    where_in:
+      policy:
+      - P6
+      - P8
+      scenario:
+      - baseline
+      - ai_drift
+      - demand_shock
+      - regime
+      - regime-nosurge
+      - shortage
+    column: estimate
+    agg: min
+    digits: 4
+  util_og:
+    table: analysis/points
+    where:
+      layer: C
+    where_in:
+      arm:
+      - opus
+      - gemini
+    column: util6
+    agg: max
+    digits: 2
+  util_luna:
+    table: analysis/points
+    where:
+      layer: C
+    where_in:
+      arm:
+      - luna
+    column: util6
+    agg: max
+    digits: 2
+  a_rules_lo:
+    table: analysis/paired
+    where:
+      layer: A
+    where_in:
+      comparison:
+      - P8-vs-P1
+      - P8-vs-P2
+      - P8-vs-P3
+      - P8-vs-P4
+      - P8-vs-P5
+      - P8-vs-P5-r
+      - P8-vs-P-Mahala
+    column: estimate
+    agg: max
+    scale: 100
+    digits: 0
+    abs: true
+  a_rules_hi:
+    table: analysis/paired
+    where:
+      layer: A
+    where_in:
+      comparison:
+      - P8-vs-P1
+      - P8-vs-P2
+      - P8-vs-P3
+      - P8-vs-P4
+      - P8-vs-P5
+      - P8-vs-P5-r
+      - P8-vs-P-Mahala
+    column: estimate
+    agg: min
+    scale: 100
+    digits: 0
+    abs: true
+  a_p6_og_lo:
+    table: analysis/paired
+    where:
+      layer: A
+      comparison: P8-vs-P6
+    where_in:
+      arm:
+      - opus
+      - gemini
+    column: estimate
+    agg: max
+    abs: true
+    scale: 100
+    digits: 2
+  a_p6_og_hi:
+    table: analysis/paired
+    where:
+      layer: A
+      comparison: P8-vs-P6
+    where_in:
+      arm:
+      - opus
+      - gemini
+    column: estimate
+    agg: min
+    abs: true
+    scale: 100
+    digits: 2
+  a_p6_luna_lo:
+    table: analysis/paired
+    where:
+      layer: A
+      comparison: P8-vs-P6
+      arm: luna
+      basis: base
+    column: estimate
+    agg: max
+    scale: 100
+    digits: 1
+    abs: true
+  a_p6_luna_hi:
+    table: analysis/paired
+    where:
+      layer: A
+      comparison: P8-vs-P6
+      arm: luna
+      basis: base
+    column: estimate
+    agg: min
+    scale: 100
+    digits: 1
+    abs: true
+  a_p7_og_base_lo:
+    table: analysis/paired
+    where:
+      layer: A
+      comparison: P8-vs-P7
+      basis: base
+    where_in:
+      arm:
+      - opus
+      - gemini
+    column: estimate
+    agg: min
+    scale: 100
+    digits: 2
+  a_p7_og_base_hi:
+    table: analysis/paired
+    where:
+      layer: A
+      comparison: P8-vs-P7
+      basis: base
+    where_in:
+      arm:
+      - opus
+      - gemini
+    column: estimate
+    agg: max
+    scale: 100
+    digits: 2
+  a_p7_luna_base_lo:
+    table: analysis/paired
+    where:
+      layer: A
+      comparison: P8-vs-P7
+      arm: luna
+      basis: base
+    column: estimate
+    agg: max
+    scale: 100
+    digits: 0
+    abs: true
+  a_p7_luna_base_hi:
+    table: analysis/paired
+    where:
+      layer: A
+      comparison: P8-vs-P7
+      arm: luna
+      basis: base
+    column: estimate
+    agg: min
+    scale: 100
+    digits: 0
+    abs: true
+  a_p7_og_L_lo:
+    table: analysis/paired
+    where:
+      layer: A
+      comparison: P8-vs-P7
+      basis: L
+    where_in:
+      arm:
+      - opus
+      - gemini
+    column: estimate
+    agg: max
+    scale: 100
+    digits: 1
+    abs: true
+  a_p7_og_L_hi:
+    table: analysis/paired
+    where:
+      layer: A
+      comparison: P8-vs-P7
+      basis: L
+    where_in:
+      arm:
+      - opus
+      - gemini
+    column: estimate
+    agg: min
+    scale: 100
+    digits: 1
+    abs: true
+  a_p7_luna_L_lo:
+    table: analysis/paired
+    where:
+      layer: A
+      comparison: P8-vs-P7
+      arm: luna
+      basis: L
+    column: estimate
+    agg: max
+    scale: 100
+    digits: 1
+    abs: true
+  a_p7_luna_L_hi:
+    table: analysis/paired
+    where:
+      layer: A
+      comparison: P8-vs-P7
+      arm: luna
+      basis: L
+    column: estimate
+    agg: min
+    scale: 100
+    digits: 1
+    abs: true
+  a_p8c_luna_base_lo:
+    table: analysis/paired
+    where:
+      layer: A
+      comparison: P8-vs-P8-c
+      arm: luna
+      basis: base
+    column: estimate
+    agg: max
+    scale: 100
+    digits: 1
+    abs: true
+  a_p8c_luna_base_hi:
+    table: analysis/paired
+    where:
+      layer: A
+      comparison: P8-vs-P8-c
+      arm: luna
+      basis: base
+    column: estimate
+    agg: min
+    scale: 100
+    digits: 1
+    abs: true
+  a_p8c_luna_L_lo:
+    table: analysis/paired
+    where:
+      layer: A
+      comparison: P8-vs-P8-c
+      arm: luna
+      basis: L
+    column: estimate
+    agg: max
+    scale: 100
+    digits: 1
+    abs: true
+  a_p8c_luna_L_hi:
+    table: analysis/paired
+    where:
+      layer: A
+      comparison: P8-vs-P8-c
+      arm: luna
+      basis: L
+    column: estimate
+    agg: min
+    scale: 100
+    digits: 1
+    abs: true
+  cr_pool_og_lo:
+    table: analysis/criteria
+    where:
+      layer: A
+      comparison: P8-vs-P6
+      criterion: pool_hours
+    where_in:
+      arm:
+      - opus
+      - gemini
+    column: estimate
+    agg: min
+    scale: 100
+    digits: 0
+  cr_pool_og_hi:
+    table: analysis/criteria
+    where:
+      layer: A
+      comparison: P8-vs-P6
+      criterion: pool_hours
+    where_in:
+      arm:
+      - opus
+      - gemini
+    column: estimate
+    agg: max
+    scale: 100
+    digits: 0
+  cr_esc_lo:
+    table: analysis/criteria
+    where:
+      layer: A
+      comparison: P8-vs-P6
+      criterion: escalations
+    column: estimate
+    agg: min
+    scale: 100
+    digits: 0
+  cr_esc_hi:
+    table: analysis/criteria
+    where:
+      layer: A
+      comparison: P8-vs-P6
+      criterion: escalations
+    column: estimate
+    agg: max
+    scale: 100
+    digits: 0
+  catch_m3_lo:
+    table: analysis-extra/extra_rq
+    where:
+      measure: catch
+    where_in:
+      policy:
+      - P4
+      - P5
+      period:
+      - normal
+      - episode
+      scenario:
+      - baseline
+      - ai_drift
+      - demand_shock
+      - regime
+      - regime-nosurge
+      - shortage
+    column: estimate
+    agg: min
+    digits: 2
+  catch_m3_hi:
+    table: analysis-extra/extra_rq
+    where:
+      measure: catch
+    where_in:
+      policy:
+      - P4
+      - P5
+      period:
+      - normal
+      - episode
+      scenario:
+      - baseline
+      - ai_drift
+      - demand_shock
+      - regime
+      - regime-nosurge
+      - shortage
+    column: estimate
+    agg: max
+    digits: 2
+  b_regret_lo:
+    table: analysis/layer_b
+    where:
+      measure: regret
+      policy: P8
+    column: estimate
+    agg: min
+    scale: 100
+    digits: 0
+  b_regret_hi:
+    table: analysis/layer_b
+    where:
+      measure: regret
+      policy: P8
+    column: estimate
+    agg: max
+    scale: 100
+    digits: 0
+  b_p5_og_lo:
+    table: analysis/paired
+    where:
+      layer: B
+      comparison: P8-vs-P5
+    where_in:
+      arm:
+      - opus
+      - gemini
+    column: estimate
+    agg: min
+    scale: 100
+    digits: 0
+  b_p5_og_hi:
+    table: analysis/paired
+    where:
+      layer: B
+      comparison: P8-vs-P5
+    where_in:
+      arm:
+      - opus
+      - gemini
+    column: estimate
+    agg: max
+    scale: 100
+    digits: 0
+  b_p7_lo:
+    table: analysis/paired
+    where:
+      layer: B
+      comparison: P8-vs-P7
+      cls: worse
+    column: estimate
+    agg: min
+    scale: 100
+    digits: 1
+  b_p7_hi:
+    table: analysis/paired
+    where:
+      layer: B
+      comparison: P8-vs-P7
+      cls: worse
+    column: estimate
+    agg: max
+    scale: 100
+    digits: 1
+  b_cells:
+    table: analysis/paired
+    where:
+      layer: B
+      comparison: P8-vs-P2
+    agg: count
+    digits: 0
+  b_p6_opus_lo:
+    table: analysis/paired
+    where:
+      layer: B
+      comparison: P8-vs-P6
+      arm: opus
+    column: estimate
+    agg: min
+    scale: 100
+    digits: 1
+    abs: true
+  b_p6_opus_hi:
+    table: analysis/paired
+    where:
+      layer: B
+      comparison: P8-vs-P6
+      arm: opus
+    column: estimate
+    agg: max
+    scale: 100
+    digits: 1
+    abs: true
+  b_p6_gemini_lo:
+    table: analysis/paired
+    where:
+      layer: B
+      comparison: P8-vs-P6
+      arm: gemini
+    column: estimate
+    agg: min
+    scale: 100
+    digits: 1
+    abs: true
+  b_p6_gemini_hi:
+    table: analysis/paired
+    where:
+      layer: B
+      comparison: P8-vs-P6
+      arm: gemini
+    column: estimate
+    agg: max
+    scale: 100
+    digits: 1
+    abs: true
+  sens_worse:
+    table: analysis/paired
+    where:
+      layer: sensitivity
+      cls: worse
+    agg: count
+    digits: 0
+  sens_worse_est_lo:
+    table: analysis/paired
+    where:
+      layer: sensitivity
+      cls: worse
+    column: estimate
+    agg: min
+    scale: 100
+    digits: 2
+  sens_worse_est_hi:
+    table: analysis/paired
+    where:
+      layer: sensitivity
+      cls: worse
+    column: estimate
+    agg: max
+    scale: 100
+    digits: 2
+  s10_G_lo:
+    table: analysis/paired
+    where:
+      layer: sensitivity
+      comparison: G
+    where_in:
+      label:
+      - 10-all-high:opus
+      - 10-all-high:gemini
+      - 10-all-high:luna
+    column: estimate
+    agg: min
+    scale: 100
+    digits: 1
+  s10_G_hi:
+    table: analysis/paired
+    where:
+      layer: sensitivity
+      comparison: G
+    where_in:
+      label:
+      - 10-all-high:opus
+      - 10-all-high:gemini
+      - 10-all-high:luna
+    column: estimate
+    agg: max
+    scale: 100
+    digits: 1
+  s11c_hi_G_lo:
+    table: analysis/paired
+    where:
+      layer: sensitivity
+      comparison: G
+    where_in:
+      label:
+      - 11c-company-nu0.03:opus
+      - 11c-company-nu0.03:gemini
+      - 11c-company-nu0.03:luna
+    column: estimate
+    agg: min
+    scale: 100
+    digits: 2
+  s11c_hi_G_hi:
+    table: analysis/paired
+    where:
+      layer: sensitivity
+      comparison: G
+    where_in:
+      label:
+      - 11c-company-nu0.03:opus
+      - 11c-company-nu0.03:gemini
+      - 11c-company-nu0.03:luna
+    column: estimate
+    agg: max
+    scale: 100
+    digits: 2
+  sf_G_og_lo:
+    table: analysis/paired
+    where:
+      layer: added
+      comparison: G
+    where_in:
+      label:
+      - single-firm:opus
+      - single-firm:gemini
+    column: estimate
+    agg: min
+    scale: 100
+    digits: 2
+  sf_G_og_hi:
+    table: analysis/paired
+    where:
+      layer: added
+      comparison: G
+    where_in:
+      label:
+      - single-firm:opus
+      - single-firm:gemini
+    column: estimate
+    agg: max
+    scale: 100
+    digits: 2
+  sf_G_luna_lo:
+    table: analysis/paired
+    where:
+      layer: added
+      comparison: G
+      label: single-firm:luna
+    column: estimate
+    agg: min
+    scale: 100
+    digits: 2
+  sf_G_luna_hi:
+    table: analysis/paired
+    where:
+      layer: added
+      comparison: G
+      label: single-firm:luna
+    column: estimate
+    agg: max
+    scale: 100
+    digits: 2
+  jev_G_og_lo:
+    table: analysis/paired
+    where:
+      layer: added
+      comparison: G
+    where_in:
+      label:
+      - jev:opus
+      - jev:gemini
+    column: estimate
+    agg: min
+    scale: 100
+    digits: 2
+  jev_G_og_hi:
+    table: analysis/paired
+    where:
+      layer: added
+      comparison: G
+    where_in:
+      label:
+      - jev:opus
+      - jev:gemini
+    column: estimate
+    agg: max
+    scale: 100
+    digits: 2
+  jev_G_luna_base:
+    table: analysis/paired
+    where:
+      layer: added
+      comparison: G
+      label: jev:luna
+      basis: base
+      scenario: baseline
+    column: estimate
+    scale: 100
+    digits: 2
+  jev_G_luna_L:
+    table: analysis/paired
+    where:
+      layer: added
+      comparison: G
+      label: jev:luna
+      basis: L
+      scenario: baseline
+    column: estimate
+    scale: 100
+    digits: 2
+  g5_med_lo:
+    table: analysis/grids
+    where:
+      grid: GRID-5
+    where_in:
+      measure:
+      - (J(P2) - J(P8)) / J(P8)
+      - (J(P5-r) - J(P8)) / J(P8)
+    column: estimate
+    agg: median
+    group:
+    - arm
+    - basis
+    - measure
+    outer: min
+    scale: 100
+    digits: 0
+  g5_med_hi:
+    table: analysis/grids
+    where:
+      grid: GRID-5
+    where_in:
+      measure:
+      - (J(P2) - J(P8)) / J(P8)
+      - (J(P5-r) - J(P8)) / J(P8)
+    column: estimate
+    agg: median
+    group:
+    - arm
+    - basis
+    - measure
+    outer: max
+    scale: 100
+    digits: 0
+  oat_dG_opus:
+    table: analysis/tornado
+    where:
+      arm: opus
+    column: dG
+    agg: max
+    scale: 100
+    digits: 1
+  oat_dG_gemini:
+    table: analysis/tornado
+    where:
+      arm: gemini
+    column: dG
+    agg: max
+    scale: 100
+    digits: 1
+  e2_eA_true:
+    table: analysis-exploratory/e2_truth
+    where:
+      arm: opus
+      parameter: eA
+      tasks: all tasks
+    column: expected_true_sum
+    digits: 2
+  e2_eAI_ratio_lo:
+    table: analysis-exploratory/e2_truth
+    where:
+      parameter: eAI
+      tasks: all tasks
+    column: ratio
+    agg: min
+    digits: 2
+  e2_eAI_ratio_hi:
+    table: analysis-exploratory/e2_truth
+    where:
+      parameter: eAI
+      tasks: all tasks
+    column: ratio
+    agg: max
+    digits: 2
+  h3_gap_opus:
+    table: analysis/hypotheses
+    where:
+      variant: main
+      basis: base
+      subset: all
+      arm: opus
+      hypothesis: H3
+      part: mean S(P8) - S(P8-c)
+    column: estimate
+    scale: 100
+    digits: 2
+  h3_gap_gemini:
+    table: analysis/hypotheses
+    where:
+      variant: main
+      basis: base
+      subset: all
+      arm: gemini
+      hypothesis: H3
+      part: mean S(P8) - S(P8-c)
+    column: estimate
+    scale: 100
+    digits: 2
+  h3_gap_luna:
+    table: analysis/hypotheses
+    where:
+      variant: main
+      basis: base
+      subset: all
+      arm: luna
+      hypothesis: H3
+      part: mean S(P8) - S(P8-c)
+    column: estimate
+    scale: 100
+    digits: 2
+  h3_pholm_max:
+    table: analysis/hypotheses
+    where:
+      hypothesis: H3
+    column: p_holm
+    agg: max
+    digits: 4
+  h2_m3_og:
+    table: analysis/hypotheses
+    where:
+      variant: main
+      basis: base
+      subset: all
+      arm: opus
+      hypothesis: H2
+      part: mean gap in M3 tasks (P6 - P8)
+    column: estimate
+    digits: 2
+  h2_m3_luna:
+    table: analysis/hypotheses
+    where:
+      variant: main
+      basis: base
+      subset: all
+      arm: luna
+      hypothesis: H2
+      part: mean gap in M3 tasks (P6 - P8)
+    column: estimate
+    digits: 2
+  rq1_v3_m4:
+    table: analysis/rq1
+    where:
+      characteristic: V
+      tercile: '3'
+    where_in:
+      arm:
+      - opus
+      - gemini
+    column: P8_M4
+    agg: min
+    digits: 0
+  rq1_v3_n:
+    table: analysis/rq1
+    where:
+      characteristic: V
+      tercile: '3'
+      arm: opus
+    column: n
+    digits: 0
+  mm_a_min:
+    literal: '0.25'
+    source: the AI-accuracy grid of the mode map (src/experiments/design.py, A_GRID)
+  sens_flat_pts:
+    literal: '0.01'
+    source: sensitivity cases against Layer A (results/stage9/analysis/paired.csv)
+  s11c_nu:
+    literal: '0.03'
+    source: the company-rule volatility grid (src/experiments/design.py)
+  lit_fulltext:
+    literal: '46'
+    source: the literature map (online supplement S7)
+  closest_n:
+    literal: '21'
+    source: Table 1 of the article
+  closest_recent:
+    literal: '20'
+    source: Table 1 of the article (publication years of its works)
+  zav_corr_lo:
+    literal: '0.27'
+    source: Zavattari et al. (2026), p. 5
+  zav_corr_hi:
+    literal: '0.88'
+    source: Zavattari et al. (2026), p. 5
+  chk_n:
+    literal: '300'
+    source: numerical checks of the formal results (online supplement S1)
+  chk_tasks_lo:
+    literal: '6'
+    source: numerical checks of the formal results (online supplement S1)
+  chk_tasks_hi:
+    literal: '10'
+    source: numerical checks of the formal results (online supplement S1)
+  chk_eq_opt:
+    literal: '101'
+    source: numerical checks of the formal results (online supplement S1)
+  chk_strong:
+    literal: '297'
+    source: numerical checks of the formal results (online supplement S1)
+  chk_neg_n:
+    literal: '900'
+    source: numerical checks of the formal results (online supplement S1)
+  chk_neg_with:
+    literal: '709'
+    source: numerical checks of the formal results (online supplement S1)
+  chk_piv_diff:
+    literal: '143'
+    source: numerical checks of the formal results (online supplement S1)
+  chk_piv_loss:
+    literal: '5.3'
+    source: numerical checks of the formal results (online supplement S1)
+  b_true_L:
+    table: analysis-exploratory/e2_truth
+    where:
+      arm: opus
+      parameter: L
+      tasks: all tasks
+    column: ratio
+    digits: 2
+  b_true_V:
+    table: analysis-exploratory/e2_truth
+    where:
+      arm: opus
+      parameter: V
+      tasks: all tasks
+    column: ratio
+    digits: 2
+  b_true_eH:
+    table: analysis-exploratory/e2_truth
+    where:
+      arm: opus
+      parameter: eH
+      tasks: all tasks
+    column: ratio
+    digits: 2
+  eb_rope:
+    literal: '0.01'
+    source: region for the error-caused order-variance ratio (src/experiments/analysis.py, ABSOLUTE)
+  jd_chain_lo:
+    file: results/stage11-review/review-jgap.csv
+    where:
+      basis: base
+    column: chain_P6
+    agg: min
+    digits: 0
+    thousands: true
+  jd_chain_hi:
+    file: results/stage11-review/review-jgap.csv
+    where:
+      basis: base
+    column: chain_P6
+    agg: max
+    digits: 0
+    thousands: true
+  jd_err_lo:
+    file: results/stage11-review/review-jgap.csv
+    column: err_ratio_P8
+    agg: min
+    digits: 2
+  jd_err_hi:
+    file: results/stage11-review/review-jgap.csv
+    column: err_ratio_P8
+    agg: max
+    digits: 2
+  G_eur_opus:
+    file: results/stage11-review/review-jgap.csv
+    where:
+      arm: opus
+      scenario: baseline
+      basis: base
+    column: G_eur
+    digits: 0
+    thousands: true
+  G_eur_gemini:
+    file: results/stage11-review/review-jgap.csv
+    where:
+      arm: gemini
+      scenario: baseline
+      basis: base
+    column: G_eur
+    digits: 0
+    thousands: true
+  G_eur_luna:
+    file: results/stage11-review/review-jgap.csv
+    where:
+      arm: luna
+      scenario: baseline
+      basis: base
+    column: G_eur
+    digits: 0
+    thousands: true
+  G_ctrl_lo:
+    file: results/stage11-review/review-jgap.csv
+    where:
+      scenario: baseline
+      basis: base
+    column: G_ctrl_pct
+    agg: min
+    digits: 1
+  G_ctrl_hi:
+    file: results/stage11-review/review-jgap.csv
+    where:
+      scenario: baseline
+      basis: base
+    column: G_ctrl_pct
+    agg: max
+    digits: 1
+  h3k_n:
+    file: results/stage11-review/review-h3k.csv
+    where:
+      layer: C
+      arm: opus
+      k_bin: '[0.95, 1.00]'
+    column: points
+    digits: 0
+  h3k_neg_lo:
+    file: results/stage11-review/review-h3k.csv
+    where:
+      layer: C
+      k_bin: '[0.95, 1.00]'
+    column: share_negative
+    agg: min
+    scale: 100
+    digits: 0
+  h3k_neg_hi:
+    file: results/stage11-review/review-h3k.csv
+    where:
+      layer: C
+      k_bin: '[0.95, 1.00]'
+    column: share_negative
+    agg: max
+    scale: 100
+    digits: 0
+  b_regret_mahala_lo:
+    table: analysis/layer_b
+    where:
+      measure: regret
+      policy: P-Mahala
+    column: estimate
+    agg: min
+    scale: 100
+    digits: 0
+  b_regret_mahala_hi:
+    table: analysis/layer_b
+    where:
+      measure: regret
+      policy: P-Mahala
+    column: estimate
+    agg: max
+    scale: 100
+    digits: 0
+  sf_delta_min:
+    file: results/stage11-review/review-dilution.csv
+    where:
+      layer: added:single-firm
+      policy_group: P6-P8 family
+    column: min_delta
+    digits: 2
+  dil_drop_max:
+    file: results/stage11-review/review-dilution.csv
+    where_in:
+      layer:
+      - A
+      - C
+      - oat
+      - grids
+      - sensitivity
+      - robust-v1-A
+      - robust-v1-C
+      - robust-gamma-A
+      - robust-gamma-C
+    where:
+      policy_group: P6-P8 family
+    column: min_delta_drop
+    agg: max
+    digits: 3
+  ex_cost_m4:
+    file: results/stage11-review/review-approval.csv
+    where:
+      arm: opus
+      reviewer: derived
+      task: E3-10
+    column: cost_M4
+    digits: 0
+    thousands: true
+  ex_cost_m0:
+    file: results/stage11-review/review-approval.csv
+    where:
+      arm: opus
+      reviewer: derived
+      task: E3-10
+    column: cost_M0
+    digits: 0
+    thousands: true
+  ex_eh:
+    file: data/calibrated_params/stage6-task-parameters.csv
+    where:
+      task_id: E3-10
+      param: q (= eH)
+    column: base
+    digits: 3
+  h3k_u:
+    literal: '0.95'
+    source: top bin of the dispersion lever (scripts/review_checks.py, K_BINS)
+  a_p2_lo:
+    table: analysis/paired
+    where:
+      layer: A
+      comparison: P8-vs-P2
+    where_in:
+      scenario:
+      - baseline
+      - regime
+    column: estimate
+    agg: max
+    scale: 100
+    digits: 0
+    abs: true
+  a_p2_hi:
+    table: analysis/paired
+    where:
+      layer: A
+      comparison: P8-vs-P2
+    where_in:
+      scenario:
+      - baseline
+      - regime
+    column: estimate
+    agg: min
+    scale: 100
+    digits: 0
+    abs: true
+  ph1_m1_lo:
+    file: results/stage11-posthoc/analysis/modes.csv
+    where:
+      layer: posthoc-A-lifted
+      policy: P8
+    column: M1
+    agg: min
+    digits: 0
+  ph1_m1_hi:
+    file: results/stage11-posthoc/analysis/modes.csv
+    where:
+      layer: posthoc-A-lifted
+      policy: P8
+    column: M1
+    agg: max
+    digits: 0
+  ph1_p2_lo:
+    file: results/stage11-posthoc/analysis/paired.csv
+    where:
+      layer: posthoc-A-lifted
+      comparison: P8-vs-P2
+    column: estimate
+    agg: max
+    scale: 100
+    digits: 1
+    abs: true
+  ph1_p2_hi:
+    file: results/stage11-posthoc/analysis/paired.csv
+    where:
+      layer: posthoc-A-lifted
+      comparison: P8-vs-P2
+    column: estimate
+    agg: min
+    scale: 100
+    digits: 1
+    abs: true
+  ph1_p5r_og_lo:
+    file: results/stage11-posthoc/analysis/paired.csv
+    where:
+      layer: posthoc-A-lifted
+      comparison: P8-vs-P5-r
+    where_in:
+      arm:
+      - opus
+      - gemini
+    column: estimate
+    agg: max
+    scale: 100
+    digits: 1
+    abs: true
+  ph1_p5r_og_hi:
+    file: results/stage11-posthoc/analysis/paired.csv
+    where:
+      layer: posthoc-A-lifted
+      comparison: P8-vs-P5-r
+    where_in:
+      arm:
+      - opus
+      - gemini
+    column: estimate
+    agg: min
+    scale: 100
+    digits: 1
+    abs: true
+  ph1_p5r_luna_hi:
+    file: results/stage11-posthoc/analysis/paired.csv
+    where:
+      layer: posthoc-A-lifted
+      comparison: P8-vs-P5-r
+      arm: luna
+    column: estimate
+    agg: min
+    scale: 100
+    digits: 1
+    abs: true
+  ph1_others_min:
+    file: results/stage11-posthoc/analysis/paired.csv
+    where:
+      layer: posthoc-A-lifted
+    where_in:
+      comparison:
+      - P8-vs-P1
+      - P8-vs-P3
+      - P8-vs-P4
+      - P8-vs-P5
+      - P8-vs-P-Mahala
+    column: estimate
+    agg: max
+    scale: 100
+    digits: 0
+    abs: true
+  ph1_G_og_lo:
+    file: results/stage11-posthoc/analysis/paired.csv
+    where:
+      layer: posthoc-A-lifted
+      comparison: G
+    where_in:
+      arm:
+      - opus
+      - gemini
+    column: estimate
+    agg: min
+    scale: 100
+    digits: 2
+  ph1_G_og_hi:
+    file: results/stage11-posthoc/analysis/paired.csv
+    where:
+      layer: posthoc-A-lifted
+      comparison: G
+    where_in:
+      arm:
+      - opus
+      - gemini
+    column: estimate
+    agg: max
+    scale: 100
+    digits: 2
+  ph1_G_luna_lo:
+    file: results/stage11-posthoc/analysis/paired.csv
+    where:
+      layer: posthoc-A-lifted
+      comparison: G
+      arm: luna
+    column: estimate
+    agg: min
+    scale: 100
+    digits: 1
+  ph1_G_luna_hi:
+    file: results/stage11-posthoc/analysis/paired.csv
+    where:
+      layer: posthoc-A-lifted
+      comparison: G
+      arm: luna
+    column: estimate
+    agg: max
+    scale: 100
+    digits: 1
+  ph1_p7_lo:
+    file: results/stage11-posthoc/analysis/paired.csv
+    where:
+      layer: posthoc-A-lifted
+      comparison: P8-vs-P7
+    column: estimate
+    agg: max
+    scale: 100
+    digits: 0
+    abs: true
+  ph1_p7_hi:
+    file: results/stage11-posthoc/analysis/paired.csv
+    where:
+      layer: posthoc-A-lifted
+      comparison: P8-vs-P7
+    column: estimate
+    agg: min
+    scale: 100
+    digits: 0
+    abs: true
+  ph1_p8c_lo:
+    file: results/stage11-posthoc/analysis/paired.csv
+    where:
+      layer: posthoc-A-lifted
+      comparison: P8-vs-P8-c
+    column: estimate
+    agg: max
+    scale: 100
+    digits: 0
+    abs: true
+  ph1_p8c_hi:
+    file: results/stage11-posthoc/analysis/paired.csv
+    where:
+      layer: posthoc-A-lifted
+      comparison: P8-vs-P8-c
+    column: estimate
+    agg: min
+    scale: 100
+    digits: 0
+    abs: true
+  ph2_regret_B_lo:
+    table: analysis/layer_b
+    where:
+      measure: regret
+      policy: P8
+    where_in:
+      scenario:
+      - baseline
+      - regime
+    column: estimate
+    agg: min
+    scale: 100
+    digits: 0
+  ph2_regret_B_hi:
+    table: analysis/layer_b
+    where:
+      measure: regret
+      policy: P8
+    where_in:
+      scenario:
+      - baseline
+      - regime
+    column: estimate
+    agg: max
+    scale: 100
+    digits: 0
+  ph2_regret_lo:
+    file: results/stage11-posthoc/analysis/layer_b.csv
+    where:
+      measure: regret
+      policy: P8
+    column: estimate
+    agg: min
+    scale: 100
+    digits: 0
+  ph2_regret_hi:
+    file: results/stage11-posthoc/analysis/layer_b.csv
+    where:
+      measure: regret
+      policy: P8
+    column: estimate
+    agg: max
+    scale: 100
+    digits: 0
+  ph2_p5_opus_class:
+    file: results/stage11-posthoc/analysis/paired.csv
+    where:
+      layer: posthoc-B-holdeA
+      label: opus:class+hold:eA
+      comparison: P8-vs-P5
+      basis: base
+      cls: worse
+    column: estimate
+    agg: max
+    scale: 100
+    digits: 0
+  ph2_cells:
+    file: results/stage11-posthoc/analysis/paired.csv
+    where:
+      layer: posthoc-B-holdeA
+      comparison: P8-vs-P-Mahala
+    agg: count
+    digits: 0
+  ph2_mahala_worse:
+    file: results/stage11-posthoc/analysis/paired.csv
+    where:
+      layer: posthoc-B-holdeA
+      comparison: P8-vs-P-Mahala
+      cls: worse
+    agg: count
+    digits: 0
+  ph2_mahala_lo:
+    file: results/stage11-posthoc/analysis/paired.csv
+    where:
+      layer: posthoc-B-holdeA
+      comparison: P8-vs-P-Mahala
+      cls: worse
+    column: estimate
+    agg: min
+    scale: 100
+    digits: 0
+  ph2_mahala_hi:
+    file: results/stage11-posthoc/analysis/paired.csv
+    where:
+      layer: posthoc-B-holdeA
+      comparison: P8-vs-P-Mahala
+      cls: worse
+    column: estimate
+    agg: max
+    scale: 100
+    digits: 0
+  ph2_regret_mahala_lo:
+    file: results/stage11-posthoc/analysis/layer_b.csv
+    where:
+      measure: regret
+      policy: P-Mahala
+    column: estimate
+    agg: min
+    scale: 100
+    digits: 0
+  ph2_regret_mahala_hi:
+    file: results/stage11-posthoc/analysis/layer_b.csv
+    where:
+      measure: regret
+      policy: P-Mahala
+    column: estimate
+    agg: max
+    scale: 100
+    digits: 0
+  rob_n:
+    file: results/stage11-review/review-robust.csv
+    where:
+      family: all families
+      measure: P8 against P6
+    column: rows
+    digits: 0
+    thousands: true
+  rob_G_min:
+    file: results/stage11-review/review-robust.csv
+    where:
+      family: all families
+      measure: G
+    column: minimum
+    scale: 100
+    digits: 1
+  rob_G_max:
+    file: results/stage11-review/review-robust.csv
+    where:
+      family: all families
+      measure: G
+    column: maximum
+    scale: 100
+    digits: 1
+  rob_c_points:
+    file: results/stage11-review/review-robust.csv
+    where:
+      family: Layer C
+      measure: P8 plans with approval
+    column: rows
+    digits: 0
+    thousands: true
+  rob_mm_plans:
+    file: results/stage11-review/review-robust.csv
+    where:
+      family: mode map
+      measure: P8 plans with approval
+    column: rows
+    digits: 0
+  rob_grid5:
+    file: results/stage11-review/review-robust.csv
+    where:
+      family: regime-change grid
+      measure: P8 against P2 and P5-r
+    column: rows
+    digits: 0
+  when_other_max:
+    file: results/stage11-review/review-robust.csv
+    where:
+      family: one-at-a-time sweeps
+      measure: largest change of G but the agent's fixed cost
+    column: maximum
+    scale: 100
+    digits: 1
+  sens_m_lo:
+    literal: '0'
+    source: the complementary reviewer of the sensitivity run (src/experiments/design.py, REVIEWER_M)
+  sens_m_hi:
+    literal: '0.5'
+    source: the complementary reviewer of the sensitivity run (src/experiments/design.py, REVIEWER_M)
+  sens_lam_opus:
+    file: results/stage11-sensitivity/analysis/paired.csv
+    where:
+      layer: posthoc-D-tail
+      comparison: P8-vs-P6
+      arm: opus
+      cls: better
+    column: lam
+    agg: min
+    digits: 1
+  sens_lam_gemini:
+    file: results/stage11-sensitivity/analysis/paired.csv
+    where:
+      layer: posthoc-D-tail
+      comparison: P8-vs-P6
+      arm: gemini
+      cls: better
+    column: lam
+    agg: min
+    digits: 0
+  sens_G_max:
+    file: results/stage11-sensitivity/analysis/paired.csv
+    where:
+      layer: posthoc-D-tail
+      comparison: G
+    column: estimate
+    agg: max
+    scale: 100
+    digits: 1
+  sens_alpha_lo:
+    file: results/stage11-sensitivity/analysis/paired.csv
+    where:
+      layer: posthoc-D-tail
+      comparison: G
+    where_in:
+      label:
+      - opus:alpha0.9
+      - opus:alpha0.99
+      - gemini:alpha0.9
+      - gemini:alpha0.99
+      - luna:alpha0.9
+      - luna:alpha0.99
+    column: estimate
+    agg: min
+    scale: 100
+    digits: 1
+  sens_alpha_hi:
+    file: results/stage11-sensitivity/analysis/paired.csv
+    where:
+      layer: posthoc-D-tail
+      comparison: G
+    where_in:
+      label:
+      - opus:alpha0.9
+      - opus:alpha0.99
+      - gemini:alpha0.9
+      - gemini:alpha0.99
+      - luna:alpha0.9
+      - luna:alpha0.99
+    column: estimate
+    agg: max
+    scale: 100
+    digits: 1
+  sens_m4_p6:
+    file: results/stage11-sensitivity/analysis/modes.csv
+    where:
+      layer: posthoc-D-tail
+      policy: P6
+    where_in:
+      label:
+      - opus:lam4
+      - gemini:lam4
+    column: M4
+    agg: max
+    digits: 0
+  sens_m4_p8:
+    file: results/stage11-sensitivity/analysis/modes.csv
+    where:
+      layer: posthoc-D-tail
+      policy: P8
+    where_in:
+      label:
+      - opus:lam4
+      - gemini:lam4
+    column: M4
+    agg: max
+    digits: 0
+  sens_alpha_a:
+    literal: '0.90'
+    source: tail levels of the sensitivity run (src/experiments/design.py, TAIL_VARIANTS)
+  sens_alpha_b:
+    literal: '0.99'
+    source: tail levels of the sensitivity run (src/experiments/design.py, TAIL_VARIANTS)

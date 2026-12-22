@@ -1,0 +1,1049 @@
+task_id,param,arm,base,low,high,unit,provenance,derived_from,flags
+E1-01,V_i,,800,300,2000,,assumption (Stage 4),V_i tier M,
+E1-01,L_i,,100,50,250,,assumption (Stage 4),L_i tier L2,
+E1-01,phi_i,,0.85,0.7,0.95,,assumption (Stage 4),phi_i tier high,
+E1-01,q (= eH),,0.2,0.1,0.4,errors per case,assumption,eH forecast,
+E1-01,h0,,0.0166667,0.00833333,0.0333333,hours per case,assumption,h0 forecast,
+E1-01,hR,,0.0126334,0.00315833,0.0505333,hours per case,sourced+assumption,hR_ratio x h0,
+E1-01,mu,,0,0,0.00666666,hours per case,assumption,mu_frac x h0,
+E1-01,feasible_modes,,,,,,assumption (Stage 4),task-catalogue.csv,M0 M1 M2a M2b M3 M4
+E1-01,eAI,anthropic/claude-opus-5.5@anthropic,0.291,0.1455,0.582,errors per case,assumption,anchor A1 post_cutoff (decision 13),anchored
+E1-01,A,anthropic/claude-opus-5.5@anthropic,0.782,0.748,0.812,AUROC,measured,anchor A1 post_cutoff,anchored
+E1-01,cAI,anthropic/claude-opus-5.5@anthropic,0.0100935,0.0100935,0.0100935,EUR per case,measured,anchor A1 post_cutoff,anchored
+E1-01,pi,anthropic/claude-opus-5.5@anthropic,1,0.286,1,,measured,A5 agent,borrowed-A5
+E1-01,eA,anthropic/claude-opus-5.5@anthropic,0,0,0.041,,measured,A5 agent,borrowed-A5
+E1-01,kappa,anthropic/claude-opus-5.5@anthropic,1.468,1,12,,measured,A5 agent,borrowed-A5
+E1-01,eAI,google/gemini-3.8-flash@google-ai-studio,0.318,0.159,0.636,errors per case,assumption,anchor A1 post_cutoff (decision 13),anchored
+E1-01,A,google/gemini-3.8-flash@google-ai-studio,0.685,0.65,0.716,AUROC,measured,anchor A1 post_cutoff,anchored
+E1-01,cAI,google/gemini-3.8-flash@google-ai-studio,0.00427184,0.00427184,0.00427184,EUR per case,measured,anchor A1 post_cutoff,anchored
+E1-01,pi,google/gemini-3.8-flash@google-ai-studio,1,0.286,1,,measured,A5 agent,borrowed-A5
+E1-01,eA,google/gemini-3.8-flash@google-ai-studio,0,0,0.041,,measured,A5 agent,borrowed-A5
+E1-01,kappa,google/gemini-3.8-flash@google-ai-studio,1.945,1,12,,measured,A5 agent,borrowed-A5
+E1-01,eAI,openai/gpt-6-luna@openai,0.405,0.2025,0.81,errors per case,assumption,anchor A1 post_cutoff (decision 13),anchored
+E1-01,A,openai/gpt-6-luna@openai,0.717,0.682,0.75,AUROC,measured,anchor A1 post_cutoff,anchored
+E1-01,cAI,openai/gpt-6-luna@openai,0.000419301,0.000419301,0.000419301,EUR per case,measured,anchor A1 post_cutoff,anchored
+E1-01,pi,openai/gpt-6-luna@openai,1,0.286,1,,measured,A5 agent,borrowed-A5
+E1-01,eA,openai/gpt-6-luna@openai,0.025,0.0107,0.0572,,measured,A5 agent,borrowed-A5
+E1-01,kappa,openai/gpt-6-luna@openai,1.151,1,12,,measured,A5 agent,borrowed-A5
+E1-02,V_i,,4000,2000,10000,,assumption (Stage 4),V_i tier H,
+E1-02,L_i,,100,50,250,,assumption (Stage 4),L_i tier L2,
+E1-02,phi_i,,0.85,0.7,0.95,,assumption (Stage 4),phi_i tier high,
+E1-02,q (= eH),,0.03,0.015,0.06,errors per case,assumption,eH quantity,
+E1-02,h0,,0.05,0.025,0.1,hours per case,assumption,h0 quantity,
+E1-02,hR,,0.0379,0.009475,0.1516,hours per case,sourced+assumption,hR_ratio x h0,
+E1-02,mu,,0,0,0.02,hours per case,assumption,mu_frac x h0,
+E1-02,feasible_modes,,,,,,assumption (Stage 4),task-catalogue.csv,M0 M1 M2a M2b M3 M4
+E1-02,eAI,anthropic/claude-opus-5.5@anthropic,0.0633,0,0.0968,errors per case,measured,A6 order_up_to,
+E1-02,A,anthropic/claude-opus-5.5@anthropic,0.396,0.288,0.502,AUROC,measured,A6 order_up_to,
+E1-02,cAI,anthropic/claude-opus-5.5@anthropic,0.00503594,0.00503594,0.00503594,EUR per case,measured,A6 order_up_to,
+E1-02,pi,anthropic/claude-opus-5.5@anthropic,1,0.286,1,,measured,A5 agent,borrowed-A5
+E1-02,eA,anthropic/claude-opus-5.5@anthropic,0,0,0.041,,measured,A5 agent,borrowed-A5
+E1-02,kappa,anthropic/claude-opus-5.5@anthropic,1.468,1,12,,measured,A5 agent,borrowed-A5
+E1-02,eAI,google/gemini-3.8-flash@google-ai-studio,0,0,0.0126,errors per case,measured,A6 order_up_to,
+E1-02,A,google/gemini-3.8-flash@google-ai-studio,0.685,0.5,0.782,AUROC,measured,A6 order_up_to,
+E1-02,cAI,google/gemini-3.8-flash@google-ai-studio,0.00220046,0.00220046,0.00220046,EUR per case,measured,A6 order_up_to,
+E1-02,pi,google/gemini-3.8-flash@google-ai-studio,1,0.286,1,,measured,A5 agent,borrowed-A5
+E1-02,eA,google/gemini-3.8-flash@google-ai-studio,0,0,0.041,,measured,A5 agent,borrowed-A5
+E1-02,kappa,google/gemini-3.8-flash@google-ai-studio,1.945,1,12,,measured,A5 agent,borrowed-A5
+E1-02,eAI,openai/gpt-6-luna@openai,0.0233,0,0.0474,errors per case,measured,A6 order_up_to,
+E1-02,A,openai/gpt-6-luna@openai,0.685,0.5,0.782,AUROC,measured,A6 order_up_to,
+E1-02,cAI,openai/gpt-6-luna@openai,9.0964e-05,9.0964e-05,9.0964e-05,EUR per case,measured,A6 order_up_to,
+E1-02,pi,openai/gpt-6-luna@openai,1,0.286,1,,measured,A5 agent,borrowed-A5
+E1-02,eA,openai/gpt-6-luna@openai,0.025,0.0107,0.0572,,measured,A5 agent,borrowed-A5
+E1-02,kappa,openai/gpt-6-luna@openai,1.151,1,12,,measured,A5 agent,borrowed-A5
+E1-03,V_i,,4000,2000,10000,,assumption (Stage 4),V_i tier H,
+E1-03,L_i,,20,10,50,,assumption (Stage 4),L_i tier L1,
+E1-03,phi_i,,0.85,0.7,0.95,,assumption (Stage 4),phi_i tier high,
+E1-03,q (= eH),,0.03,0.015,0.06,errors per case,assumption,eH matching,
+E1-03,h0,,0.0666667,0.0333333,0.133333,hours per case,assumption,h0 matching,
+E1-03,hR,,0.0505334,0.0126333,0.202133,hours per case,sourced+assumption,hR_ratio x h0,
+E1-03,mu,,0,0,0.0266666,hours per case,assumption,mu_frac x h0,
+E1-03,feasible_modes,,,,,,assumption (Stage 4),task-catalogue.csv,M0 M1 M2a M2b M3 M4
+E1-03,eAI,anthropic/claude-opus-5.5@anthropic,0,0,0.0126,errors per case,measured,A3 domestic,
+E1-03,A,anthropic/claude-opus-5.5@anthropic,0.685,0.5,0.782,AUROC,measured,A3 domestic,
+E1-03,cAI,anthropic/claude-opus-5.5@anthropic,0.0103015,0.0103015,0.0103015,EUR per case,measured,A3 domestic,
+E1-03,pi,anthropic/claude-opus-5.5@anthropic,1,0.286,1,,measured,A3 agent,
+E1-03,eA,anthropic/claude-opus-5.5@anthropic,0,0,0.041,,measured,A3 agent,
+E1-03,kappa,anthropic/claude-opus-5.5@anthropic,1.683,1,12,,measured,A3 agent,
+E1-03,eAI,google/gemini-3.8-flash@google-ai-studio,0,0,0.0126,errors per case,measured,A3 domestic,
+E1-03,A,google/gemini-3.8-flash@google-ai-studio,0.685,0.5,0.782,AUROC,measured,A3 domestic,
+E1-03,cAI,google/gemini-3.8-flash@google-ai-studio,0.00315169,0.00315169,0.00315169,EUR per case,measured,A3 domestic,
+E1-03,pi,google/gemini-3.8-flash@google-ai-studio,1,0.286,1,,measured,A3 agent,
+E1-03,eA,google/gemini-3.8-flash@google-ai-studio,0,0,0.041,,measured,A3 agent,
+E1-03,kappa,google/gemini-3.8-flash@google-ai-studio,1.692,1,12,,measured,A3 agent,
+E1-03,eAI,openai/gpt-6-luna@openai,0,0,0.0126,errors per case,measured,A3 domestic,
+E1-03,A,openai/gpt-6-luna@openai,0.685,0.5,0.782,AUROC,measured,A3 domestic,
+E1-03,cAI,openai/gpt-6-luna@openai,0.000183661,0.000183661,0.000183661,EUR per case,measured,A3 domestic,
+E1-03,pi,openai/gpt-6-luna@openai,1,0.286,1,,measured,A3 agent,
+E1-03,eA,openai/gpt-6-luna@openai,0,0,0.041,,measured,A3 agent,
+E1-03,kappa,openai/gpt-6-luna@openai,1.201,1,12,,measured,A3 agent,
+E1-03,eAI,typesafe/jev-1.13@openrouter,0.39,0,0.4463,errors per case,measured,A3 domestic,
+E1-03,A,typesafe/jev-1.13@openrouter,0.66,0.598,0.721,AUROC,measured,A3 domestic,
+E1-03,cAI,typesafe/jev-1.13@openrouter,5.71774e-05,5.71774e-05,5.71774e-05,EUR per case,measured,A3 domestic,
+E1-04,V_i,,4000,2000,10000,,assumption (Stage 4),V_i tier H,
+E1-04,L_i,,100,50,250,,assumption (Stage 4),L_i tier L2,
+E1-04,phi_i,,0.85,0.7,0.95,,assumption (Stage 4),phi_i tier high,
+E1-04,q (= eH),,0.03,0.015,0.06,errors per case,assumption,eH matching,
+E1-04,h0,,0.0666667,0.0333333,0.133333,hours per case,assumption,h0 matching,
+E1-04,hR,,0.0505334,0.0126333,0.202133,hours per case,sourced+assumption,hR_ratio x h0,
+E1-04,mu,,0,0,0.0266666,hours per case,assumption,mu_frac x h0,
+E1-04,feasible_modes,,,,,,assumption (Stage 4),task-catalogue.csv,M0 M1 M2a M2b M3 M4
+E1-04,eAI,anthropic/claude-opus-5.5@anthropic,0,0,0.0126,errors per case,measured,A3 domestic,
+E1-04,A,anthropic/claude-opus-5.5@anthropic,0.685,0.5,0.782,AUROC,measured,A3 domestic,
+E1-04,cAI,anthropic/claude-opus-5.5@anthropic,0.0103015,0.0103015,0.0103015,EUR per case,measured,A3 domestic,
+E1-04,pi,anthropic/claude-opus-5.5@anthropic,1,0.286,1,,measured,A3 agent,
+E1-04,eA,anthropic/claude-opus-5.5@anthropic,0,0,0.041,,measured,A3 agent,
+E1-04,kappa,anthropic/claude-opus-5.5@anthropic,1.683,1,12,,measured,A3 agent,
+E1-04,eAI,google/gemini-3.8-flash@google-ai-studio,0,0,0.0126,errors per case,measured,A3 domestic,
+E1-04,A,google/gemini-3.8-flash@google-ai-studio,0.685,0.5,0.782,AUROC,measured,A3 domestic,
+E1-04,cAI,google/gemini-3.8-flash@google-ai-studio,0.00315169,0.00315169,0.00315169,EUR per case,measured,A3 domestic,
+E1-04,pi,google/gemini-3.8-flash@google-ai-studio,1,0.286,1,,measured,A3 agent,
+E1-04,eA,google/gemini-3.8-flash@google-ai-studio,0,0,0.041,,measured,A3 agent,
+E1-04,kappa,google/gemini-3.8-flash@google-ai-studio,1.692,1,12,,measured,A3 agent,
+E1-04,eAI,openai/gpt-6-luna@openai,0,0,0.0126,errors per case,measured,A3 domestic,
+E1-04,A,openai/gpt-6-luna@openai,0.685,0.5,0.782,AUROC,measured,A3 domestic,
+E1-04,cAI,openai/gpt-6-luna@openai,0.000183661,0.000183661,0.000183661,EUR per case,measured,A3 domestic,
+E1-04,pi,openai/gpt-6-luna@openai,1,0.286,1,,measured,A3 agent,
+E1-04,eA,openai/gpt-6-luna@openai,0,0,0.041,,measured,A3 agent,
+E1-04,kappa,openai/gpt-6-luna@openai,1.201,1,12,,measured,A3 agent,
+E1-04,eAI,typesafe/jev-1.13@openrouter,0.39,0,0.4463,errors per case,measured,A3 domestic,
+E1-04,A,typesafe/jev-1.13@openrouter,0.66,0.598,0.721,AUROC,measured,A3 domestic,
+E1-04,cAI,typesafe/jev-1.13@openrouter,5.71774e-05,5.71774e-05,5.71774e-05,EUR per case,measured,A3 domestic,
+E1-04,eAI_regime_full,anthropic/claude-opus-5.5@anthropic,0,0,0,errors per case,measured,A2 policy-tolerance,
+E1-04,eAI_regime_none,anthropic/claude-opus-5.5@anthropic,1,1,1,errors per case,measured,A2 policy-tolerance,
+E1-04,eAI_regime_partial,anthropic/claude-opus-5.5@anthropic,0,0,0,errors per case,measured,A2 policy-tolerance,
+E1-04,eAI_regime_full,google/gemini-3.8-flash@google-ai-studio,0,0,0,errors per case,measured,A2 policy-tolerance,
+E1-04,eAI_regime_none,google/gemini-3.8-flash@google-ai-studio,1,1,1,errors per case,measured,A2 policy-tolerance,
+E1-04,eAI_regime_partial,google/gemini-3.8-flash@google-ai-studio,0,0,0,errors per case,measured,A2 policy-tolerance,
+E1-04,eAI_regime_full,openai/gpt-6-luna@openai,0,0,0,errors per case,measured,A2 policy-tolerance,
+E1-04,eAI_regime_none,openai/gpt-6-luna@openai,1,1,1,errors per case,measured,A2 policy-tolerance,
+E1-04,eAI_regime_partial,openai/gpt-6-luna@openai,0.02,0.02,0.02,errors per case,measured,A2 policy-tolerance,
+E1-04,eAI_regime_full,typesafe/jev-1.13@openrouter,0.53,0.53,0.53,errors per case,measured,A2 policy-tolerance,
+E1-04,eAI_regime_none,typesafe/jev-1.13@openrouter,0.55,0.55,0.55,errors per case,measured,A2 policy-tolerance,
+E1-04,eAI_regime_partial,typesafe/jev-1.13@openrouter,0.21,0.21,0.21,errors per case,measured,A2 policy-tolerance,
+E1-05,V_i,,800,300,2000,,assumption (Stage 4),V_i tier M,
+E1-05,L_i,,20,10,50,,assumption (Stage 4),L_i tier L1,
+E1-05,phi_i,,0.6,0.4,0.8,,assumption (Stage 4),phi_i tier medium,
+E1-05,q (= eH),,0.03,0.015,0.06,errors per case,assumption,eH policy-decision,
+E1-05,h0,,0.0833333,0.0416667,0.166667,hours per case,assumption,h0 policy-decision,
+E1-05,hR,,0.0631666,0.0157917,0.252667,hours per case,sourced+assumption,hR_ratio x h0,
+E1-05,mu,,0,0,0.0333334,hours per case,assumption,mu_frac x h0,
+E1-05,feasible_modes,,,,,,assumption (Stage 4),task-catalogue.csv,M0 M1 M2a M2b M3 M4
+E1-05,eAI,anthropic/claude-opus-5.5@anthropic,0,0,0.0188,errors per case,measured,A8 returns,
+E1-05,A,anthropic/claude-opus-5.5@anthropic,0.685,0.5,0.782,AUROC,measured,A8 returns,
+E1-05,cAI,anthropic/claude-opus-5.5@anthropic,0.00552714,0.00552714,0.00552714,EUR per case,measured,A8 returns,
+E1-05,pi,anthropic/claude-opus-5.5@anthropic,1,0.286,1,,measured,A3 agent,borrowed-A3
+E1-05,eA,anthropic/claude-opus-5.5@anthropic,0,0,0.041,,measured,A3 agent,borrowed-A3
+E1-05,kappa,anthropic/claude-opus-5.5@anthropic,1.683,1,12,,measured,A3 agent,borrowed-A3
+E1-05,eAI,google/gemini-3.8-flash@google-ai-studio,0,0,0.0188,errors per case,measured,A8 returns,
+E1-05,A,google/gemini-3.8-flash@google-ai-studio,0.685,0.5,0.782,AUROC,measured,A8 returns,
+E1-05,cAI,google/gemini-3.8-flash@google-ai-studio,0.00147188,0.00147188,0.00147188,EUR per case,measured,A8 returns,
+E1-05,pi,google/gemini-3.8-flash@google-ai-studio,1,0.286,1,,measured,A3 agent,borrowed-A3
+E1-05,eA,google/gemini-3.8-flash@google-ai-studio,0,0,0.041,,measured,A3 agent,borrowed-A3
+E1-05,kappa,google/gemini-3.8-flash@google-ai-studio,1.692,1,12,,measured,A3 agent,borrowed-A3
+E1-05,eAI,openai/gpt-6-luna@openai,0,0,0.0188,errors per case,measured,A8 returns,
+E1-05,A,openai/gpt-6-luna@openai,0.685,0.5,0.782,AUROC,measured,A8 returns,
+E1-05,cAI,openai/gpt-6-luna@openai,9.96272e-05,9.96272e-05,9.96272e-05,EUR per case,measured,A8 returns,
+E1-05,pi,openai/gpt-6-luna@openai,1,0.286,1,,measured,A3 agent,borrowed-A3
+E1-05,eA,openai/gpt-6-luna@openai,0,0,0.041,,measured,A3 agent,borrowed-A3
+E1-05,kappa,openai/gpt-6-luna@openai,1.201,1,12,,measured,A3 agent,borrowed-A3
+E1-05,eAI,typesafe/jev-1.13@openrouter,0.075,0,0.12,errors per case,measured,A8 returns,
+E1-05,A,typesafe/jev-1.13@openrouter,0.949,0.916,0.977,AUROC,measured,A8 returns,
+E1-05,cAI,typesafe/jev-1.13@openrouter,3.55193e-05,3.55193e-05,3.55193e-05,EUR per case,measured,A8 returns,
+E1-05,eAI_regime_full,anthropic/claude-opus-5.5@anthropic,0,0,0,errors per case,measured,A2 policy-returns,
+E1-05,eAI_regime_none,anthropic/claude-opus-5.5@anthropic,1,1,1,errors per case,measured,A2 policy-returns,
+E1-05,eAI_regime_partial,anthropic/claude-opus-5.5@anthropic,0,0,0,errors per case,measured,A2 policy-returns,
+E1-05,eAI_regime_full,google/gemini-3.8-flash@google-ai-studio,0,0,0,errors per case,measured,A2 policy-returns,
+E1-05,eAI_regime_none,google/gemini-3.8-flash@google-ai-studio,1,1,1,errors per case,measured,A2 policy-returns,
+E1-05,eAI_regime_partial,google/gemini-3.8-flash@google-ai-studio,0,0,0,errors per case,measured,A2 policy-returns,
+E1-05,eAI_regime_full,openai/gpt-6-luna@openai,0,0,0,errors per case,measured,A2 policy-returns,
+E1-05,eAI_regime_none,openai/gpt-6-luna@openai,1,1,1,errors per case,measured,A2 policy-returns,
+E1-05,eAI_regime_partial,openai/gpt-6-luna@openai,0,0,0,errors per case,measured,A2 policy-returns,
+E1-05,eAI_regime_full,typesafe/jev-1.13@openrouter,0.05,0.05,0.05,errors per case,measured,A2 policy-returns,
+E1-05,eAI_regime_none,typesafe/jev-1.13@openrouter,1,1,1,errors per case,measured,A2 policy-returns,
+E1-05,eAI_regime_partial,typesafe/jev-1.13@openrouter,0.01,0.01,0.01,errors per case,measured,A2 policy-returns,
+E1-06,V_i,,100,30,300,,assumption (Stage 4),V_i tier L,
+E1-06,L_i,,20,10,50,,assumption (Stage 4),L_i tier L1,
+E1-06,phi_i,,0.6,0.4,0.8,,assumption (Stage 4),phi_i tier medium,
+E1-06,q (= eH),,0.03,0.015,0.06,errors per case,assumption,eH policy-decision,
+E1-06,h0,,0.0833333,0.0416667,0.166667,hours per case,assumption,h0 policy-decision,
+E1-06,hR,,0.0631666,0.0157917,0.252667,hours per case,sourced+assumption,hR_ratio x h0,
+E1-06,mu,,0,0,0.0333334,hours per case,assumption,mu_frac x h0,
+E1-06,feasible_modes,,,,,,assumption (Stage 4),task-catalogue.csv,M0 M1 M2a M2b M3 M4
+E1-06,eAI,anthropic/claude-opus-5.5@anthropic,0,0,0.0188,errors per case,measured,A8 returns,
+E1-06,A,anthropic/claude-opus-5.5@anthropic,0.685,0.5,0.782,AUROC,measured,A8 returns,
+E1-06,cAI,anthropic/claude-opus-5.5@anthropic,0.00552714,0.00552714,0.00552714,EUR per case,measured,A8 returns,
+E1-06,pi,anthropic/claude-opus-5.5@anthropic,1,0.286,1,,measured,A3 agent,borrowed-A3
+E1-06,eA,anthropic/claude-opus-5.5@anthropic,0,0,0.041,,measured,A3 agent,borrowed-A3
+E1-06,kappa,anthropic/claude-opus-5.5@anthropic,1.683,1,12,,measured,A3 agent,borrowed-A3
+E1-06,eAI,google/gemini-3.8-flash@google-ai-studio,0,0,0.0188,errors per case,measured,A8 returns,
+E1-06,A,google/gemini-3.8-flash@google-ai-studio,0.685,0.5,0.782,AUROC,measured,A8 returns,
+E1-06,cAI,google/gemini-3.8-flash@google-ai-studio,0.00147188,0.00147188,0.00147188,EUR per case,measured,A8 returns,
+E1-06,pi,google/gemini-3.8-flash@google-ai-studio,1,0.286,1,,measured,A3 agent,borrowed-A3
+E1-06,eA,google/gemini-3.8-flash@google-ai-studio,0,0,0.041,,measured,A3 agent,borrowed-A3
+E1-06,kappa,google/gemini-3.8-flash@google-ai-studio,1.692,1,12,,measured,A3 agent,borrowed-A3
+E1-06,eAI,openai/gpt-6-luna@openai,0,0,0.0188,errors per case,measured,A8 returns,
+E1-06,A,openai/gpt-6-luna@openai,0.685,0.5,0.782,AUROC,measured,A8 returns,
+E1-06,cAI,openai/gpt-6-luna@openai,9.96272e-05,9.96272e-05,9.96272e-05,EUR per case,measured,A8 returns,
+E1-06,pi,openai/gpt-6-luna@openai,1,0.286,1,,measured,A3 agent,borrowed-A3
+E1-06,eA,openai/gpt-6-luna@openai,0,0,0.041,,measured,A3 agent,borrowed-A3
+E1-06,kappa,openai/gpt-6-luna@openai,1.201,1,12,,measured,A3 agent,borrowed-A3
+E1-06,eAI,typesafe/jev-1.13@openrouter,0.075,0,0.12,errors per case,measured,A8 returns,
+E1-06,A,typesafe/jev-1.13@openrouter,0.949,0.916,0.977,AUROC,measured,A8 returns,
+E1-06,cAI,typesafe/jev-1.13@openrouter,3.55193e-05,3.55193e-05,3.55193e-05,EUR per case,measured,A8 returns,
+E2-01,V_i,,4000,2000,10000,,assumption (Stage 4),V_i tier H,
+E2-01,L_i,,100,50,250,,assumption (Stage 4),L_i tier L2,
+E2-01,phi_i,,0.6,0.4,0.8,,assumption (Stage 4),phi_i tier medium,
+E2-01,q (= eH),,0.0940813,0.0172743,0.24901,errors per case,sourced+assumption,eH data-capture,
+E2-01,h0,,0.05606,0.026191,0.13678,hours per case,sourced+assumption,h0 data-capture,
+E2-01,hR,,0.0266627,0.0108323,0.0833133,hours per case,sourced+assumption,hR data-capture,
+E2-01,mu,,0,0,0.027356,hours per case,assumption,mu_frac x h0,
+E2-01,feasible_modes,,,,,,assumption (Stage 4),task-catalogue.csv,M0 M1 M2a M2b M3 M4
+E2-01,eAI,anthropic/claude-opus-5.5@anthropic,0,0,0.0126,errors per case,measured,A4 capture,
+E2-01,A,anthropic/claude-opus-5.5@anthropic,0.685,0.5,0.782,AUROC,measured,A4 capture,
+E2-01,cAI,anthropic/claude-opus-5.5@anthropic,0.0111175,0.0111175,0.0111175,EUR per case,measured,A4 capture,
+E2-01,pi,anthropic/claude-opus-5.5@anthropic,1,0.286,1,,measured,A3 agent,borrowed-A3
+E2-01,eA,anthropic/claude-opus-5.5@anthropic,0,0,0.041,,measured,A3 agent,borrowed-A3
+E2-01,kappa,anthropic/claude-opus-5.5@anthropic,1.683,1,12,,measured,A3 agent,borrowed-A3
+E2-01,eAI,google/gemini-3.8-flash@google-ai-studio,0,0,0.0126,errors per case,measured,A4 capture,
+E2-01,A,google/gemini-3.8-flash@google-ai-studio,0.685,0.5,0.782,AUROC,measured,A4 capture,
+E2-01,cAI,google/gemini-3.8-flash@google-ai-studio,0.00310317,0.00310317,0.00310317,EUR per case,measured,A4 capture,
+E2-01,pi,google/gemini-3.8-flash@google-ai-studio,1,0.286,1,,measured,A3 agent,borrowed-A3
+E2-01,eA,google/gemini-3.8-flash@google-ai-studio,0,0,0.041,,measured,A3 agent,borrowed-A3
+E2-01,kappa,google/gemini-3.8-flash@google-ai-studio,1.692,1,12,,measured,A3 agent,borrowed-A3
+E2-01,eAI,openai/gpt-6-luna@openai,0,0,0.0126,errors per case,measured,A4 capture,
+E2-01,A,openai/gpt-6-luna@openai,0.685,0.5,0.782,AUROC,measured,A4 capture,
+E2-01,cAI,openai/gpt-6-luna@openai,0.000234774,0.000234774,0.000234774,EUR per case,measured,A4 capture,
+E2-01,pi,openai/gpt-6-luna@openai,1,0.286,1,,measured,A3 agent,borrowed-A3
+E2-01,eA,openai/gpt-6-luna@openai,0,0,0.041,,measured,A3 agent,borrowed-A3
+E2-01,kappa,openai/gpt-6-luna@openai,1.201,1,12,,measured,A3 agent,borrowed-A3
+E2-02,V_i,,4000,2000,10000,,assumption (Stage 4),V_i tier H,
+E2-02,L_i,,100,50,250,,assumption (Stage 4),L_i tier L2,
+E2-02,phi_i,,0.85,0.7,0.95,,assumption (Stage 4),phi_i tier high,
+E2-02,q (= eH),,0.03,0.015,0.06,errors per case,assumption,eH availability,
+E2-02,h0,,0.05,0.025,0.1,hours per case,assumption,h0 availability,
+E2-02,hR,,0.0379,0.009475,0.1516,hours per case,sourced+assumption,hR_ratio x h0,
+E2-02,mu,,0,0,0.02,hours per case,assumption,mu_frac x h0,
+E2-02,feasible_modes,,,,,,assumption (Stage 4),task-catalogue.csv,M0 M1 M2a M2b M3 M4
+E2-02,eAI,anthropic/claude-opus-5.5@anthropic,0,0,0.0126,errors per case,measured,A5 promise,
+E2-02,A,anthropic/claude-opus-5.5@anthropic,0.685,0.5,0.782,AUROC,measured,A5 promise,
+E2-02,cAI,anthropic/claude-opus-5.5@anthropic,0.0152395,0.0152395,0.0152395,EUR per case,measured,A5 promise,
+E2-02,pi,anthropic/claude-opus-5.5@anthropic,1,0.286,1,,measured,A5 agent,
+E2-02,eA,anthropic/claude-opus-5.5@anthropic,0,0,0.041,,measured,A5 agent,
+E2-02,kappa,anthropic/claude-opus-5.5@anthropic,1.468,1,12,,measured,A5 agent,
+E2-02,eAI,google/gemini-3.8-flash@google-ai-studio,0.0033,0,0.0186,errors per case,measured,A5 promise,
+E2-02,A,google/gemini-3.8-flash@google-ai-studio,0.685,0.5,0.782,AUROC,measured,A5 promise,
+E2-02,cAI,google/gemini-3.8-flash@google-ai-studio,0.0101663,0.0101663,0.0101663,EUR per case,measured,A5 promise,
+E2-02,pi,google/gemini-3.8-flash@google-ai-studio,1,0.286,1,,measured,A5 agent,
+E2-02,eA,google/gemini-3.8-flash@google-ai-studio,0,0,0.041,,measured,A5 agent,
+E2-02,kappa,google/gemini-3.8-flash@google-ai-studio,1.945,1,12,,measured,A5 agent,
+E2-02,eAI,openai/gpt-6-luna@openai,0.05,0,0.0808,errors per case,measured,A5 promise,
+E2-02,A,openai/gpt-6-luna@openai,0.583,0.455,0.728,AUROC,measured,A5 promise,
+E2-02,cAI,openai/gpt-6-luna@openai,0.00030408,0.00030408,0.00030408,EUR per case,measured,A5 promise,
+E2-02,pi,openai/gpt-6-luna@openai,1,0.286,1,,measured,A5 agent,
+E2-02,eA,openai/gpt-6-luna@openai,0.025,0.0107,0.0572,,measured,A5 agent,
+E2-02,kappa,openai/gpt-6-luna@openai,1.151,1,12,,measured,A5 agent,
+E2-03,V_i,,800,300,2000,,assumption (Stage 4),V_i tier M,
+E2-03,L_i,,100,50,250,,assumption (Stage 4),L_i tier L2,
+E2-03,phi_i,,0.6,0.4,0.8,,assumption (Stage 4),phi_i tier medium,
+E2-03,q (= eH),,0.05,0.025,0.1,errors per case,assumption,eH allocation,
+E2-03,h0,,0.166667,0.0833333,0.333333,hours per case,assumption,h0 allocation,
+E2-03,hR,,0.126334,0.0315833,0.505333,hours per case,sourced+assumption,hR_ratio x h0,
+E2-03,mu,,0,0,0.0666666,hours per case,assumption,mu_frac x h0,
+E2-03,feasible_modes,,,,,,assumption (Stage 4),task-catalogue.csv,M0 M1 M2a M2b M3 M4
+E2-03,eAI,anthropic/claude-opus-5.5@anthropic,0,0,0.0188,errors per case,measured,A5 allocate,
+E2-03,A,anthropic/claude-opus-5.5@anthropic,0.685,0.5,0.782,AUROC,measured,A5 allocate,
+E2-03,cAI,anthropic/claude-opus-5.5@anthropic,0.00937102,0.00937102,0.00937102,EUR per case,measured,A5 allocate,
+E2-03,pi,anthropic/claude-opus-5.5@anthropic,1,0.286,1,,measured,A5 agent,
+E2-03,eA,anthropic/claude-opus-5.5@anthropic,0,0,0.041,,measured,A5 agent,
+E2-03,kappa,anthropic/claude-opus-5.5@anthropic,1.468,1,12,,measured,A5 agent,
+E2-03,eAI,google/gemini-3.8-flash@google-ai-studio,0,0,0.0188,errors per case,measured,A5 allocate,
+E2-03,A,google/gemini-3.8-flash@google-ai-studio,0.685,0.5,0.782,AUROC,measured,A5 allocate,
+E2-03,cAI,google/gemini-3.8-flash@google-ai-studio,0.00394091,0.00394091,0.00394091,EUR per case,measured,A5 allocate,
+E2-03,pi,google/gemini-3.8-flash@google-ai-studio,1,0.286,1,,measured,A5 agent,
+E2-03,eA,google/gemini-3.8-flash@google-ai-studio,0,0,0.041,,measured,A5 agent,
+E2-03,kappa,google/gemini-3.8-flash@google-ai-studio,1.945,1,12,,measured,A5 agent,
+E2-03,eAI,openai/gpt-6-luna@openai,0.055,0,0.0958,errors per case,measured,A5 allocate,
+E2-03,A,openai/gpt-6-luna@openai,0.5,0.5,0.5,AUROC,measured,A5 allocate,
+E2-03,cAI,openai/gpt-6-luna@openai,0.000155072,0.000155072,0.000155072,EUR per case,measured,A5 allocate,
+E2-03,pi,openai/gpt-6-luna@openai,1,0.286,1,,measured,A5 agent,
+E2-03,eA,openai/gpt-6-luna@openai,0.025,0.0107,0.0572,,measured,A5 agent,
+E2-03,kappa,openai/gpt-6-luna@openai,1.151,1,12,,measured,A5 agent,
+E2-04,V_i,,800,300,2000,,assumption (Stage 4),V_i tier M,
+E2-04,L_i,,500,250,1500,,assumption (Stage 4),L_i tier L3,
+E2-04,phi_i,,0.85,0.7,0.95,,assumption (Stage 4),phi_i tier high,
+E2-04,q (= eH),,0.03,0.015,0.06,errors per case,assumption,eH quantity,
+E2-04,h0,,0.05,0.025,0.1,hours per case,assumption,h0 quantity,
+E2-04,hR,,0.0379,0.009475,0.1516,hours per case,sourced+assumption,hR_ratio x h0,
+E2-04,mu,,0,0,0.02,hours per case,assumption,mu_frac x h0,
+E2-04,feasible_modes,,,,,,assumption (Stage 4),task-catalogue.csv,M0 M1 M2a M2b M3 M4
+E2-04,eAI,anthropic/claude-opus-5.5@anthropic,0.0633,0,0.0968,errors per case,measured,A6 order_up_to,
+E2-04,A,anthropic/claude-opus-5.5@anthropic,0.396,0.288,0.502,AUROC,measured,A6 order_up_to,
+E2-04,cAI,anthropic/claude-opus-5.5@anthropic,0.00503594,0.00503594,0.00503594,EUR per case,measured,A6 order_up_to,
+E2-04,pi,anthropic/claude-opus-5.5@anthropic,1,0.286,1,,measured,A5 agent,borrowed-A5
+E2-04,eA,anthropic/claude-opus-5.5@anthropic,0,0,0.041,,measured,A5 agent,borrowed-A5
+E2-04,kappa,anthropic/claude-opus-5.5@anthropic,1.468,1,12,,measured,A5 agent,borrowed-A5
+E2-04,eAI,google/gemini-3.8-flash@google-ai-studio,0,0,0.0126,errors per case,measured,A6 order_up_to,
+E2-04,A,google/gemini-3.8-flash@google-ai-studio,0.685,0.5,0.782,AUROC,measured,A6 order_up_to,
+E2-04,cAI,google/gemini-3.8-flash@google-ai-studio,0.00220046,0.00220046,0.00220046,EUR per case,measured,A6 order_up_to,
+E2-04,pi,google/gemini-3.8-flash@google-ai-studio,1,0.286,1,,measured,A5 agent,borrowed-A5
+E2-04,eA,google/gemini-3.8-flash@google-ai-studio,0,0,0.041,,measured,A5 agent,borrowed-A5
+E2-04,kappa,google/gemini-3.8-flash@google-ai-studio,1.945,1,12,,measured,A5 agent,borrowed-A5
+E2-04,eAI,openai/gpt-6-luna@openai,0.0233,0,0.0474,errors per case,measured,A6 order_up_to,
+E2-04,A,openai/gpt-6-luna@openai,0.685,0.5,0.782,AUROC,measured,A6 order_up_to,
+E2-04,cAI,openai/gpt-6-luna@openai,9.0964e-05,9.0964e-05,9.0964e-05,EUR per case,measured,A6 order_up_to,
+E2-04,pi,openai/gpt-6-luna@openai,1,0.286,1,,measured,A5 agent,borrowed-A5
+E2-04,eA,openai/gpt-6-luna@openai,0.025,0.0107,0.0572,,measured,A5 agent,borrowed-A5
+E2-04,kappa,openai/gpt-6-luna@openai,1.151,1,12,,measured,A5 agent,borrowed-A5
+E2-05,V_i,,800,300,2000,,assumption (Stage 4),V_i tier M,
+E2-05,L_i,,20,10,50,,assumption (Stage 4),L_i tier L1,
+E2-05,phi_i,,0.85,0.7,0.95,,assumption (Stage 4),phi_i tier high,
+E2-05,q (= eH),,0.03,0.015,0.06,errors per case,assumption,eH matching,
+E2-05,h0,,0.0666667,0.0333333,0.133333,hours per case,assumption,h0 matching,
+E2-05,hR,,0.0505334,0.0126333,0.202133,hours per case,sourced+assumption,hR_ratio x h0,
+E2-05,mu,,0,0,0.0266666,hours per case,assumption,mu_frac x h0,
+E2-05,feasible_modes,,,,,,assumption (Stage 4),task-catalogue.csv,M0 M1 M2a M2b M3 M4
+E2-05,eAI,anthropic/claude-opus-5.5@anthropic,0,0,0.0126,errors per case,measured,A3 domestic,
+E2-05,A,anthropic/claude-opus-5.5@anthropic,0.685,0.5,0.782,AUROC,measured,A3 domestic,
+E2-05,cAI,anthropic/claude-opus-5.5@anthropic,0.0103015,0.0103015,0.0103015,EUR per case,measured,A3 domestic,
+E2-05,pi,anthropic/claude-opus-5.5@anthropic,1,0.286,1,,measured,A3 agent,
+E2-05,eA,anthropic/claude-opus-5.5@anthropic,0,0,0.041,,measured,A3 agent,
+E2-05,kappa,anthropic/claude-opus-5.5@anthropic,1.683,1,12,,measured,A3 agent,
+E2-05,eAI,google/gemini-3.8-flash@google-ai-studio,0,0,0.0126,errors per case,measured,A3 domestic,
+E2-05,A,google/gemini-3.8-flash@google-ai-studio,0.685,0.5,0.782,AUROC,measured,A3 domestic,
+E2-05,cAI,google/gemini-3.8-flash@google-ai-studio,0.00315169,0.00315169,0.00315169,EUR per case,measured,A3 domestic,
+E2-05,pi,google/gemini-3.8-flash@google-ai-studio,1,0.286,1,,measured,A3 agent,
+E2-05,eA,google/gemini-3.8-flash@google-ai-studio,0,0,0.041,,measured,A3 agent,
+E2-05,kappa,google/gemini-3.8-flash@google-ai-studio,1.692,1,12,,measured,A3 agent,
+E2-05,eAI,openai/gpt-6-luna@openai,0,0,0.0126,errors per case,measured,A3 domestic,
+E2-05,A,openai/gpt-6-luna@openai,0.685,0.5,0.782,AUROC,measured,A3 domestic,
+E2-05,cAI,openai/gpt-6-luna@openai,0.000183661,0.000183661,0.000183661,EUR per case,measured,A3 domestic,
+E2-05,pi,openai/gpt-6-luna@openai,1,0.286,1,,measured,A3 agent,
+E2-05,eA,openai/gpt-6-luna@openai,0,0,0.041,,measured,A3 agent,
+E2-05,kappa,openai/gpt-6-luna@openai,1.201,1,12,,measured,A3 agent,
+E2-05,eAI,typesafe/jev-1.13@openrouter,0.39,0,0.4463,errors per case,measured,A3 domestic,
+E2-05,A,typesafe/jev-1.13@openrouter,0.66,0.598,0.721,AUROC,measured,A3 domestic,
+E2-05,cAI,typesafe/jev-1.13@openrouter,5.71774e-05,5.71774e-05,5.71774e-05,EUR per case,measured,A3 domestic,
+E2-06,V_i,,800,300,2000,,assumption (Stage 4),V_i tier M,
+E2-06,L_i,,100,50,250,,assumption (Stage 4),L_i tier L2,
+E2-06,phi_i,,0.85,0.7,0.95,,assumption (Stage 4),phi_i tier high,
+E2-06,q (= eH),,0.03,0.015,0.06,errors per case,assumption,eH matching,
+E2-06,h0,,0.0666667,0.0333333,0.133333,hours per case,assumption,h0 matching,
+E2-06,hR,,0.0505334,0.0126333,0.202133,hours per case,sourced+assumption,hR_ratio x h0,
+E2-06,mu,,0,0,0.0266666,hours per case,assumption,mu_frac x h0,
+E2-06,feasible_modes,,,,,,assumption (Stage 4),task-catalogue.csv,M0 M1 M2a M2b M3 M4
+E2-06,eAI,anthropic/claude-opus-5.5@anthropic,0,0,0.0126,errors per case,measured,A3 domestic,
+E2-06,A,anthropic/claude-opus-5.5@anthropic,0.685,0.5,0.782,AUROC,measured,A3 domestic,
+E2-06,cAI,anthropic/claude-opus-5.5@anthropic,0.0103015,0.0103015,0.0103015,EUR per case,measured,A3 domestic,
+E2-06,pi,anthropic/claude-opus-5.5@anthropic,1,0.286,1,,measured,A3 agent,
+E2-06,eA,anthropic/claude-opus-5.5@anthropic,0,0,0.041,,measured,A3 agent,
+E2-06,kappa,anthropic/claude-opus-5.5@anthropic,1.683,1,12,,measured,A3 agent,
+E2-06,eAI,google/gemini-3.8-flash@google-ai-studio,0,0,0.0126,errors per case,measured,A3 domestic,
+E2-06,A,google/gemini-3.8-flash@google-ai-studio,0.685,0.5,0.782,AUROC,measured,A3 domestic,
+E2-06,cAI,google/gemini-3.8-flash@google-ai-studio,0.00315169,0.00315169,0.00315169,EUR per case,measured,A3 domestic,
+E2-06,pi,google/gemini-3.8-flash@google-ai-studio,1,0.286,1,,measured,A3 agent,
+E2-06,eA,google/gemini-3.8-flash@google-ai-studio,0,0,0.041,,measured,A3 agent,
+E2-06,kappa,google/gemini-3.8-flash@google-ai-studio,1.692,1,12,,measured,A3 agent,
+E2-06,eAI,openai/gpt-6-luna@openai,0,0,0.0126,errors per case,measured,A3 domestic,
+E2-06,A,openai/gpt-6-luna@openai,0.685,0.5,0.782,AUROC,measured,A3 domestic,
+E2-06,cAI,openai/gpt-6-luna@openai,0.000183661,0.000183661,0.000183661,EUR per case,measured,A3 domestic,
+E2-06,pi,openai/gpt-6-luna@openai,1,0.286,1,,measured,A3 agent,
+E2-06,eA,openai/gpt-6-luna@openai,0,0,0.041,,measured,A3 agent,
+E2-06,kappa,openai/gpt-6-luna@openai,1.201,1,12,,measured,A3 agent,
+E2-06,eAI,typesafe/jev-1.13@openrouter,0.39,0,0.4463,errors per case,measured,A3 domestic,
+E2-06,A,typesafe/jev-1.13@openrouter,0.66,0.598,0.721,AUROC,measured,A3 domestic,
+E2-06,cAI,typesafe/jev-1.13@openrouter,5.71774e-05,5.71774e-05,5.71774e-05,EUR per case,measured,A3 domestic,
+E2-06,eAI_regime_full,anthropic/claude-opus-5.5@anthropic,0,0,0,errors per case,measured,A2 policy-tolerance,
+E2-06,eAI_regime_none,anthropic/claude-opus-5.5@anthropic,1,1,1,errors per case,measured,A2 policy-tolerance,
+E2-06,eAI_regime_partial,anthropic/claude-opus-5.5@anthropic,0,0,0,errors per case,measured,A2 policy-tolerance,
+E2-06,eAI_regime_full,google/gemini-3.8-flash@google-ai-studio,0,0,0,errors per case,measured,A2 policy-tolerance,
+E2-06,eAI_regime_none,google/gemini-3.8-flash@google-ai-studio,1,1,1,errors per case,measured,A2 policy-tolerance,
+E2-06,eAI_regime_partial,google/gemini-3.8-flash@google-ai-studio,0,0,0,errors per case,measured,A2 policy-tolerance,
+E2-06,eAI_regime_full,openai/gpt-6-luna@openai,0,0,0,errors per case,measured,A2 policy-tolerance,
+E2-06,eAI_regime_none,openai/gpt-6-luna@openai,1,1,1,errors per case,measured,A2 policy-tolerance,
+E2-06,eAI_regime_partial,openai/gpt-6-luna@openai,0.02,0.02,0.02,errors per case,measured,A2 policy-tolerance,
+E2-06,eAI_regime_full,typesafe/jev-1.13@openrouter,0.53,0.53,0.53,errors per case,measured,A2 policy-tolerance,
+E2-06,eAI_regime_none,typesafe/jev-1.13@openrouter,0.55,0.55,0.55,errors per case,measured,A2 policy-tolerance,
+E2-06,eAI_regime_partial,typesafe/jev-1.13@openrouter,0.21,0.21,0.21,errors per case,measured,A2 policy-tolerance,
+E2-07,V_i,,800,300,2000,,assumption (Stage 4),V_i tier M,
+E2-07,L_i,,100,50,250,,assumption (Stage 4),L_i tier L2,
+E2-07,phi_i,,0.6,0.4,0.8,,assumption (Stage 4),phi_i tier medium,
+E2-07,q (= eH),,0.05,0.025,0.1,errors per case,assumption,eH selection,
+E2-07,h0,,0.166667,0.0833333,0.333333,hours per case,assumption,h0 task E2-07,
+E2-07,hR,,0.126334,0.0315833,0.505333,hours per case,sourced+assumption,hR_ratio x h0,
+E2-07,mu,,0,0,0.0666666,hours per case,assumption,mu_frac x h0,
+E2-07,feasible_modes,,,,,,assumption (Stage 4),task-catalogue.csv,M0 M1 M2a M2b M3 M4
+E2-07,eAI,anthropic/claude-opus-5.5@anthropic,0,0,0.025,errors per case,measured,A7 carrier,
+E2-07,A,anthropic/claude-opus-5.5@anthropic,0.685,0.5,0.782,AUROC,measured,A7 carrier,
+E2-07,cAI,anthropic/claude-opus-5.5@anthropic,0.00617342,0.00617342,0.00617342,EUR per case,measured,A7 carrier,
+E2-07,pi,anthropic/claude-opus-5.5@anthropic,1,0.286,1,,measured,A5 agent,borrowed-A5
+E2-07,eA,anthropic/claude-opus-5.5@anthropic,0,0,0.041,,measured,A5 agent,borrowed-A5
+E2-07,kappa,anthropic/claude-opus-5.5@anthropic,1.468,1,12,,measured,A5 agent,borrowed-A5
+E2-07,eAI,google/gemini-3.8-flash@google-ai-studio,0,0,0.025,errors per case,measured,A7 carrier,
+E2-07,A,google/gemini-3.8-flash@google-ai-studio,0.685,0.5,0.782,AUROC,measured,A7 carrier,
+E2-07,cAI,google/gemini-3.8-flash@google-ai-studio,0.00209217,0.00209217,0.00209217,EUR per case,measured,A7 carrier,
+E2-07,pi,google/gemini-3.8-flash@google-ai-studio,1,0.286,1,,measured,A5 agent,borrowed-A5
+E2-07,eA,google/gemini-3.8-flash@google-ai-studio,0,0,0.041,,measured,A5 agent,borrowed-A5
+E2-07,kappa,google/gemini-3.8-flash@google-ai-studio,1.945,1,12,,measured,A5 agent,borrowed-A5
+E2-07,eAI,openai/gpt-6-luna@openai,0.0067,0,0.0368,errors per case,measured,A7 carrier,
+E2-07,A,openai/gpt-6-luna@openai,0.685,0.5,0.782,AUROC,measured,A7 carrier,
+E2-07,cAI,openai/gpt-6-luna@openai,0.000105691,0.000105691,0.000105691,EUR per case,measured,A7 carrier,
+E2-07,pi,openai/gpt-6-luna@openai,1,0.286,1,,measured,A5 agent,borrowed-A5
+E2-07,eA,openai/gpt-6-luna@openai,0.025,0.0107,0.0572,,measured,A5 agent,borrowed-A5
+E2-07,kappa,openai/gpt-6-luna@openai,1.151,1,12,,measured,A5 agent,borrowed-A5
+E2-07,eAI,typesafe/jev-1.13@openrouter,0.3133,0,0.3914,errors per case,measured,A7 carrier,
+E2-07,A,typesafe/jev-1.13@openrouter,0.804,0.728,0.87,AUROC,measured,A7 carrier,
+E2-07,cAI,typesafe/jev-1.13@openrouter,3.72519e-05,3.72519e-05,3.72519e-05,EUR per case,measured,A7 carrier,
+E2-08,V_i,,4000,2000,10000,,assumption (Stage 4),V_i tier H,
+E2-08,L_i,,20,10,50,,assumption (Stage 4),L_i tier L1,
+E2-08,phi_i,,0.85,0.7,0.95,,assumption (Stage 4),phi_i tier high,
+E2-08,q (= eH),,0.0940813,0.0172743,0.24901,errors per case,sourced+assumption,eH document-generation,
+E2-08,h0,,0.0893933,0.0428577,0.203447,hours per case,sourced+assumption,h0 document-generation,
+E2-08,hR,,0.0266627,0.0108323,0.0833133,hours per case,sourced+assumption,hR document-generation,
+E2-08,mu,,0,0,0.0406894,hours per case,assumption,mu_frac x h0,
+E2-08,feasible_modes,,,,,,assumption (Stage 4),task-catalogue.csv,M0 M1 M2a M2b M3 M4
+E2-08,eAI,anthropic/claude-opus-5.5@anthropic,0,0,0.0126,errors per case,measured,A4 invoice,
+E2-08,A,anthropic/claude-opus-5.5@anthropic,0.685,0.5,0.782,AUROC,measured,A4 invoice,
+E2-08,cAI,anthropic/claude-opus-5.5@anthropic,0.0130694,0.0130694,0.0130694,EUR per case,measured,A4 invoice,
+E2-08,pi,anthropic/claude-opus-5.5@anthropic,1,0.286,1,,measured,A3 agent,borrowed-A3
+E2-08,eA,anthropic/claude-opus-5.5@anthropic,0,0,0.041,,measured,A3 agent,borrowed-A3
+E2-08,kappa,anthropic/claude-opus-5.5@anthropic,1.683,1,12,,measured,A3 agent,borrowed-A3
+E2-08,eAI,google/gemini-3.8-flash@google-ai-studio,0,0,0.0126,errors per case,measured,A4 invoice,
+E2-08,A,google/gemini-3.8-flash@google-ai-studio,0.685,0.5,0.782,AUROC,measured,A4 invoice,
+E2-08,cAI,google/gemini-3.8-flash@google-ai-studio,0.00388286,0.00388286,0.00388286,EUR per case,measured,A4 invoice,
+E2-08,pi,google/gemini-3.8-flash@google-ai-studio,1,0.286,1,,measured,A3 agent,borrowed-A3
+E2-08,eA,google/gemini-3.8-flash@google-ai-studio,0,0,0.041,,measured,A3 agent,borrowed-A3
+E2-08,kappa,google/gemini-3.8-flash@google-ai-studio,1.692,1,12,,measured,A3 agent,borrowed-A3
+E2-08,eAI,openai/gpt-6-luna@openai,0.0233,0,0.0474,errors per case,measured,A4 invoice,
+E2-08,A,openai/gpt-6-luna@openai,0.685,0.5,0.782,AUROC,measured,A4 invoice,
+E2-08,cAI,openai/gpt-6-luna@openai,0.000234774,0.000234774,0.000234774,EUR per case,measured,A4 invoice,
+E2-08,pi,openai/gpt-6-luna@openai,1,0.286,1,,measured,A3 agent,borrowed-A3
+E2-08,eA,openai/gpt-6-luna@openai,0,0,0.041,,measured,A3 agent,borrowed-A3
+E2-08,kappa,openai/gpt-6-luna@openai,1.201,1,12,,measured,A3 agent,borrowed-A3
+E2-09,V_i,,4000,2000,10000,,assumption (Stage 4),V_i tier H,
+E2-09,L_i,,100,50,250,,assumption (Stage 4),L_i tier L2,
+E2-09,phi_i,,0.85,0.7,0.95,,assumption (Stage 4),phi_i tier high,
+E2-09,q (= eH),,0.0940813,0.0172743,0.24901,errors per case,sourced+assumption,eH document-generation,
+E2-09,h0,,0.0893933,0.0428577,0.203447,hours per case,sourced+assumption,h0 document-generation,
+E2-09,hR,,0.0266627,0.0108323,0.0833133,hours per case,sourced+assumption,hR document-generation,
+E2-09,mu,,0,0,0.0406894,hours per case,assumption,mu_frac x h0,
+E2-09,feasible_modes,,,,,,assumption (Stage 4),task-catalogue.csv,M0 M1 M2a M2b M3 M4
+E2-09,eAI,anthropic/claude-opus-5.5@anthropic,0,0,0.0126,errors per case,measured,A4 invoice,
+E2-09,A,anthropic/claude-opus-5.5@anthropic,0.685,0.5,0.782,AUROC,measured,A4 invoice,
+E2-09,cAI,anthropic/claude-opus-5.5@anthropic,0.0130694,0.0130694,0.0130694,EUR per case,measured,A4 invoice,
+E2-09,pi,anthropic/claude-opus-5.5@anthropic,1,0.286,1,,measured,A3 agent,borrowed-A3
+E2-09,eA,anthropic/claude-opus-5.5@anthropic,0,0,0.041,,measured,A3 agent,borrowed-A3
+E2-09,kappa,anthropic/claude-opus-5.5@anthropic,1.683,1,12,,measured,A3 agent,borrowed-A3
+E2-09,eAI,google/gemini-3.8-flash@google-ai-studio,0,0,0.0126,errors per case,measured,A4 invoice,
+E2-09,A,google/gemini-3.8-flash@google-ai-studio,0.685,0.5,0.782,AUROC,measured,A4 invoice,
+E2-09,cAI,google/gemini-3.8-flash@google-ai-studio,0.00388286,0.00388286,0.00388286,EUR per case,measured,A4 invoice,
+E2-09,pi,google/gemini-3.8-flash@google-ai-studio,1,0.286,1,,measured,A3 agent,borrowed-A3
+E2-09,eA,google/gemini-3.8-flash@google-ai-studio,0,0,0.041,,measured,A3 agent,borrowed-A3
+E2-09,kappa,google/gemini-3.8-flash@google-ai-studio,1.692,1,12,,measured,A3 agent,borrowed-A3
+E2-09,eAI,openai/gpt-6-luna@openai,0.0233,0,0.0474,errors per case,measured,A4 invoice,
+E2-09,A,openai/gpt-6-luna@openai,0.685,0.5,0.782,AUROC,measured,A4 invoice,
+E2-09,cAI,openai/gpt-6-luna@openai,0.000234774,0.000234774,0.000234774,EUR per case,measured,A4 invoice,
+E2-09,pi,openai/gpt-6-luna@openai,1,0.286,1,,measured,A3 agent,borrowed-A3
+E2-09,eA,openai/gpt-6-luna@openai,0,0,0.041,,measured,A3 agent,borrowed-A3
+E2-09,kappa,openai/gpt-6-luna@openai,1.201,1,12,,measured,A3 agent,borrowed-A3
+E2-10,V_i,,100,30,300,,assumption (Stage 4),V_i tier L,
+E2-10,L_i,,100,50,250,,assumption (Stage 4),L_i tier L2,
+E2-10,phi_i,,0.6,0.4,0.8,,assumption (Stage 4),phi_i tier medium,
+E2-10,q (= eH),,0.03,0.015,0.06,errors per case,assumption,eH policy-decision,
+E2-10,h0,,0.0833333,0.0416667,0.166667,hours per case,assumption,h0 policy-decision,
+E2-10,hR,,0.0631666,0.0157917,0.252667,hours per case,sourced+assumption,hR_ratio x h0,
+E2-10,mu,,0,0,0.0333334,hours per case,assumption,mu_frac x h0,
+E2-10,feasible_modes,,,,,,assumption (Stage 4),task-catalogue.csv,M0 M1 M2a M2b M3 M4
+E2-10,eAI,anthropic/claude-opus-5.5@anthropic,0,0,0.0188,errors per case,measured,A8 returns,
+E2-10,A,anthropic/claude-opus-5.5@anthropic,0.685,0.5,0.782,AUROC,measured,A8 returns,
+E2-10,cAI,anthropic/claude-opus-5.5@anthropic,0.00552714,0.00552714,0.00552714,EUR per case,measured,A8 returns,
+E2-10,pi,anthropic/claude-opus-5.5@anthropic,1,0.286,1,,measured,A3 agent,borrowed-A3
+E2-10,eA,anthropic/claude-opus-5.5@anthropic,0,0,0.041,,measured,A3 agent,borrowed-A3
+E2-10,kappa,anthropic/claude-opus-5.5@anthropic,1.683,1,12,,measured,A3 agent,borrowed-A3
+E2-10,eAI,google/gemini-3.8-flash@google-ai-studio,0,0,0.0188,errors per case,measured,A8 returns,
+E2-10,A,google/gemini-3.8-flash@google-ai-studio,0.685,0.5,0.782,AUROC,measured,A8 returns,
+E2-10,cAI,google/gemini-3.8-flash@google-ai-studio,0.00147188,0.00147188,0.00147188,EUR per case,measured,A8 returns,
+E2-10,pi,google/gemini-3.8-flash@google-ai-studio,1,0.286,1,,measured,A3 agent,borrowed-A3
+E2-10,eA,google/gemini-3.8-flash@google-ai-studio,0,0,0.041,,measured,A3 agent,borrowed-A3
+E2-10,kappa,google/gemini-3.8-flash@google-ai-studio,1.692,1,12,,measured,A3 agent,borrowed-A3
+E2-10,eAI,openai/gpt-6-luna@openai,0,0,0.0188,errors per case,measured,A8 returns,
+E2-10,A,openai/gpt-6-luna@openai,0.685,0.5,0.782,AUROC,measured,A8 returns,
+E2-10,cAI,openai/gpt-6-luna@openai,9.96272e-05,9.96272e-05,9.96272e-05,EUR per case,measured,A8 returns,
+E2-10,pi,openai/gpt-6-luna@openai,1,0.286,1,,measured,A3 agent,borrowed-A3
+E2-10,eA,openai/gpt-6-luna@openai,0,0,0.041,,measured,A3 agent,borrowed-A3
+E2-10,kappa,openai/gpt-6-luna@openai,1.201,1,12,,measured,A3 agent,borrowed-A3
+E2-10,eAI,typesafe/jev-1.13@openrouter,0.075,0,0.12,errors per case,measured,A8 returns,
+E2-10,A,typesafe/jev-1.13@openrouter,0.949,0.916,0.977,AUROC,measured,A8 returns,
+E2-10,cAI,typesafe/jev-1.13@openrouter,3.55193e-05,3.55193e-05,3.55193e-05,EUR per case,measured,A8 returns,
+E2-10,eAI_regime_full,anthropic/claude-opus-5.5@anthropic,0,0,0,errors per case,measured,A2 policy-returns,
+E2-10,eAI_regime_none,anthropic/claude-opus-5.5@anthropic,1,1,1,errors per case,measured,A2 policy-returns,
+E2-10,eAI_regime_partial,anthropic/claude-opus-5.5@anthropic,0,0,0,errors per case,measured,A2 policy-returns,
+E2-10,eAI_regime_full,google/gemini-3.8-flash@google-ai-studio,0,0,0,errors per case,measured,A2 policy-returns,
+E2-10,eAI_regime_none,google/gemini-3.8-flash@google-ai-studio,1,1,1,errors per case,measured,A2 policy-returns,
+E2-10,eAI_regime_partial,google/gemini-3.8-flash@google-ai-studio,0,0,0,errors per case,measured,A2 policy-returns,
+E2-10,eAI_regime_full,openai/gpt-6-luna@openai,0,0,0,errors per case,measured,A2 policy-returns,
+E2-10,eAI_regime_none,openai/gpt-6-luna@openai,1,1,1,errors per case,measured,A2 policy-returns,
+E2-10,eAI_regime_partial,openai/gpt-6-luna@openai,0,0,0,errors per case,measured,A2 policy-returns,
+E2-10,eAI_regime_full,typesafe/jev-1.13@openrouter,0.05,0.05,0.05,errors per case,measured,A2 policy-returns,
+E2-10,eAI_regime_none,typesafe/jev-1.13@openrouter,1,1,1,errors per case,measured,A2 policy-returns,
+E2-10,eAI_regime_partial,typesafe/jev-1.13@openrouter,0.01,0.01,0.01,errors per case,measured,A2 policy-returns,
+E2-11,V_i,,100,30,300,,assumption (Stage 4),V_i tier L,
+E2-11,L_i,,100,50,250,,assumption (Stage 4),L_i tier L2,
+E2-11,phi_i,,0.3,0.1,0.5,,assumption (Stage 4),phi_i tier low,
+E2-11,q (= eH),,0.03,0.015,0.06,errors per case,assumption,eH policy-decision,
+E2-11,h0,,0.0833333,0.0416667,0.166667,hours per case,assumption,h0 policy-decision,
+E2-11,hR,,0.0631666,0.0157917,0.252667,hours per case,sourced+assumption,hR_ratio x h0,
+E2-11,mu,,0,0,0.0333334,hours per case,assumption,mu_frac x h0,
+E2-11,feasible_modes,,,,,,assumption (Stage 4),task-catalogue.csv,M0 M1 M2a M2b M3 M4
+E2-11,eAI,anthropic/claude-opus-5.5@anthropic,0,0,0.025,errors per case,measured,A8 disposition,
+E2-11,A,anthropic/claude-opus-5.5@anthropic,0.685,0.5,0.782,AUROC,measured,A8 disposition,
+E2-11,cAI,anthropic/claude-opus-5.5@anthropic,0.00560338,0.00560338,0.00560338,EUR per case,measured,A8 disposition,
+E2-11,pi,anthropic/claude-opus-5.5@anthropic,1,0.286,1,,measured,A3 agent,borrowed-A3
+E2-11,eA,anthropic/claude-opus-5.5@anthropic,0,0,0.041,,measured,A3 agent,borrowed-A3
+E2-11,kappa,anthropic/claude-opus-5.5@anthropic,1.683,1,12,,measured,A3 agent,borrowed-A3
+E2-11,eAI,google/gemini-3.8-flash@google-ai-studio,0,0,0.025,errors per case,measured,A8 disposition,
+E2-11,A,google/gemini-3.8-flash@google-ai-studio,0.685,0.5,0.782,AUROC,measured,A8 disposition,
+E2-11,cAI,google/gemini-3.8-flash@google-ai-studio,0.0013454,0.0013454,0.0013454,EUR per case,measured,A8 disposition,
+E2-11,pi,google/gemini-3.8-flash@google-ai-studio,1,0.286,1,,measured,A3 agent,borrowed-A3
+E2-11,eA,google/gemini-3.8-flash@google-ai-studio,0,0,0.041,,measured,A3 agent,borrowed-A3
+E2-11,kappa,google/gemini-3.8-flash@google-ai-studio,1.692,1,12,,measured,A3 agent,borrowed-A3
+E2-11,eAI,openai/gpt-6-luna@openai,0.06,0,0.1101,errors per case,measured,A8 disposition,
+E2-11,A,openai/gpt-6-luna@openai,0.685,0.5,0.782,AUROC,measured,A8 disposition,
+E2-11,cAI,openai/gpt-6-luna@openai,9.35629e-05,9.35629e-05,9.35629e-05,EUR per case,measured,A8 disposition,
+E2-11,pi,openai/gpt-6-luna@openai,1,0.286,1,,measured,A3 agent,borrowed-A3
+E2-11,eA,openai/gpt-6-luna@openai,0,0,0.041,,measured,A3 agent,borrowed-A3
+E2-11,kappa,openai/gpt-6-luna@openai,1.201,1,12,,measured,A3 agent,borrowed-A3
+E2-11,eAI,typesafe/jev-1.13@openrouter,0.0867,0,0.1426,errors per case,measured,A8 disposition,
+E2-11,A,typesafe/jev-1.13@openrouter,0.901,0.815,0.967,AUROC,measured,A8 disposition,
+E2-11,cAI,typesafe/jev-1.13@openrouter,3.37866e-05,3.37866e-05,3.37866e-05,EUR per case,measured,A8 disposition,
+E3-01,V_i,,800,300,2000,,assumption (Stage 4),V_i tier M,
+E3-01,L_i,,500,250,1500,,assumption (Stage 4),L_i tier L3,
+E3-01,phi_i,,0.6,0.4,0.8,,assumption (Stage 4),phi_i tier medium,
+E3-01,q (= eH),,0.0940813,0.0172743,0.24901,errors per case,sourced+assumption,eH data-capture,
+E3-01,h0,,0.05606,0.026191,0.13678,hours per case,sourced+assumption,h0 data-capture,
+E3-01,hR,,0.0266627,0.0108323,0.0833133,hours per case,sourced+assumption,hR data-capture,
+E3-01,mu,,0,0,0.027356,hours per case,assumption,mu_frac x h0,
+E3-01,feasible_modes,,,,,,assumption (Stage 4),task-catalogue.csv,M0 M1 M2a M2b M3 M4
+E3-01,eAI,anthropic/claude-opus-5.5@anthropic,0,0,0.0126,errors per case,measured,A4 capture,
+E3-01,A,anthropic/claude-opus-5.5@anthropic,0.685,0.5,0.782,AUROC,measured,A4 capture,
+E3-01,cAI,anthropic/claude-opus-5.5@anthropic,0.0111175,0.0111175,0.0111175,EUR per case,measured,A4 capture,
+E3-01,pi,anthropic/claude-opus-5.5@anthropic,1,0.286,1,,measured,A3 agent,borrowed-A3
+E3-01,eA,anthropic/claude-opus-5.5@anthropic,0,0,0.041,,measured,A3 agent,borrowed-A3
+E3-01,kappa,anthropic/claude-opus-5.5@anthropic,1.683,1,12,,measured,A3 agent,borrowed-A3
+E3-01,eAI,google/gemini-3.8-flash@google-ai-studio,0,0,0.0126,errors per case,measured,A4 capture,
+E3-01,A,google/gemini-3.8-flash@google-ai-studio,0.685,0.5,0.782,AUROC,measured,A4 capture,
+E3-01,cAI,google/gemini-3.8-flash@google-ai-studio,0.00310317,0.00310317,0.00310317,EUR per case,measured,A4 capture,
+E3-01,pi,google/gemini-3.8-flash@google-ai-studio,1,0.286,1,,measured,A3 agent,borrowed-A3
+E3-01,eA,google/gemini-3.8-flash@google-ai-studio,0,0,0.041,,measured,A3 agent,borrowed-A3
+E3-01,kappa,google/gemini-3.8-flash@google-ai-studio,1.692,1,12,,measured,A3 agent,borrowed-A3
+E3-01,eAI,openai/gpt-6-luna@openai,0,0,0.0126,errors per case,measured,A4 capture,
+E3-01,A,openai/gpt-6-luna@openai,0.685,0.5,0.782,AUROC,measured,A4 capture,
+E3-01,cAI,openai/gpt-6-luna@openai,0.000234774,0.000234774,0.000234774,EUR per case,measured,A4 capture,
+E3-01,pi,openai/gpt-6-luna@openai,1,0.286,1,,measured,A3 agent,borrowed-A3
+E3-01,eA,openai/gpt-6-luna@openai,0,0,0.041,,measured,A3 agent,borrowed-A3
+E3-01,kappa,openai/gpt-6-luna@openai,1.201,1,12,,measured,A3 agent,borrowed-A3
+E3-02,V_i,,800,300,2000,,assumption (Stage 4),V_i tier M,
+E3-02,L_i,,500,250,1500,,assumption (Stage 4),L_i tier L3,
+E3-02,phi_i,,0.85,0.7,0.95,,assumption (Stage 4),phi_i tier high,
+E3-02,q (= eH),,0.03,0.015,0.06,errors per case,assumption,eH availability,
+E3-02,h0,,0.05,0.025,0.1,hours per case,assumption,h0 availability,
+E3-02,hR,,0.0379,0.009475,0.1516,hours per case,sourced+assumption,hR_ratio x h0,
+E3-02,mu,,0,0,0.02,hours per case,assumption,mu_frac x h0,
+E3-02,feasible_modes,,,,,,assumption (Stage 4),task-catalogue.csv,M0 M1 M2a M2b M3 M4
+E3-02,eAI,anthropic/claude-opus-5.5@anthropic,0,0,0.0126,errors per case,measured,A5 promise,
+E3-02,A,anthropic/claude-opus-5.5@anthropic,0.685,0.5,0.782,AUROC,measured,A5 promise,
+E3-02,cAI,anthropic/claude-opus-5.5@anthropic,0.0152395,0.0152395,0.0152395,EUR per case,measured,A5 promise,
+E3-02,pi,anthropic/claude-opus-5.5@anthropic,1,0.286,1,,measured,A5 agent,
+E3-02,eA,anthropic/claude-opus-5.5@anthropic,0,0,0.041,,measured,A5 agent,
+E3-02,kappa,anthropic/claude-opus-5.5@anthropic,1.468,1,12,,measured,A5 agent,
+E3-02,eAI,google/gemini-3.8-flash@google-ai-studio,0.0033,0,0.0186,errors per case,measured,A5 promise,
+E3-02,A,google/gemini-3.8-flash@google-ai-studio,0.685,0.5,0.782,AUROC,measured,A5 promise,
+E3-02,cAI,google/gemini-3.8-flash@google-ai-studio,0.0101663,0.0101663,0.0101663,EUR per case,measured,A5 promise,
+E3-02,pi,google/gemini-3.8-flash@google-ai-studio,1,0.286,1,,measured,A5 agent,
+E3-02,eA,google/gemini-3.8-flash@google-ai-studio,0,0,0.041,,measured,A5 agent,
+E3-02,kappa,google/gemini-3.8-flash@google-ai-studio,1.945,1,12,,measured,A5 agent,
+E3-02,eAI,openai/gpt-6-luna@openai,0.05,0,0.0808,errors per case,measured,A5 promise,
+E3-02,A,openai/gpt-6-luna@openai,0.583,0.455,0.728,AUROC,measured,A5 promise,
+E3-02,cAI,openai/gpt-6-luna@openai,0.00030408,0.00030408,0.00030408,EUR per case,measured,A5 promise,
+E3-02,pi,openai/gpt-6-luna@openai,1,0.286,1,,measured,A5 agent,
+E3-02,eA,openai/gpt-6-luna@openai,0.025,0.0107,0.0572,,measured,A5 agent,
+E3-02,kappa,openai/gpt-6-luna@openai,1.151,1,12,,measured,A5 agent,
+E3-03,V_i,,10,3,30,,assumption (Stage 4),V_i tier VL,
+E3-03,L_i,,2500,1000,10000,,assumption (Stage 4),L_i tier L4,
+E3-03,phi_i,,0.3,0.1,0.5,,assumption (Stage 4),phi_i tier low,
+E3-03,q (= eH),,0.1,0.05,0.2,errors per case,assumption,eH planning,
+E3-03,h0,,2,1,4,hours per case,assumption,h0 planning,
+E3-03,hR,,1.516,0.379,6.064,hours per case,sourced+assumption,hR_ratio x h0,
+E3-03,mu,,0,0,0.8,hours per case,assumption,mu_frac x h0,
+E3-03,feasible_modes,,,,,,assumption (Stage 4),task-catalogue.csv,M0 M1 M2a M2b M3 M4
+E3-03,eAI,anthropic/claude-opus-5.5@anthropic,0.291,0.1455,0.582,errors per case,assumption,anchor A1 post_cutoff (decision 13),anchored
+E3-03,A,anthropic/claude-opus-5.5@anthropic,0.782,0.748,0.812,AUROC,measured,anchor A1 post_cutoff,anchored
+E3-03,cAI,anthropic/claude-opus-5.5@anthropic,0.0100935,0.0100935,0.0100935,EUR per case,measured,anchor A1 post_cutoff,anchored
+E3-03,pi,anthropic/claude-opus-5.5@anthropic,1,0.286,1,,measured,A5 agent,borrowed-A5
+E3-03,eA,anthropic/claude-opus-5.5@anthropic,0,0,0.041,,measured,A5 agent,borrowed-A5
+E3-03,kappa,anthropic/claude-opus-5.5@anthropic,1.468,1,12,,measured,A5 agent,borrowed-A5
+E3-03,eAI,google/gemini-3.8-flash@google-ai-studio,0.318,0.159,0.636,errors per case,assumption,anchor A1 post_cutoff (decision 13),anchored
+E3-03,A,google/gemini-3.8-flash@google-ai-studio,0.685,0.65,0.716,AUROC,measured,anchor A1 post_cutoff,anchored
+E3-03,cAI,google/gemini-3.8-flash@google-ai-studio,0.00427184,0.00427184,0.00427184,EUR per case,measured,anchor A1 post_cutoff,anchored
+E3-03,pi,google/gemini-3.8-flash@google-ai-studio,1,0.286,1,,measured,A5 agent,borrowed-A5
+E3-03,eA,google/gemini-3.8-flash@google-ai-studio,0,0,0.041,,measured,A5 agent,borrowed-A5
+E3-03,kappa,google/gemini-3.8-flash@google-ai-studio,1.945,1,12,,measured,A5 agent,borrowed-A5
+E3-03,eAI,openai/gpt-6-luna@openai,0.405,0.2025,0.81,errors per case,assumption,anchor A1 post_cutoff (decision 13),anchored
+E3-03,A,openai/gpt-6-luna@openai,0.717,0.682,0.75,AUROC,measured,anchor A1 post_cutoff,anchored
+E3-03,cAI,openai/gpt-6-luna@openai,0.000419301,0.000419301,0.000419301,EUR per case,measured,anchor A1 post_cutoff,anchored
+E3-03,pi,openai/gpt-6-luna@openai,1,0.286,1,,measured,A5 agent,borrowed-A5
+E3-03,eA,openai/gpt-6-luna@openai,0.025,0.0107,0.0572,,measured,A5 agent,borrowed-A5
+E3-03,kappa,openai/gpt-6-luna@openai,1.151,1,12,,measured,A5 agent,borrowed-A5
+E3-04,V_i,,800,300,2000,,assumption (Stage 4),V_i tier M,
+E3-04,L_i,,500,250,1500,,assumption (Stage 4),L_i tier L3,
+E3-04,phi_i,,0.85,0.7,0.95,,assumption (Stage 4),phi_i tier high,
+E3-04,q (= eH),,0.03,0.015,0.06,errors per case,assumption,eH quantity,
+E3-04,h0,,0.05,0.025,0.1,hours per case,assumption,h0 quantity,
+E3-04,hR,,0.0379,0.009475,0.1516,hours per case,sourced+assumption,hR_ratio x h0,
+E3-04,mu,,0,0,0.02,hours per case,assumption,mu_frac x h0,
+E3-04,feasible_modes,,,,,,assumption (Stage 4),task-catalogue.csv,M0 M1 M2a M2b M3 M4
+E3-04,eAI,anthropic/claude-opus-5.5@anthropic,0,0,0.0126,errors per case,measured,A6 net_requirements,
+E3-04,A,anthropic/claude-opus-5.5@anthropic,0.685,0.5,0.782,AUROC,measured,A6 net_requirements,
+E3-04,cAI,anthropic/claude-opus-5.5@anthropic,0.00632243,0.00632243,0.00632243,EUR per case,measured,A6 net_requirements,
+E3-04,pi,anthropic/claude-opus-5.5@anthropic,1,0.286,1,,measured,A5 agent,borrowed-A5
+E3-04,eA,anthropic/claude-opus-5.5@anthropic,0,0,0.041,,measured,A5 agent,borrowed-A5
+E3-04,kappa,anthropic/claude-opus-5.5@anthropic,1.468,1,12,,measured,A5 agent,borrowed-A5
+E3-04,eAI,google/gemini-3.8-flash@google-ai-studio,0.04,0,0.0686,errors per case,measured,A6 net_requirements,
+E3-04,A,google/gemini-3.8-flash@google-ai-studio,0.481,0.321,0.65,AUROC,measured,A6 net_requirements,
+E3-04,cAI,google/gemini-3.8-flash@google-ai-studio,0.00314042,0.00314042,0.00314042,EUR per case,measured,A6 net_requirements,
+E3-04,pi,google/gemini-3.8-flash@google-ai-studio,1,0.286,1,,measured,A5 agent,borrowed-A5
+E3-04,eA,google/gemini-3.8-flash@google-ai-studio,0,0,0.041,,measured,A5 agent,borrowed-A5
+E3-04,kappa,google/gemini-3.8-flash@google-ai-studio,1.945,1,12,,measured,A5 agent,borrowed-A5
+E3-04,eAI,openai/gpt-6-luna@openai,0.0133,0,0.0338,errors per case,measured,A6 net_requirements,
+E3-04,A,openai/gpt-6-luna@openai,0.685,0.5,0.782,AUROC,measured,A6 net_requirements,
+E3-04,cAI,openai/gpt-6-luna@openai,0.000100494,0.000100494,0.000100494,EUR per case,measured,A6 net_requirements,
+E3-04,pi,openai/gpt-6-luna@openai,1,0.286,1,,measured,A5 agent,borrowed-A5
+E3-04,eA,openai/gpt-6-luna@openai,0.025,0.0107,0.0572,,measured,A5 agent,borrowed-A5
+E3-04,kappa,openai/gpt-6-luna@openai,1.151,1,12,,measured,A5 agent,borrowed-A5
+E3-05,V_i,,100,30,300,,assumption (Stage 4),V_i tier L,
+E3-05,L_i,,500,250,1500,,assumption (Stage 4),L_i tier L3,
+E3-05,phi_i,,0.6,0.4,0.8,,assumption (Stage 4),phi_i tier medium,
+E3-05,q (= eH),,0.05,0.025,0.1,errors per case,assumption,eH scheduling,
+E3-05,h0,,1,0.5,2,hours per case,assumption,h0 scheduling,
+E3-05,hR,,0.758,0.1895,3.032,hours per case,sourced+assumption,hR_ratio x h0,
+E3-05,mu,,0,0,0.4,hours per case,assumption,mu_frac x h0,
+E3-05,feasible_modes,,,,,,assumption (Stage 4),task-catalogue.csv,M0 M1 M2a M2b M3 M4
+E3-05,eAI,anthropic/claude-opus-5.5@anthropic,0.0188453,0,0.0753813,errors per case,assumption,anchor A5 allocate (decision 13),anchored
+E3-05,A,anthropic/claude-opus-5.5@anthropic,0.685,0.5,0.782,AUROC,measured,anchor A5 allocate,anchored
+E3-05,cAI,anthropic/claude-opus-5.5@anthropic,0.00937102,0.00937102,0.00937102,EUR per case,measured,anchor A5 allocate,anchored
+E3-05,pi,anthropic/claude-opus-5.5@anthropic,1,0.286,1,,measured,A5 agent,borrowed-A5
+E3-05,eA,anthropic/claude-opus-5.5@anthropic,0,0,0.041,,measured,A5 agent,borrowed-A5
+E3-05,kappa,anthropic/claude-opus-5.5@anthropic,1.468,1,12,,measured,A5 agent,borrowed-A5
+E3-05,eAI,google/gemini-3.8-flash@google-ai-studio,0.0188453,0,0.0753813,errors per case,assumption,anchor A5 allocate (decision 13),anchored
+E3-05,A,google/gemini-3.8-flash@google-ai-studio,0.685,0.5,0.782,AUROC,measured,anchor A5 allocate,anchored
+E3-05,cAI,google/gemini-3.8-flash@google-ai-studio,0.00394091,0.00394091,0.00394091,EUR per case,measured,anchor A5 allocate,anchored
+E3-05,pi,google/gemini-3.8-flash@google-ai-studio,1,0.286,1,,measured,A5 agent,borrowed-A5
+E3-05,eA,google/gemini-3.8-flash@google-ai-studio,0,0,0.041,,measured,A5 agent,borrowed-A5
+E3-05,kappa,google/gemini-3.8-flash@google-ai-studio,1.945,1,12,,measured,A5 agent,borrowed-A5
+E3-05,eAI,openai/gpt-6-luna@openai,0.095787,0.055,0.383148,errors per case,assumption,anchor A5 allocate (decision 13),anchored
+E3-05,A,openai/gpt-6-luna@openai,0.5,0.5,0.5,AUROC,measured,anchor A5 allocate,anchored
+E3-05,cAI,openai/gpt-6-luna@openai,0.000155072,0.000155072,0.000155072,EUR per case,measured,anchor A5 allocate,anchored
+E3-05,pi,openai/gpt-6-luna@openai,1,0.286,1,,measured,A5 agent,borrowed-A5
+E3-05,eA,openai/gpt-6-luna@openai,0.025,0.0107,0.0572,,measured,A5 agent,borrowed-A5
+E3-05,kappa,openai/gpt-6-luna@openai,1.151,1,12,,measured,A5 agent,borrowed-A5
+E3-06,V_i,,10,3,30,,assumption (Stage 4),V_i tier VL,
+E3-06,L_i,,500,250,1500,,assumption (Stage 4),L_i tier L3,
+E3-06,phi_i,,0.3,0.1,0.5,,assumption (Stage 4),phi_i tier low,
+E3-06,q (= eH),,0.05,0.025,0.1,errors per case,assumption,eH selection,
+E3-06,h0,,4,2,8,hours per case,assumption,h0 task E3-06,
+E3-06,hR,,3.032,0.758,12.128,hours per case,sourced+assumption,hR_ratio x h0,
+E3-06,mu,,0,0,1.6,hours per case,assumption,mu_frac x h0,
+E3-06,feasible_modes,,,,,,assumption (Stage 4),task-catalogue.csv,M0 M1 M2a M2b M3
+E3-06,eAI,anthropic/claude-opus-5.5@anthropic,0,0,0.025,errors per case,measured,A7 prequalify,
+E3-06,A,anthropic/claude-opus-5.5@anthropic,0.685,0.5,0.782,AUROC,measured,A7 prequalify,
+E3-06,cAI,anthropic/claude-opus-5.5@anthropic,0.0061483,0.0061483,0.0061483,EUR per case,measured,A7 prequalify,
+E3-06,pi,anthropic/claude-opus-5.5@anthropic,1,0.286,1,,measured,A5 agent,borrowed-A5
+E3-06,eA,anthropic/claude-opus-5.5@anthropic,0,0,0.041,,measured,A5 agent,borrowed-A5
+E3-06,kappa,anthropic/claude-opus-5.5@anthropic,1.468,1,12,,measured,A5 agent,borrowed-A5
+E3-06,eAI,google/gemini-3.8-flash@google-ai-studio,0,0,0.025,errors per case,measured,A7 prequalify,
+E3-06,A,google/gemini-3.8-flash@google-ai-studio,0.685,0.5,0.782,AUROC,measured,A7 prequalify,
+E3-06,cAI,google/gemini-3.8-flash@google-ai-studio,0.00229662,0.00229662,0.00229662,EUR per case,measured,A7 prequalify,
+E3-06,pi,google/gemini-3.8-flash@google-ai-studio,1,0.286,1,,measured,A5 agent,borrowed-A5
+E3-06,eA,google/gemini-3.8-flash@google-ai-studio,0,0,0.041,,measured,A5 agent,borrowed-A5
+E3-06,kappa,google/gemini-3.8-flash@google-ai-studio,1.945,1,12,,measured,A5 agent,borrowed-A5
+E3-06,eAI,openai/gpt-6-luna@openai,0,0,0.025,errors per case,measured,A7 prequalify,
+E3-06,A,openai/gpt-6-luna@openai,0.685,0.5,0.782,AUROC,measured,A7 prequalify,
+E3-06,cAI,openai/gpt-6-luna@openai,0.000123018,0.000123018,0.000123018,EUR per case,measured,A7 prequalify,
+E3-06,pi,openai/gpt-6-luna@openai,1,0.286,1,,measured,A5 agent,borrowed-A5
+E3-06,eA,openai/gpt-6-luna@openai,0.025,0.0107,0.0572,,measured,A5 agent,borrowed-A5
+E3-06,kappa,openai/gpt-6-luna@openai,1.151,1,12,,measured,A5 agent,borrowed-A5
+E3-06,eAI,typesafe/jev-1.13@openrouter,0.08,0,0.1346,errors per case,measured,A7 prequalify,
+E3-06,A,typesafe/jev-1.13@openrouter,0.901,0.817,0.965,AUROC,measured,A7 prequalify,
+E3-06,cAI,typesafe/jev-1.13@openrouter,4.50488e-05,4.50488e-05,4.50488e-05,EUR per case,measured,A7 prequalify,
+E3-07,V_i,,10,3,30,,assumption (Stage 4),V_i tier VL,
+E3-07,L_i,,2500,1000,10000,,assumption (Stage 4),L_i tier L4,
+E3-07,phi_i,,0.3,0.1,0.5,,assumption (Stage 4),phi_i tier low,
+E3-07,q (= eH),,0.05,0.025,0.1,errors per case,assumption,eH selection,
+E3-07,h0,,8,4,16,hours per case,assumption,h0 task E3-07,
+E3-07,hR,,6.064,1.516,24.256,hours per case,sourced+assumption,hR_ratio x h0,
+E3-07,mu,,0,0,3.2,hours per case,assumption,mu_frac x h0,
+E3-07,feasible_modes,,,,,,assumption (Stage 4),task-catalogue.csv,M0 M1 M2a M2b M3
+E3-07,eAI,anthropic/claude-opus-5.5@anthropic,0,0,0.0126,errors per case,measured,A7 supplier,
+E3-07,A,anthropic/claude-opus-5.5@anthropic,0.685,0.5,0.782,AUROC,measured,A7 supplier,
+E3-07,cAI,anthropic/claude-opus-5.5@anthropic,0.0113618,0.0113618,0.0113618,EUR per case,measured,A7 supplier,
+E3-07,pi,anthropic/claude-opus-5.5@anthropic,1,0.286,1,,measured,A5 agent,borrowed-A5
+E3-07,eA,anthropic/claude-opus-5.5@anthropic,0,0,0.041,,measured,A5 agent,borrowed-A5
+E3-07,kappa,anthropic/claude-opus-5.5@anthropic,1.468,1,12,,measured,A5 agent,borrowed-A5
+E3-07,eAI,google/gemini-3.8-flash@google-ai-studio,0,0,0.0126,errors per case,measured,A7 supplier,
+E3-07,A,google/gemini-3.8-flash@google-ai-studio,0.685,0.5,0.782,AUROC,measured,A7 supplier,
+E3-07,cAI,google/gemini-3.8-flash@google-ai-studio,0.00498136,0.00498136,0.00498136,EUR per case,measured,A7 supplier,
+E3-07,pi,google/gemini-3.8-flash@google-ai-studio,1,0.286,1,,measured,A5 agent,borrowed-A5
+E3-07,eA,google/gemini-3.8-flash@google-ai-studio,0,0,0.041,,measured,A5 agent,borrowed-A5
+E3-07,kappa,google/gemini-3.8-flash@google-ai-studio,1.945,1,12,,measured,A5 agent,borrowed-A5
+E3-07,eAI,openai/gpt-6-luna@openai,0.0133,0,0.0338,errors per case,measured,A7 supplier,
+E3-07,A,openai/gpt-6-luna@openai,0.685,0.5,0.782,AUROC,measured,A7 supplier,
+E3-07,cAI,openai/gpt-6-luna@openai,0.000223511,0.000223511,0.000223511,EUR per case,measured,A7 supplier,
+E3-07,pi,openai/gpt-6-luna@openai,1,0.286,1,,measured,A5 agent,borrowed-A5
+E3-07,eA,openai/gpt-6-luna@openai,0.025,0.0107,0.0572,,measured,A5 agent,borrowed-A5
+E3-07,kappa,openai/gpt-6-luna@openai,1.151,1,12,,measured,A5 agent,borrowed-A5
+E3-07,eAI,typesafe/jev-1.13@openrouter,0.2133,0,0.2632,errors per case,measured,A7 supplier,
+E3-07,A,typesafe/jev-1.13@openrouter,0.765,0.7,0.825,AUROC,measured,A7 supplier,
+E3-07,cAI,typesafe/jev-1.13@openrouter,5.54447e-05,5.54447e-05,5.54447e-05,EUR per case,measured,A7 supplier,
+E3-08,V_i,,100,30,300,,assumption (Stage 4),V_i tier L,
+E3-08,L_i,,500,250,1500,,assumption (Stage 4),L_i tier L3,
+E3-08,phi_i,,0.85,0.7,0.95,,assumption (Stage 4),phi_i tier high,
+E3-08,q (= eH),,0.03,0.015,0.06,errors per case,assumption,eH quantity,
+E3-08,h0,,0.05,0.025,0.1,hours per case,assumption,h0 quantity,
+E3-08,hR,,0.0379,0.009475,0.1516,hours per case,sourced+assumption,hR_ratio x h0,
+E3-08,mu,,0,0,0.02,hours per case,assumption,mu_frac x h0,
+E3-08,feasible_modes,,,,,,assumption (Stage 4),task-catalogue.csv,M0 M1 M2a M2b M3 M4
+E3-08,eAI,anthropic/claude-opus-5.5@anthropic,0.035,0,0.0705,errors per case,measured,A6 po_release,
+E3-08,A,anthropic/claude-opus-5.5@anthropic,0.685,0.5,0.782,AUROC,measured,A6 po_release,
+E3-08,cAI,anthropic/claude-opus-5.5@anthropic,0.00534955,0.00534955,0.00534955,EUR per case,measured,A6 po_release,
+E3-08,pi,anthropic/claude-opus-5.5@anthropic,1,0.286,1,,measured,A5 agent,borrowed-A5
+E3-08,eA,anthropic/claude-opus-5.5@anthropic,0,0,0.041,,measured,A5 agent,borrowed-A5
+E3-08,kappa,anthropic/claude-opus-5.5@anthropic,1.468,1,12,,measured,A5 agent,borrowed-A5
+E3-08,eAI,google/gemini-3.8-flash@google-ai-studio,0,0,0.0188,errors per case,measured,A6 po_release,
+E3-08,A,google/gemini-3.8-flash@google-ai-studio,0.685,0.5,0.782,AUROC,measured,A6 po_release,
+E3-08,cAI,google/gemini-3.8-flash@google-ai-studio,0.00231049,0.00231049,0.00231049,EUR per case,measured,A6 po_release,
+E3-08,pi,google/gemini-3.8-flash@google-ai-studio,1,0.286,1,,measured,A5 agent,borrowed-A5
+E3-08,eA,google/gemini-3.8-flash@google-ai-studio,0,0,0.041,,measured,A5 agent,borrowed-A5
+E3-08,kappa,google/gemini-3.8-flash@google-ai-studio,1.945,1,12,,measured,A5 agent,borrowed-A5
+E3-08,eAI,openai/gpt-6-luna@openai,0.03,0,0.0639,errors per case,measured,A6 po_release,
+E3-08,A,openai/gpt-6-luna@openai,0.685,0.5,0.782,AUROC,measured,A6 po_release,
+E3-08,cAI,openai/gpt-6-luna@openai,9.70282e-05,9.70282e-05,9.70282e-05,EUR per case,measured,A6 po_release,
+E3-08,pi,openai/gpt-6-luna@openai,1,0.286,1,,measured,A5 agent,borrowed-A5
+E3-08,eA,openai/gpt-6-luna@openai,0.025,0.0107,0.0572,,measured,A5 agent,borrowed-A5
+E3-08,kappa,openai/gpt-6-luna@openai,1.151,1,12,,measured,A5 agent,borrowed-A5
+E3-09,V_i,,100,30,300,,assumption (Stage 4),V_i tier L,
+E3-09,L_i,,500,250,1500,,assumption (Stage 4),L_i tier L3,
+E3-09,phi_i,,0.6,0.4,0.8,,assumption (Stage 4),phi_i tier medium,
+E3-09,q (= eH),,0.0940813,0.0172743,0.24901,errors per case,sourced+assumption,eH document-generation,
+E3-09,h0,,0.0893933,0.0428577,0.203447,hours per case,sourced+assumption,h0 document-generation,
+E3-09,hR,,0.0266627,0.0108323,0.0833133,hours per case,sourced+assumption,hR document-generation,
+E3-09,mu,,0,0,0.0406894,hours per case,assumption,mu_frac x h0,
+E3-09,feasible_modes,,,,,,assumption (Stage 4),task-catalogue.csv,M0 M1 M2a M2b M3 M4
+E3-09,eAI,anthropic/claude-opus-5.5@anthropic,0,0,0.0126,errors per case,measured,A4 invoice,
+E3-09,A,anthropic/claude-opus-5.5@anthropic,0.685,0.5,0.782,AUROC,measured,A4 invoice,
+E3-09,cAI,anthropic/claude-opus-5.5@anthropic,0.0130694,0.0130694,0.0130694,EUR per case,measured,A4 invoice,
+E3-09,pi,anthropic/claude-opus-5.5@anthropic,1,0.286,1,,measured,A3 agent,borrowed-A3
+E3-09,eA,anthropic/claude-opus-5.5@anthropic,0,0,0.041,,measured,A3 agent,borrowed-A3
+E3-09,kappa,anthropic/claude-opus-5.5@anthropic,1.683,1,12,,measured,A3 agent,borrowed-A3
+E3-09,eAI,google/gemini-3.8-flash@google-ai-studio,0,0,0.0126,errors per case,measured,A4 invoice,
+E3-09,A,google/gemini-3.8-flash@google-ai-studio,0.685,0.5,0.782,AUROC,measured,A4 invoice,
+E3-09,cAI,google/gemini-3.8-flash@google-ai-studio,0.00388286,0.00388286,0.00388286,EUR per case,measured,A4 invoice,
+E3-09,pi,google/gemini-3.8-flash@google-ai-studio,1,0.286,1,,measured,A3 agent,borrowed-A3
+E3-09,eA,google/gemini-3.8-flash@google-ai-studio,0,0,0.041,,measured,A3 agent,borrowed-A3
+E3-09,kappa,google/gemini-3.8-flash@google-ai-studio,1.692,1,12,,measured,A3 agent,borrowed-A3
+E3-09,eAI,openai/gpt-6-luna@openai,0.0233,0,0.0474,errors per case,measured,A4 invoice,
+E3-09,A,openai/gpt-6-luna@openai,0.685,0.5,0.782,AUROC,measured,A4 invoice,
+E3-09,cAI,openai/gpt-6-luna@openai,0.000234774,0.000234774,0.000234774,EUR per case,measured,A4 invoice,
+E3-09,pi,openai/gpt-6-luna@openai,1,0.286,1,,measured,A3 agent,borrowed-A3
+E3-09,eA,openai/gpt-6-luna@openai,0,0,0.041,,measured,A3 agent,borrowed-A3
+E3-09,kappa,openai/gpt-6-luna@openai,1.201,1,12,,measured,A3 agent,borrowed-A3
+E3-10,V_i,,100,30,300,,assumption (Stage 4),V_i tier L,
+E3-10,L_i,,500,250,1500,,assumption (Stage 4),L_i tier L3,
+E3-10,phi_i,,0.3,0.1,0.5,,assumption (Stage 4),phi_i tier low,
+E3-10,q (= eH),,0.0201,0.00578325,0.0625787,errors per case,sourced,eH classification,
+E3-10,h0,,0.333333,0.166667,0.666667,hours per case,assumption,h0 classification,
+E3-10,hR,,0.252666,0.0631668,1.01067,hours per case,sourced+assumption,hR_ratio x h0,
+E3-10,mu,,0,0,0.133333,hours per case,assumption,mu_frac x h0,
+E3-10,feasible_modes,,,,,,assumption (Stage 4),task-catalogue.csv,M0 M1 M2a M2b M3 M4
+E3-10,eAI,anthropic/claude-opus-5.5@anthropic,0.291,0.2637,0.3199,errors per case,measured,A1 post_cutoff,
+E3-10,A,anthropic/claude-opus-5.5@anthropic,0.782,0.748,0.812,AUROC,measured,A1 post_cutoff,
+E3-10,cAI,anthropic/claude-opus-5.5@anthropic,0.0100935,0.0100935,0.0100935,EUR per case,measured,A1 post_cutoff,
+E3-10,pi,anthropic/claude-opus-5.5@anthropic,1,0.286,1,,measured,A5 agent,borrowed-A5
+E3-10,eA,anthropic/claude-opus-5.5@anthropic,0,0,0.041,,measured,A5 agent,borrowed-A5
+E3-10,kappa,anthropic/claude-opus-5.5@anthropic,1.468,1,12,,measured,A5 agent,borrowed-A5
+E3-10,eAI,google/gemini-3.8-flash@google-ai-studio,0.318,0.2899,0.3475,errors per case,measured,A1 post_cutoff,
+E3-10,A,google/gemini-3.8-flash@google-ai-studio,0.685,0.65,0.716,AUROC,measured,A1 post_cutoff,
+E3-10,cAI,google/gemini-3.8-flash@google-ai-studio,0.00427184,0.00427184,0.00427184,EUR per case,measured,A1 post_cutoff,
+E3-10,pi,google/gemini-3.8-flash@google-ai-studio,1,0.286,1,,measured,A5 agent,borrowed-A5
+E3-10,eA,google/gemini-3.8-flash@google-ai-studio,0,0,0.041,,measured,A5 agent,borrowed-A5
+E3-10,kappa,google/gemini-3.8-flash@google-ai-studio,1.945,1,12,,measured,A5 agent,borrowed-A5
+E3-10,eAI,openai/gpt-6-luna@openai,0.405,0.375,0.4357,errors per case,measured,A1 post_cutoff,
+E3-10,A,openai/gpt-6-luna@openai,0.717,0.682,0.75,AUROC,measured,A1 post_cutoff,
+E3-10,cAI,openai/gpt-6-luna@openai,0.000419301,0.000419301,0.000419301,EUR per case,measured,A1 post_cutoff,
+E3-10,pi,openai/gpt-6-luna@openai,1,0.286,1,,measured,A5 agent,borrowed-A5
+E3-10,eA,openai/gpt-6-luna@openai,0.025,0.0107,0.0572,,measured,A5 agent,borrowed-A5
+E3-10,kappa,openai/gpt-6-luna@openai,1.151,1,12,,measured,A5 agent,borrowed-A5
+E3-10,eAI_regime_full,anthropic/claude-opus-5.5@anthropic,0.024,0.024,0.024,errors per case,measured,A2 cn-split,
+E3-10,eAI_regime_none,anthropic/claude-opus-5.5@anthropic,1,1,1,errors per case,measured,A2 cn-split,
+E3-10,eAI_regime_partial,anthropic/claude-opus-5.5@anthropic,0.0144,0.0144,0.0144,errors per case,measured,A2 cn-split,
+E3-10,eAI_regime_full,google/gemini-3.8-flash@google-ai-studio,0.0288,0.0288,0.0288,errors per case,measured,A2 cn-split,
+E3-10,eAI_regime_none,google/gemini-3.8-flash@google-ai-studio,1,1,1,errors per case,measured,A2 cn-split,
+E3-10,eAI_regime_partial,google/gemini-3.8-flash@google-ai-studio,0.0192,0.0192,0.0192,errors per case,measured,A2 cn-split,
+E3-10,eAI_regime_full,openai/gpt-6-luna@openai,0.0337,0.0337,0.0337,errors per case,measured,A2 cn-split,
+E3-10,eAI_regime_none,openai/gpt-6-luna@openai,1,1,1,errors per case,measured,A2 cn-split,
+E3-10,eAI_regime_partial,openai/gpt-6-luna@openai,0.0577,0.0577,0.0577,errors per case,measured,A2 cn-split,
+E3-11,V_i,,10,3,30,,assumption (Stage 4),V_i tier VL,
+E3-11,L_i,,500,250,1500,,assumption (Stage 4),L_i tier L3,
+E3-11,phi_i,,0,0,0,,assumption (Stage 4),phi_i tier none,
+E3-11,q (= eH),,0.1,0.05,0.2,errors per case,assumption,eH regulatory-assessment,
+E3-11,h0,,4,2,8,hours per case,assumption,h0 regulatory-assessment,
+E3-11,hR,,3.032,0.758,12.128,hours per case,sourced+assumption,hR_ratio x h0,
+E3-11,mu,,0,0,1.6,hours per case,assumption,mu_frac x h0,
+E3-11,feasible_modes,,,,,,assumption (Stage 4),task-catalogue.csv,M0 M2a M2b M3 M4
+E3-11,eAI,anthropic/claude-opus-5.5@anthropic,0.291,0.1455,0.582,errors per case,assumption,anchor A1 post_cutoff (decision 13),anchored
+E3-11,A,anthropic/claude-opus-5.5@anthropic,0.782,0.748,0.812,AUROC,measured,anchor A1 post_cutoff,anchored
+E3-11,cAI,anthropic/claude-opus-5.5@anthropic,0.0100935,0.0100935,0.0100935,EUR per case,measured,anchor A1 post_cutoff,anchored
+E3-11,pi,anthropic/claude-opus-5.5@anthropic,1,0.286,1,,measured,A5 agent,borrowed-A5
+E3-11,eA,anthropic/claude-opus-5.5@anthropic,0,0,0.041,,measured,A5 agent,borrowed-A5
+E3-11,kappa,anthropic/claude-opus-5.5@anthropic,1.468,1,12,,measured,A5 agent,borrowed-A5
+E3-11,eAI,google/gemini-3.8-flash@google-ai-studio,0.318,0.159,0.636,errors per case,assumption,anchor A1 post_cutoff (decision 13),anchored
+E3-11,A,google/gemini-3.8-flash@google-ai-studio,0.685,0.65,0.716,AUROC,measured,anchor A1 post_cutoff,anchored
+E3-11,cAI,google/gemini-3.8-flash@google-ai-studio,0.00427184,0.00427184,0.00427184,EUR per case,measured,anchor A1 post_cutoff,anchored
+E3-11,pi,google/gemini-3.8-flash@google-ai-studio,1,0.286,1,,measured,A5 agent,borrowed-A5
+E3-11,eA,google/gemini-3.8-flash@google-ai-studio,0,0,0.041,,measured,A5 agent,borrowed-A5
+E3-11,kappa,google/gemini-3.8-flash@google-ai-studio,1.945,1,12,,measured,A5 agent,borrowed-A5
+E3-11,eAI,openai/gpt-6-luna@openai,0.405,0.2025,0.81,errors per case,assumption,anchor A1 post_cutoff (decision 13),anchored
+E3-11,A,openai/gpt-6-luna@openai,0.717,0.682,0.75,AUROC,measured,anchor A1 post_cutoff,anchored
+E3-11,cAI,openai/gpt-6-luna@openai,0.000419301,0.000419301,0.000419301,EUR per case,measured,anchor A1 post_cutoff,anchored
+E3-11,pi,openai/gpt-6-luna@openai,1,0.286,1,,measured,A5 agent,borrowed-A5
+E3-11,eA,openai/gpt-6-luna@openai,0.025,0.0107,0.0572,,measured,A5 agent,borrowed-A5
+E3-11,kappa,openai/gpt-6-luna@openai,1.151,1,12,,measured,A5 agent,borrowed-A5
+E3-11,eAI_regime_full,anthropic/claude-opus-5.5@anthropic,0.024,0.024,0.024,errors per case,measured,A2 cn-split,
+E3-11,eAI_regime_none,anthropic/claude-opus-5.5@anthropic,1,1,1,errors per case,measured,A2 cn-split,
+E3-11,eAI_regime_partial,anthropic/claude-opus-5.5@anthropic,0.0144,0.0144,0.0144,errors per case,measured,A2 cn-split,
+E3-11,eAI_regime_full,google/gemini-3.8-flash@google-ai-studio,0.0288,0.0288,0.0288,errors per case,measured,A2 cn-split,
+E3-11,eAI_regime_none,google/gemini-3.8-flash@google-ai-studio,1,1,1,errors per case,measured,A2 cn-split,
+E3-11,eAI_regime_partial,google/gemini-3.8-flash@google-ai-studio,0.0192,0.0192,0.0192,errors per case,measured,A2 cn-split,
+E3-11,eAI_regime_full,openai/gpt-6-luna@openai,0.0337,0.0337,0.0337,errors per case,measured,A2 cn-split,
+E3-11,eAI_regime_none,openai/gpt-6-luna@openai,1,1,1,errors per case,measured,A2 cn-split,
+E3-11,eAI_regime_partial,openai/gpt-6-luna@openai,0.0577,0.0577,0.0577,errors per case,measured,A2 cn-split,
+E3-12,V_i,,100,30,300,,assumption (Stage 4),V_i tier L,
+E3-12,L_i,,20,10,50,,assumption (Stage 4),L_i tier L1,
+E3-12,phi_i,,0.85,0.7,0.95,,assumption (Stage 4),phi_i tier high,
+E3-12,q (= eH),,0.03,0.015,0.06,errors per case,assumption,eH matching,
+E3-12,h0,,0.0666667,0.0333333,0.133333,hours per case,assumption,h0 matching,
+E3-12,hR,,0.0505334,0.0126333,0.202133,hours per case,sourced+assumption,hR_ratio x h0,
+E3-12,mu,,0,0,0.0266666,hours per case,assumption,mu_frac x h0,
+E3-12,feasible_modes,,,,,,assumption (Stage 4),task-catalogue.csv,M0 M1 M2a M2b M3 M4
+E3-12,eAI,anthropic/claude-opus-5.5@anthropic,0,0,0.0126,errors per case,measured,A3 foreign,
+E3-12,A,anthropic/claude-opus-5.5@anthropic,0.685,0.5,0.782,AUROC,measured,A3 foreign,
+E3-12,cAI,anthropic/claude-opus-5.5@anthropic,0.00702588,0.00702588,0.00702588,EUR per case,measured,A3 foreign,
+E3-12,pi,anthropic/claude-opus-5.5@anthropic,1,0.286,1,,measured,A3 agent,
+E3-12,eA,anthropic/claude-opus-5.5@anthropic,0,0,0.041,,measured,A3 agent,
+E3-12,kappa,anthropic/claude-opus-5.5@anthropic,1.683,1,12,,measured,A3 agent,
+E3-12,eAI,google/gemini-3.8-flash@google-ai-studio,0,0,0.0126,errors per case,measured,A3 foreign,
+E3-12,A,google/gemini-3.8-flash@google-ai-studio,0.685,0.5,0.782,AUROC,measured,A3 foreign,
+E3-12,cAI,google/gemini-3.8-flash@google-ai-studio,0.00211556,0.00211556,0.00211556,EUR per case,measured,A3 foreign,
+E3-12,pi,google/gemini-3.8-flash@google-ai-studio,1,0.286,1,,measured,A3 agent,
+E3-12,eA,google/gemini-3.8-flash@google-ai-studio,0,0,0.041,,measured,A3 agent,
+E3-12,kappa,google/gemini-3.8-flash@google-ai-studio,1.692,1,12,,measured,A3 agent,
+E3-12,eAI,openai/gpt-6-luna@openai,0,0,0.0126,errors per case,measured,A3 foreign,
+E3-12,A,openai/gpt-6-luna@openai,0.685,0.5,0.782,AUROC,measured,A3 foreign,
+E3-12,cAI,openai/gpt-6-luna@openai,0.000116954,0.000116954,0.000116954,EUR per case,measured,A3 foreign,
+E3-12,pi,openai/gpt-6-luna@openai,1,0.286,1,,measured,A3 agent,
+E3-12,eA,openai/gpt-6-luna@openai,0,0,0.041,,measured,A3 agent,
+E3-12,kappa,openai/gpt-6-luna@openai,1.201,1,12,,measured,A3 agent,
+E3-12,eAI,typesafe/jev-1.13@openrouter,0.2733,0,0.3264,errors per case,measured,A3 foreign,
+E3-12,A,typesafe/jev-1.13@openrouter,0.967,0.949,0.984,AUROC,measured,A3 foreign,
+E3-12,cAI,typesafe/jev-1.13@openrouter,4.50488e-05,4.50488e-05,4.50488e-05,EUR per case,measured,A3 foreign,
+E3-13,V_i,,100,30,300,,assumption (Stage 4),V_i tier L,
+E3-13,L_i,,100,50,250,,assumption (Stage 4),L_i tier L2,
+E3-13,phi_i,,0.6,0.4,0.8,,assumption (Stage 4),phi_i tier medium,
+E3-13,q (= eH),,0.03,0.015,0.06,errors per case,assumption,eH policy-decision,
+E3-13,h0,,0.0833333,0.0416667,0.166667,hours per case,assumption,h0 policy-decision,
+E3-13,hR,,0.0631666,0.0157917,0.252667,hours per case,sourced+assumption,hR_ratio x h0,
+E3-13,mu,,0,0,0.0333334,hours per case,assumption,mu_frac x h0,
+E3-13,feasible_modes,,,,,,assumption (Stage 4),task-catalogue.csv,M0 M1 M2a M2b M3 M4
+E3-13,eAI,anthropic/claude-opus-5.5@anthropic,0,0,0.025,errors per case,measured,A8 acceptance,
+E3-13,A,anthropic/claude-opus-5.5@anthropic,0.685,0.5,0.782,AUROC,measured,A8 acceptance,
+E3-13,cAI,anthropic/claude-opus-5.5@anthropic,0.00511044,0.00511044,0.00511044,EUR per case,measured,A8 acceptance,
+E3-13,pi,anthropic/claude-opus-5.5@anthropic,1,0.286,1,,measured,A3 agent,borrowed-A3
+E3-13,eA,anthropic/claude-opus-5.5@anthropic,0,0,0.041,,measured,A3 agent,borrowed-A3
+E3-13,kappa,anthropic/claude-opus-5.5@anthropic,1.683,1,12,,measured,A3 agent,borrowed-A3
+E3-13,eAI,google/gemini-3.8-flash@google-ai-studio,0,0,0.025,errors per case,measured,A8 acceptance,
+E3-13,A,google/gemini-3.8-flash@google-ai-studio,0.685,0.5,0.782,AUROC,measured,A8 acceptance,
+E3-13,cAI,google/gemini-3.8-flash@google-ai-studio,0.00135753,0.00135753,0.00135753,EUR per case,measured,A8 acceptance,
+E3-13,pi,google/gemini-3.8-flash@google-ai-studio,1,0.286,1,,measured,A3 agent,borrowed-A3
+E3-13,eA,google/gemini-3.8-flash@google-ai-studio,0,0,0.041,,measured,A3 agent,borrowed-A3
+E3-13,kappa,google/gemini-3.8-flash@google-ai-studio,1.692,1,12,,measured,A3 agent,borrowed-A3
+E3-13,eAI,openai/gpt-6-luna@openai,0,0,0.025,errors per case,measured,A8 acceptance,
+E3-13,A,openai/gpt-6-luna@openai,0.685,0.5,0.782,AUROC,measured,A8 acceptance,
+E3-13,cAI,openai/gpt-6-luna@openai,8.92313e-05,8.92313e-05,8.92313e-05,EUR per case,measured,A8 acceptance,
+E3-13,pi,openai/gpt-6-luna@openai,1,0.286,1,,measured,A3 agent,borrowed-A3
+E3-13,eA,openai/gpt-6-luna@openai,0,0,0.041,,measured,A3 agent,borrowed-A3
+E3-13,kappa,openai/gpt-6-luna@openai,1.201,1,12,,measured,A3 agent,borrowed-A3
+E3-13,eAI,typesafe/jev-1.13@openrouter,0.0133,0,0.0473,errors per case,measured,A8 acceptance,
+E3-13,A,typesafe/jev-1.13@openrouter,0.685,0.5,0.782,AUROC,measured,A8 acceptance,
+E3-13,cAI,typesafe/jev-1.13@openrouter,3.2054e-05,3.2054e-05,3.2054e-05,EUR per case,measured,A8 acceptance,
+E3-14,V_i,,100,30,300,,assumption (Stage 4),V_i tier L,
+E3-14,L_i,,500,250,1500,,assumption (Stage 4),L_i tier L3,
+E3-14,phi_i,,0.6,0.4,0.8,,assumption (Stage 4),phi_i tier medium,
+E3-14,q (= eH),,0.03,0.015,0.06,errors per case,assumption,eH matching,
+E3-14,h0,,0.0666667,0.0333333,0.133333,hours per case,assumption,h0 matching,
+E3-14,hR,,0.0505334,0.0126333,0.202133,hours per case,sourced+assumption,hR_ratio x h0,
+E3-14,mu,,0,0,0.0266666,hours per case,assumption,mu_frac x h0,
+E3-14,feasible_modes,,,,,,assumption (Stage 4),task-catalogue.csv,M0 M1 M2a M2b M3 M4
+E3-14,eAI,anthropic/claude-opus-5.5@anthropic,0,0,0.0126,errors per case,measured,A3 foreign,
+E3-14,A,anthropic/claude-opus-5.5@anthropic,0.685,0.5,0.782,AUROC,measured,A3 foreign,
+E3-14,cAI,anthropic/claude-opus-5.5@anthropic,0.00702588,0.00702588,0.00702588,EUR per case,measured,A3 foreign,
+E3-14,pi,anthropic/claude-opus-5.5@anthropic,1,0.286,1,,measured,A3 agent,
+E3-14,eA,anthropic/claude-opus-5.5@anthropic,0,0,0.041,,measured,A3 agent,
+E3-14,kappa,anthropic/claude-opus-5.5@anthropic,1.683,1,12,,measured,A3 agent,
+E3-14,eAI,google/gemini-3.8-flash@google-ai-studio,0,0,0.0126,errors per case,measured,A3 foreign,
+E3-14,A,google/gemini-3.8-flash@google-ai-studio,0.685,0.5,0.782,AUROC,measured,A3 foreign,
+E3-14,cAI,google/gemini-3.8-flash@google-ai-studio,0.00211556,0.00211556,0.00211556,EUR per case,measured,A3 foreign,
+E3-14,pi,google/gemini-3.8-flash@google-ai-studio,1,0.286,1,,measured,A3 agent,
+E3-14,eA,google/gemini-3.8-flash@google-ai-studio,0,0,0.041,,measured,A3 agent,
+E3-14,kappa,google/gemini-3.8-flash@google-ai-studio,1.692,1,12,,measured,A3 agent,
+E3-14,eAI,openai/gpt-6-luna@openai,0,0,0.0126,errors per case,measured,A3 foreign,
+E3-14,A,openai/gpt-6-luna@openai,0.685,0.5,0.782,AUROC,measured,A3 foreign,
+E3-14,cAI,openai/gpt-6-luna@openai,0.000116954,0.000116954,0.000116954,EUR per case,measured,A3 foreign,
+E3-14,pi,openai/gpt-6-luna@openai,1,0.286,1,,measured,A3 agent,
+E3-14,eA,openai/gpt-6-luna@openai,0,0,0.041,,measured,A3 agent,
+E3-14,kappa,openai/gpt-6-luna@openai,1.201,1,12,,measured,A3 agent,
+E3-14,eAI,typesafe/jev-1.13@openrouter,0.2733,0,0.3264,errors per case,measured,A3 foreign,
+E3-14,A,typesafe/jev-1.13@openrouter,0.967,0.949,0.984,AUROC,measured,A3 foreign,
+E3-14,cAI,typesafe/jev-1.13@openrouter,4.50488e-05,4.50488e-05,4.50488e-05,EUR per case,measured,A3 foreign,
+E3-14,eAI_regime_full,anthropic/claude-opus-5.5@anthropic,0,0,0,errors per case,measured,A2 policy-tolerance,
+E3-14,eAI_regime_none,anthropic/claude-opus-5.5@anthropic,1,1,1,errors per case,measured,A2 policy-tolerance,
+E3-14,eAI_regime_partial,anthropic/claude-opus-5.5@anthropic,0,0,0,errors per case,measured,A2 policy-tolerance,
+E3-14,eAI_regime_full,google/gemini-3.8-flash@google-ai-studio,0,0,0,errors per case,measured,A2 policy-tolerance,
+E3-14,eAI_regime_none,google/gemini-3.8-flash@google-ai-studio,1,1,1,errors per case,measured,A2 policy-tolerance,
+E3-14,eAI_regime_partial,google/gemini-3.8-flash@google-ai-studio,0,0,0,errors per case,measured,A2 policy-tolerance,
+E3-14,eAI_regime_full,openai/gpt-6-luna@openai,0,0,0,errors per case,measured,A2 policy-tolerance,
+E3-14,eAI_regime_none,openai/gpt-6-luna@openai,1,1,1,errors per case,measured,A2 policy-tolerance,
+E3-14,eAI_regime_partial,openai/gpt-6-luna@openai,0.02,0.02,0.02,errors per case,measured,A2 policy-tolerance,
+E3-14,eAI_regime_full,typesafe/jev-1.13@openrouter,0.53,0.53,0.53,errors per case,measured,A2 policy-tolerance,
+E3-14,eAI_regime_none,typesafe/jev-1.13@openrouter,0.55,0.55,0.55,errors per case,measured,A2 policy-tolerance,
+E3-14,eAI_regime_partial,typesafe/jev-1.13@openrouter,0.21,0.21,0.21,errors per case,measured,A2 policy-tolerance,
+E3-15,V_i,,800,300,2000,,assumption (Stage 4),V_i tier M,
+E3-15,L_i,,20,10,50,,assumption (Stage 4),L_i tier L1,
+E3-15,phi_i,,0.85,0.7,0.95,,assumption (Stage 4),phi_i tier high,
+E3-15,q (= eH),,0.0940813,0.0172743,0.24901,errors per case,sourced+assumption,eH document-generation,
+E3-15,h0,,0.0893933,0.0428577,0.203447,hours per case,sourced+assumption,h0 document-generation,
+E3-15,hR,,0.0266627,0.0108323,0.0833133,hours per case,sourced+assumption,hR document-generation,
+E3-15,mu,,0,0,0.0406894,hours per case,assumption,mu_frac x h0,
+E3-15,feasible_modes,,,,,,assumption (Stage 4),task-catalogue.csv,M0 M1 M2a M2b M3 M4
+E3-15,eAI,anthropic/claude-opus-5.5@anthropic,0,0,0.0126,errors per case,measured,A4 invoice,
+E3-15,A,anthropic/claude-opus-5.5@anthropic,0.685,0.5,0.782,AUROC,measured,A4 invoice,
+E3-15,cAI,anthropic/claude-opus-5.5@anthropic,0.0130694,0.0130694,0.0130694,EUR per case,measured,A4 invoice,
+E3-15,pi,anthropic/claude-opus-5.5@anthropic,1,0.286,1,,measured,A3 agent,borrowed-A3
+E3-15,eA,anthropic/claude-opus-5.5@anthropic,0,0,0.041,,measured,A3 agent,borrowed-A3
+E3-15,kappa,anthropic/claude-opus-5.5@anthropic,1.683,1,12,,measured,A3 agent,borrowed-A3
+E3-15,eAI,google/gemini-3.8-flash@google-ai-studio,0,0,0.0126,errors per case,measured,A4 invoice,
+E3-15,A,google/gemini-3.8-flash@google-ai-studio,0.685,0.5,0.782,AUROC,measured,A4 invoice,
+E3-15,cAI,google/gemini-3.8-flash@google-ai-studio,0.00388286,0.00388286,0.00388286,EUR per case,measured,A4 invoice,
+E3-15,pi,google/gemini-3.8-flash@google-ai-studio,1,0.286,1,,measured,A3 agent,borrowed-A3
+E3-15,eA,google/gemini-3.8-flash@google-ai-studio,0,0,0.041,,measured,A3 agent,borrowed-A3
+E3-15,kappa,google/gemini-3.8-flash@google-ai-studio,1.692,1,12,,measured,A3 agent,borrowed-A3
+E3-15,eAI,openai/gpt-6-luna@openai,0.0233,0,0.0474,errors per case,measured,A4 invoice,
+E3-15,A,openai/gpt-6-luna@openai,0.685,0.5,0.782,AUROC,measured,A4 invoice,
+E3-15,cAI,openai/gpt-6-luna@openai,0.000234774,0.000234774,0.000234774,EUR per case,measured,A4 invoice,
+E3-15,pi,openai/gpt-6-luna@openai,1,0.286,1,,measured,A3 agent,borrowed-A3
+E3-15,eA,openai/gpt-6-luna@openai,0,0,0.041,,measured,A3 agent,borrowed-A3
+E3-15,kappa,openai/gpt-6-luna@openai,1.201,1,12,,measured,A3 agent,borrowed-A3
+E3-16,V_i,,800,300,2000,,assumption (Stage 4),V_i tier M,
+E3-16,L_i,,100,50,250,,assumption (Stage 4),L_i tier L2,
+E3-16,phi_i,,0.85,0.7,0.95,,assumption (Stage 4),phi_i tier high,
+E3-16,q (= eH),,0.0940813,0.0172743,0.24901,errors per case,sourced+assumption,eH document-generation,
+E3-16,h0,,0.0893933,0.0428577,0.203447,hours per case,sourced+assumption,h0 document-generation,
+E3-16,hR,,0.0266627,0.0108323,0.0833133,hours per case,sourced+assumption,hR document-generation,
+E3-16,mu,,0,0,0.0406894,hours per case,assumption,mu_frac x h0,
+E3-16,feasible_modes,,,,,,assumption (Stage 4),task-catalogue.csv,M0 M1 M2a M2b M3 M4
+E3-16,eAI,anthropic/claude-opus-5.5@anthropic,0,0,0.0126,errors per case,measured,A4 invoice,
+E3-16,A,anthropic/claude-opus-5.5@anthropic,0.685,0.5,0.782,AUROC,measured,A4 invoice,
+E3-16,cAI,anthropic/claude-opus-5.5@anthropic,0.0130694,0.0130694,0.0130694,EUR per case,measured,A4 invoice,
+E3-16,pi,anthropic/claude-opus-5.5@anthropic,1,0.286,1,,measured,A3 agent,borrowed-A3
+E3-16,eA,anthropic/claude-opus-5.5@anthropic,0,0,0.041,,measured,A3 agent,borrowed-A3
+E3-16,kappa,anthropic/claude-opus-5.5@anthropic,1.683,1,12,,measured,A3 agent,borrowed-A3
+E3-16,eAI,google/gemini-3.8-flash@google-ai-studio,0,0,0.0126,errors per case,measured,A4 invoice,
+E3-16,A,google/gemini-3.8-flash@google-ai-studio,0.685,0.5,0.782,AUROC,measured,A4 invoice,
+E3-16,cAI,google/gemini-3.8-flash@google-ai-studio,0.00388286,0.00388286,0.00388286,EUR per case,measured,A4 invoice,
+E3-16,pi,google/gemini-3.8-flash@google-ai-studio,1,0.286,1,,measured,A3 agent,borrowed-A3
+E3-16,eA,google/gemini-3.8-flash@google-ai-studio,0,0,0.041,,measured,A3 agent,borrowed-A3
+E3-16,kappa,google/gemini-3.8-flash@google-ai-studio,1.692,1,12,,measured,A3 agent,borrowed-A3
+E3-16,eAI,openai/gpt-6-luna@openai,0.0233,0,0.0474,errors per case,measured,A4 invoice,
+E3-16,A,openai/gpt-6-luna@openai,0.685,0.5,0.782,AUROC,measured,A4 invoice,
+E3-16,cAI,openai/gpt-6-luna@openai,0.000234774,0.000234774,0.000234774,EUR per case,measured,A4 invoice,
+E3-16,pi,openai/gpt-6-luna@openai,1,0.286,1,,measured,A3 agent,borrowed-A3
+E3-16,eA,openai/gpt-6-luna@openai,0,0,0.041,,measured,A3 agent,borrowed-A3
+E3-16,kappa,openai/gpt-6-luna@openai,1.201,1,12,,measured,A3 agent,borrowed-A3
+E3-17,V_i,,100,30,300,,assumption (Stage 4),V_i tier L,
+E3-17,L_i,,100,50,250,,assumption (Stage 4),L_i tier L2,
+E3-17,phi_i,,0.6,0.4,0.8,,assumption (Stage 4),phi_i tier medium,
+E3-17,q (= eH),,0.03,0.015,0.06,errors per case,assumption,eH policy-decision,
+E3-17,h0,,0.0833333,0.0416667,0.166667,hours per case,assumption,h0 policy-decision,
+E3-17,hR,,0.0631666,0.0157917,0.252667,hours per case,sourced+assumption,hR_ratio x h0,
+E3-17,mu,,0,0,0.0333334,hours per case,assumption,mu_frac x h0,
+E3-17,feasible_modes,,,,,,assumption (Stage 4),task-catalogue.csv,M0 M1 M2a M2b M3 M4
+E3-17,eAI,anthropic/claude-opus-5.5@anthropic,0,0,0.0188,errors per case,measured,A8 returns,
+E3-17,A,anthropic/claude-opus-5.5@anthropic,0.685,0.5,0.782,AUROC,measured,A8 returns,
+E3-17,cAI,anthropic/claude-opus-5.5@anthropic,0.00552714,0.00552714,0.00552714,EUR per case,measured,A8 returns,
+E3-17,pi,anthropic/claude-opus-5.5@anthropic,1,0.286,1,,measured,A3 agent,borrowed-A3
+E3-17,eA,anthropic/claude-opus-5.5@anthropic,0,0,0.041,,measured,A3 agent,borrowed-A3
+E3-17,kappa,anthropic/claude-opus-5.5@anthropic,1.683,1,12,,measured,A3 agent,borrowed-A3
+E3-17,eAI,google/gemini-3.8-flash@google-ai-studio,0,0,0.0188,errors per case,measured,A8 returns,
+E3-17,A,google/gemini-3.8-flash@google-ai-studio,0.685,0.5,0.782,AUROC,measured,A8 returns,
+E3-17,cAI,google/gemini-3.8-flash@google-ai-studio,0.00147188,0.00147188,0.00147188,EUR per case,measured,A8 returns,
+E3-17,pi,google/gemini-3.8-flash@google-ai-studio,1,0.286,1,,measured,A3 agent,borrowed-A3
+E3-17,eA,google/gemini-3.8-flash@google-ai-studio,0,0,0.041,,measured,A3 agent,borrowed-A3
+E3-17,kappa,google/gemini-3.8-flash@google-ai-studio,1.692,1,12,,measured,A3 agent,borrowed-A3
+E3-17,eAI,openai/gpt-6-luna@openai,0,0,0.0188,errors per case,measured,A8 returns,
+E3-17,A,openai/gpt-6-luna@openai,0.685,0.5,0.782,AUROC,measured,A8 returns,
+E3-17,cAI,openai/gpt-6-luna@openai,9.96272e-05,9.96272e-05,9.96272e-05,EUR per case,measured,A8 returns,
+E3-17,pi,openai/gpt-6-luna@openai,1,0.286,1,,measured,A3 agent,borrowed-A3
+E3-17,eA,openai/gpt-6-luna@openai,0,0,0.041,,measured,A3 agent,borrowed-A3
+E3-17,kappa,openai/gpt-6-luna@openai,1.201,1,12,,measured,A3 agent,borrowed-A3
+E3-17,eAI,typesafe/jev-1.13@openrouter,0.075,0,0.12,errors per case,measured,A8 returns,
+E3-17,A,typesafe/jev-1.13@openrouter,0.949,0.916,0.977,AUROC,measured,A8 returns,
+E3-17,cAI,typesafe/jev-1.13@openrouter,3.55193e-05,3.55193e-05,3.55193e-05,EUR per case,measured,A8 returns,
+E3-17,eAI_regime_full,anthropic/claude-opus-5.5@anthropic,0,0,0,errors per case,measured,A2 policy-returns,
+E3-17,eAI_regime_none,anthropic/claude-opus-5.5@anthropic,1,1,1,errors per case,measured,A2 policy-returns,
+E3-17,eAI_regime_partial,anthropic/claude-opus-5.5@anthropic,0,0,0,errors per case,measured,A2 policy-returns,
+E3-17,eAI_regime_full,google/gemini-3.8-flash@google-ai-studio,0,0,0,errors per case,measured,A2 policy-returns,
+E3-17,eAI_regime_none,google/gemini-3.8-flash@google-ai-studio,1,1,1,errors per case,measured,A2 policy-returns,
+E3-17,eAI_regime_partial,google/gemini-3.8-flash@google-ai-studio,0,0,0,errors per case,measured,A2 policy-returns,
+E3-17,eAI_regime_full,openai/gpt-6-luna@openai,0,0,0,errors per case,measured,A2 policy-returns,
+E3-17,eAI_regime_none,openai/gpt-6-luna@openai,1,1,1,errors per case,measured,A2 policy-returns,
+E3-17,eAI_regime_partial,openai/gpt-6-luna@openai,0,0,0,errors per case,measured,A2 policy-returns,
+E3-17,eAI_regime_full,typesafe/jev-1.13@openrouter,0.05,0.05,0.05,errors per case,measured,A2 policy-returns,
+E3-17,eAI_regime_none,typesafe/jev-1.13@openrouter,1,1,1,errors per case,measured,A2 policy-returns,
+E3-17,eAI_regime_partial,typesafe/jev-1.13@openrouter,0.01,0.01,0.01,errors per case,measured,A2 policy-returns,
+E3-18,V_i,,10,3,30,,assumption (Stage 4),V_i tier VL,
+E3-18,L_i,,100,50,250,,assumption (Stage 4),L_i tier L2,
+E3-18,phi_i,,0.3,0.1,0.5,,assumption (Stage 4),phi_i tier low,
+E3-18,q (= eH),,0.03,0.015,0.06,errors per case,assumption,eH policy-decision,
+E3-18,h0,,0.0833333,0.0416667,0.166667,hours per case,assumption,h0 policy-decision,
+E3-18,hR,,0.0631666,0.0157917,0.252667,hours per case,sourced+assumption,hR_ratio x h0,
+E3-18,mu,,0,0,0.0333334,hours per case,assumption,mu_frac x h0,
+E3-18,feasible_modes,,,,,,assumption (Stage 4),task-catalogue.csv,M0 M1 M2a M2b M3 M4
+E3-18,eAI,anthropic/claude-opus-5.5@anthropic,0,0,0.0188,errors per case,measured,A8 returns,
+E3-18,A,anthropic/claude-opus-5.5@anthropic,0.685,0.5,0.782,AUROC,measured,A8 returns,
+E3-18,cAI,anthropic/claude-opus-5.5@anthropic,0.00552714,0.00552714,0.00552714,EUR per case,measured,A8 returns,
+E3-18,pi,anthropic/claude-opus-5.5@anthropic,1,0.286,1,,measured,A3 agent,borrowed-A3
+E3-18,eA,anthropic/claude-opus-5.5@anthropic,0,0,0.041,,measured,A3 agent,borrowed-A3
+E3-18,kappa,anthropic/claude-opus-5.5@anthropic,1.683,1,12,,measured,A3 agent,borrowed-A3
+E3-18,eAI,google/gemini-3.8-flash@google-ai-studio,0,0,0.0188,errors per case,measured,A8 returns,
+E3-18,A,google/gemini-3.8-flash@google-ai-studio,0.685,0.5,0.782,AUROC,measured,A8 returns,
+E3-18,cAI,google/gemini-3.8-flash@google-ai-studio,0.00147188,0.00147188,0.00147188,EUR per case,measured,A8 returns,
+E3-18,pi,google/gemini-3.8-flash@google-ai-studio,1,0.286,1,,measured,A3 agent,borrowed-A3
+E3-18,eA,google/gemini-3.8-flash@google-ai-studio,0,0,0.041,,measured,A3 agent,borrowed-A3
+E3-18,kappa,google/gemini-3.8-flash@google-ai-studio,1.692,1,12,,measured,A3 agent,borrowed-A3
+E3-18,eAI,openai/gpt-6-luna@openai,0,0,0.0188,errors per case,measured,A8 returns,
+E3-18,A,openai/gpt-6-luna@openai,0.685,0.5,0.782,AUROC,measured,A8 returns,
+E3-18,cAI,openai/gpt-6-luna@openai,9.96272e-05,9.96272e-05,9.96272e-05,EUR per case,measured,A8 returns,
+E3-18,pi,openai/gpt-6-luna@openai,1,0.286,1,,measured,A3 agent,borrowed-A3
+E3-18,eA,openai/gpt-6-luna@openai,0,0,0.041,,measured,A3 agent,borrowed-A3
+E3-18,kappa,openai/gpt-6-luna@openai,1.201,1,12,,measured,A3 agent,borrowed-A3
+E3-18,eAI,typesafe/jev-1.13@openrouter,0.075,0,0.12,errors per case,measured,A8 returns,
+E3-18,A,typesafe/jev-1.13@openrouter,0.949,0.916,0.977,AUROC,measured,A8 returns,
+E3-18,cAI,typesafe/jev-1.13@openrouter,3.55193e-05,3.55193e-05,3.55193e-05,EUR per case,measured,A8 returns,

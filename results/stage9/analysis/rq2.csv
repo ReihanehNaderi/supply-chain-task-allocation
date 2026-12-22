@@ -1,0 +1,73 @@
+variant,arm,basis,ablation,externality,points,excluded,pooled_share,median_share
+main,gemini,base,P7-d,dilution,21,107,0.0,0.0
+main,gemini,base,P7-p,propagation,21,107,0.05277100489861782,-0.012631429870450201
+main,gemini,base,P8-c,correlation,21,107,0.04712948652017756,-0.0536938999333042
+main,gemini,base,P7,tail aversion,21,107,1.8948696667588991,0.8629629690460794
+main,gemini,L,P7-d,dilution,21,107,0.0,0.0
+main,gemini,L,P7-p,propagation,21,107,0.2846895446858244,0.2416454869740254
+main,gemini,L,P8-c,correlation,21,107,0.827485864937175,0.5158260675508268
+main,gemini,L,P7,tail aversion,21,107,3.576979326472736,2.6724776766145726
+main,luna,base,P7-d,dilution,22,106,0.0,0.0
+main,luna,base,P7-p,propagation,22,106,0.26227419116584255,0.22384341652034767
+main,luna,base,P8-c,correlation,22,106,3.2083756074343324,3.0159877552704057
+main,luna,base,P7,tail aversion,22,106,9.250792374161641,8.806299036274103
+main,luna,L,P7-d,dilution,13,115,0.0,0.0
+main,luna,L,P7-p,propagation,13,115,0.15341976774694258,0.12718587604615655
+main,luna,L,P8-c,correlation,13,115,4.488209346214867,4.86833301714347
+main,luna,L,P7,tail aversion,13,115,9.867370274494474,12.087439029311218
+main,opus,base,P7-d,dilution,18,110,0.0,0.0
+main,opus,base,P7-p,propagation,18,110,0.0186381100535227,-0.055669237690108966
+main,opus,base,P8-c,correlation,18,110,-0.010761415865453278,-0.1447900332302099
+main,opus,base,P7,tail aversion,18,110,1.5830374736570316,0.6082001088984546
+main,opus,L,P7-d,dilution,20,108,0.0,0.0
+main,opus,L,P7-p,propagation,20,108,0.24323472476530644,0.1991456815545029
+main,opus,L,P8-c,correlation,20,108,0.8179398503356358,0.7747125773422077
+main,opus,L,P7,tail aversion,20,108,3.759168791009814,2.90656257228457
+v1,gemini,base,P7-d,dilution,6,122,0.0,0.0
+v1,gemini,base,P7-p,propagation,6,122,-0.052158141392384214,-0.02623774523405828
+v1,gemini,base,P8-c,correlation,6,122,0.4199404605437609,-0.04041078064033042
+v1,gemini,base,P7,tail aversion,6,122,1.6109196700741184,0.5800809437946298
+v1,gemini,L,P7-d,dilution,2,126,0.0,0.0
+v1,gemini,L,P7-p,propagation,2,126,0.0865529270815797,0.10241929344388832
+v1,gemini,L,P8-c,correlation,2,126,0.5836281477820128,0.5602924336800852
+v1,gemini,L,P7,tail aversion,2,126,3.494050613964092,3.4100015968714263
+v1,luna,base,P7-d,dilution,1,127,0.0,0.0
+v1,luna,base,P7-p,propagation,1,127,0.11818700663175913,0.11818700663175913
+v1,luna,base,P8-c,correlation,1,127,1.7472331809971209,1.7472331809971209
+v1,luna,base,P7,tail aversion,1,127,5.353971887858958,5.353971887858958
+v1,luna,L,P7-d,dilution,0,128,nan,nan
+v1,luna,L,P7-p,propagation,0,128,nan,nan
+v1,luna,L,P8-c,correlation,0,128,nan,nan
+v1,luna,L,P7,tail aversion,0,128,nan,nan
+v1,opus,base,P7-d,dilution,6,122,0.0,0.0
+v1,opus,base,P7-p,propagation,6,122,-0.07631921910106672,-0.05696000389602145
+v1,opus,base,P8-c,correlation,6,122,0.37434673731478046,-0.09752487560475377
+v1,opus,base,P7,tail aversion,6,122,2.2393464006797466,0.8536971941436241
+v1,opus,L,P7-d,dilution,2,126,0.0,0.0
+v1,opus,L,P7-p,propagation,2,126,0.2160901293472568,0.22478613073394899
+v1,opus,L,P8-c,correlation,2,126,0.9988173462521935,1.008991649662197
+v1,opus,L,P7,tail aversion,2,126,5.3190749865133435,5.389654627316759
+gamma,gemini,base,P7-d,dilution,19,109,0.0,0.0
+gamma,gemini,base,P7-p,propagation,19,109,-0.06454149057913183,-0.05993600659075877
+gamma,gemini,base,P8-c,correlation,19,109,-0.01951972590038852,0.0
+gamma,gemini,base,P7,tail aversion,19,109,0.5425498266163967,0.48197473403851715
+gamma,gemini,L,P7-d,dilution,9,119,0.0,0.0
+gamma,gemini,L,P7-p,propagation,9,119,0.14027634176922246,0.10272651176335867
+gamma,gemini,L,P8-c,correlation,9,119,0.05985654146797792,0.0
+gamma,gemini,L,P7,tail aversion,9,119,0.7649829073116912,0.6369644898058053
+gamma,luna,base,P7-d,dilution,28,100,0.0,0.0
+gamma,luna,base,P7-p,propagation,28,100,0.28166801526657503,0.2737613361012888
+gamma,luna,base,P8-c,correlation,28,100,0.44015337364922036,0.3634047793656763
+gamma,luna,base,P7,tail aversion,28,100,2.675615046462922,2.558585934674869
+gamma,luna,L,P7-d,dilution,6,122,0.0,0.0
+gamma,luna,L,P7-p,propagation,6,122,0.20905904654451632,0.16040297879795345
+gamma,luna,L,P8-c,correlation,6,122,1.066567256140614,1.0332658480594061
+gamma,luna,L,P7,tail aversion,6,122,3.28853661140322,3.1850691073272936
+gamma,opus,base,P7-d,dilution,19,109,0.0,0.0
+gamma,opus,base,P7-p,propagation,19,109,-0.04857858404123114,-0.07621385500900565
+gamma,opus,base,P8-c,correlation,19,109,-0.03688072585888171,0.0
+gamma,opus,base,P7,tail aversion,19,109,0.5135829103625674,0.48885652871201135
+gamma,opus,L,P7-d,dilution,12,116,0.0,0.0
+gamma,opus,L,P7-p,propagation,12,116,0.14932259272635032,0.16271023736795576
+gamma,opus,L,P8-c,correlation,12,116,0.04868891974230181,0.04371275369493364
+gamma,opus,L,P7,tail aversion,12,116,1.0517902276702116,0.8475589629557267

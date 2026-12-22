@@ -1,0 +1,27 @@
+{
+ "R_A": {
+  "R": 300,
+  "capped": true,
+  "comparisons": 180,
+  "R0": [
+   20
+  ]
+ },
+ "R_B": {
+  "R": 300,
+  "capped": true,
+  "comparisons": 60,
+  "R0": [
+   20
+  ]
+ },
+ "R_C": {
+  "R": 20,
+  "capped": false,
+  "comparisons": 48,
+  "R0": [
+   20
+  ]
+ },
+ "rule": "ADR 0022 decision 11: A/B half-width <= 0.5% of J(P6), 30 <= R <= 300; C: G half-width <= 1 pp, R >= 20"
+}

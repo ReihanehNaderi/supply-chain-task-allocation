@@ -1,0 +1,29 @@
+case,arm,scenario,task,mode_P6,mode_P8
+Layer A,opus,baseline,E3-02,M4,M2a
+Layer A,opus,baseline,E3-12,M1,M0
+Layer A,opus,baseline,E3-16,M4,M2a
+Layer A,gemini,baseline,E3-08,M2a,M1
+Layer A,gemini,baseline,E3-12,M1,M0
+Layer A,gemini,baseline,E3-16,M4,M2a
+Layer A,luna,baseline,E2-07,M1,M2a
+Layer A,luna,baseline,E3-10,M0,M1
+Layer A,luna,baseline,E3-11,M4,M0
+Layer A,luna,baseline,E3-12,M1,M0
+Layer A,luna,baseline,E3-15,M4,M1
+07-human-D,opus,baseline,E3-08,M4,M1
+07-human-D,luna,baseline,E2-11,M4,M0
+11c-company-nu0.03,opus,regime,E2-06,M2a,M0
+11c-company-nu0.03,opus,regime,E3-02,M4,M2a
+11c-company-nu0.03,opus,regime,E3-09,M4,M2a
+11c-company-nu0.03,opus,regime,E3-12,M1,M0
+11c-company-nu0.03,opus,regime,E3-16,M4,M2a
+11c-company-nu0.03,gemini,regime,E2-06,M2a,M0
+11c-company-nu0.03,gemini,regime,E3-09,M4,M2a
+11c-company-nu0.03,gemini,regime,E3-12,M1,M0
+11c-company-nu0.03,gemini,regime,E3-16,M4,M2a
+11c-company-nu0.03,luna,regime,E2-06,M2a,M0
+11c-company-nu0.03,luna,regime,E2-07,M1,M2a
+11c-company-nu0.03,luna,regime,E3-03,M1,M4
+11c-company-nu0.03,luna,regime,E3-11,M4,M0
+11c-company-nu0.03,luna,regime,E3-12,M1,M0
+11c-company-nu0.03,luna,regime,E3-15,M4,M1

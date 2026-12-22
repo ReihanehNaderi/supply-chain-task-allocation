@@ -1,0 +1,6 @@
+hypothesis,supported_main,signs_main,supported_v1,signs_v1,supported_gamma,signs_gamma,robust,variants_run
+H1,False,mixed,False,mixed,False,mixed,True,"main,v1,gamma"
+H2,False,+;mixed,False,mixed,False,mixed,False,"main,v1,gamma"
+H3,True,+,True,+,True,+,True,"main,v1,gamma"
+H4,False,mixed,False,mixed,False,mixed,True,"main,v1,gamma"
+H5,False,+,False,+,False,+;mixed,False,"main,v1,gamma"

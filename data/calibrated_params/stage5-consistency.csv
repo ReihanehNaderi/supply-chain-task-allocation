@@ -1,0 +1,5 @@
+arm,instances_repeated,identical_correctness_share,ci_low,ci_high,error_rate_rep0
+anthropic/claude-opus-5.5@anthropic,1022,0.9540,0.9394,0.9652,0.0822
+google/gemini-3.8-flash@google-ai-studio,1022,0.9667,0.9539,0.9761,0.0890
+openai/gpt-6-luna@openai,1022,0.9286,0.9111,0.9428,0.1135
+typesafe/jev-1.13@openrouter,370,0.9405,0.9116,0.9604,0.2054

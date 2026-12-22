@@ -1,0 +1,8 @@
+{
+ "synthetic": false,
+ "sim_values": [],
+ "plan_q": null,
+ "eval_q": 10000,
+ "eval_J": true,
+ "check_every": 20
+}

@@ -1,0 +1,7 @@
+arm_1,arm_2,shared_instances,both_wrong,only_1_wrong,only_2_wrong,phi,phi_low,phi_high,yule_q
+anthropic/claude-opus-5.5@anthropic,google/gemini-3.8-flash@google-ai-studio,4795,266,123,140,0.6395,0.5980,0.6797,0.9699
+anthropic/claude-opus-5.5@anthropic,openai/gpt-6-luna@openai,4795,275,114,281,0.5485,0.5089,0.5849,0.9448
+anthropic/claude-opus-5.5@anthropic,typesafe/jev-1.13@openrouter,1700,0,0,352,NR,NR,NR,NR
+google/gemini-3.8-flash@google-ai-studio,openai/gpt-6-luna@openai,4795,300,106,256,0.5918,0.5517,0.6297,0.9570
+google/gemini-3.8-flash@google-ai-studio,typesafe/jev-1.13@openrouter,1700,0,0,352,NR,NR,NR,NR
+openai/gpt-6-luna@openai,typesafe/jev-1.13@openrouter,1700,2,12,350,-0.0144,-0.0478,0.0329,-0.1347

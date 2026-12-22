@@ -1,0 +1,267 @@
+{
+  "seed": 20261022,
+  "files": {
+    "A1": {
+      "file": "data/instances/A1.jsonl",
+      "instances": 1195,
+      "sha256": "63116bc11a11fbe4c4b5c8870fb630675882804967c598045ba60d83edc9e274",
+      "variants": {
+        "post_cutoff": 1000,
+        "contamination": 195
+      },
+      "pilot": 109,
+      "repeat": 244,
+      "agent": 0,
+      "in_threads": 300
+    },
+    "A2-policy": {
+      "file": "data/instances/A2-policy.jsonl",
+      "instances": 600,
+      "sha256": "9534755287df83d8bf85315776ce679669acfddaf00a028d1d83c6c0716c02d5",
+      "variants": {
+        "policy-returns-none": 100,
+        "policy-returns-partial": 100,
+        "policy-returns-full": 100,
+        "policy-tolerance-none": 100,
+        "policy-tolerance-partial": 100,
+        "policy-tolerance-full": 100
+      },
+      "pilot": 54,
+      "repeat": 0,
+      "agent": 0,
+      "in_threads": 0
+    },
+    "A2-cn": {
+      "file": "data/instances/A2-cn.jsonl",
+      "instances": 624,
+      "sha256": "d60d605df701d4e828a2583050176f3e6a8ab637c91b8c661f62db330e105367",
+      "variants": {
+        "cn-split-none": 208,
+        "cn-split-partial": 208,
+        "cn-split-full": 208
+      },
+      "pilot": 57,
+      "repeat": 0,
+      "agent": 0,
+      "in_threads": 0
+    },
+    "A3": {
+      "file": "data/instances/A3.jsonl",
+      "instances": 600,
+      "sha256": "43a2645de5fe1c1deb3b31eeb6a53211812a137be2ab2cf0845c1835a74351ee",
+      "variants": {
+        "domestic": 300,
+        "foreign": 300
+      },
+      "pilot": 55,
+      "repeat": 125,
+      "agent": 200,
+      "in_threads": 300
+    },
+    "A4": {
+      "file": "data/instances/A4.jsonl",
+      "instances": 600,
+      "sha256": "5f79371ca24ba7a5469ebf733a70d53a6efdaa79ed0132a21879c4f63b44f6fb",
+      "variants": {
+        "capture": 300,
+        "invoice": 300
+      },
+      "pilot": 53,
+      "repeat": 134,
+      "agent": 0,
+      "in_threads": 300
+    },
+    "A5": {
+      "file": "data/instances/A5.jsonl",
+      "instances": 500,
+      "sha256": "841b1265fbf24eced76b2d5bf414c2c46f0ef1a09266310847b0d21e1e5fc247",
+      "variants": {
+        "promise": 300,
+        "allocate": 200
+      },
+      "pilot": 46,
+      "repeat": 101,
+      "agent": 200,
+      "in_threads": 300
+    },
+    "A6": {
+      "file": "data/instances/A6.jsonl",
+      "instances": 800,
+      "sha256": "64e2cdcd8dca520d307eb32f389bd4f2ff8e043d18fb66dfde1560be84096177",
+      "variants": {
+        "order_up_to": 300,
+        "po_release": 200,
+        "net_requirements": 300
+      },
+      "pilot": 69,
+      "repeat": 173,
+      "agent": 0,
+      "in_threads": 600
+    },
+    "A7": {
+      "file": "data/instances/A7.jsonl",
+      "instances": 600,
+      "sha256": "a7763d9f42a248cbbda4ceb3a93199db4dd711246f0a3292ae51e612add1178c",
+      "variants": {
+        "supplier": 300,
+        "prequalify": 150,
+        "carrier": 150
+      },
+      "pilot": 52,
+      "repeat": 130,
+      "agent": 0,
+      "in_threads": 300
+    },
+    "A8": {
+      "file": "data/instances/A8.jsonl",
+      "instances": 500,
+      "sha256": "bbda865bcfe902fd5fe8e4411b25d00899a18e394fcd4a2c3cfbbd91ed75ee7e",
+      "variants": {
+        "returns": 200,
+        "disposition": 150,
+        "acceptance": 150
+      },
+      "pilot": 57,
+      "repeat": 115,
+      "agent": 0,
+      "in_threads": 0
+    }
+  },
+  "a1_pool": {
+    "eligible": 32841,
+    "dropped": {
+      "leakage screen (de)": 20919,
+      "leakage screen (sk)": 54,
+      "not valid": 7462,
+      "leakage screen (pl)": 314,
+      "leakage screen (cs)": 8,
+      "leakage screen (it)": 19,
+      "leakage screen (lv)": 41,
+      "leakage screen (es)": 23,
+      "duplicate description": 1305,
+      "leakage screen (fr)": 93,
+      "outside the strata dates": 21564,
+      "leakage screen (bg)": 7,
+      "leakage screen (en)": 7,
+      "leakage screen (sl)": 6,
+      "leakage screen (ro)": 1,
+      "leakage screen (da)": 3,
+      "leakage screen (fi)": 2,
+      "leakage screen (nl)": 3,
+      "leakage screen (sv)": 10,
+      "leakage screen (hr)": 2,
+      "leakage screen (et)": 5,
+      "leakage screen (hu)": 1
+    },
+    "main_available": {
+      "fr": 3160,
+      "de": 2541,
+      "pl": 424,
+      "lt": 49,
+      "es": 530,
+      "sk": 66,
+      "da": 86,
+      "ro": 158,
+      "hu": 54,
+      "hr": 49,
+      "sv": 154,
+      "nl": 516,
+      "it": 328,
+      "cs": 443,
+      "lv": 58,
+      "en": 89,
+      "fi": 19,
+      "sl": 50,
+      "bg": 25,
+      "el": 11,
+      "et": 47,
+      "pt": 6
+    },
+    "main_allocation": {
+      "fi": 19,
+      "sv": 80,
+      "en": 80,
+      "de": 200,
+      "fr": 200,
+      "bg": 25,
+      "cs": 28,
+      "da": 27,
+      "el": 11,
+      "es": 27,
+      "et": 27,
+      "hr": 27,
+      "hu": 27,
+      "it": 27,
+      "lt": 27,
+      "lv": 27,
+      "nl": 27,
+      "pl": 27,
+      "pt": 6,
+      "ro": 27,
+      "sk": 27,
+      "sl": 27
+    },
+    "contamination_allocation": {
+      "bg": 5,
+      "cs": 6,
+      "da": 5,
+      "de": 40,
+      "el": 2,
+      "en": 16,
+      "es": 5,
+      "et": 5,
+      "fi": 4,
+      "fr": 40,
+      "hr": 5,
+      "hu": 5,
+      "it": 5,
+      "lt": 5,
+      "lv": 5,
+      "nl": 5,
+      "pl": 5,
+      "pt": 1,
+      "ro": 5,
+      "sk": 5,
+      "sl": 5,
+      "sv": 16
+    }
+  },
+  "a2_cn_pool": {
+    "eligible": 332,
+    "dropped": {
+      "leakage screen (de)": 384,
+      "leakage screen (pl)": 2,
+      "leakage screen (hu)": 2,
+      "leakage screen (nl)": 1,
+      "leakage screen (cs)": 2,
+      "duplicate description": 7
+    },
+    "available_by_code": {
+      "02013000": 22,
+      "39076100": 12,
+      "73089059": 44,
+      "76020019": 1,
+      "76020090": 1,
+      "85030091": 3,
+      "85030098": 49,
+      "85051110": 63,
+      "85051190": 7,
+      "85076000": 128,
+      "85499900": 2
+    },
+    "sampled_by_code": {
+      "02013000": 22,
+      "39076100": 12,
+      "73089059": 40,
+      "76020019": 1,
+      "76020090": 1,
+      "85030091": 3,
+      "85030098": 40,
+      "85051110": 40,
+      "85051190": 7,
+      "85076000": 40,
+      "85499900": 2
+    },
+    "cases": 208
+  }
+}

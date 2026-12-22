@@ -1,0 +1,29 @@
+check,value,ok
+posthoc-C-reviewer: groups done,18/18,True
+"posthoc-C-reviewer: failed, missing or bad",0,True
+posthoc-C-reviewer: replications,5400,True
+posthoc-D-tail: groups done,36/36,True
+"posthoc-D-tail: failed, missing or bad",0,True
+posthoc-D-tail: replications,10800,True
+"problems (R, seeds, row or manifest hash, missing file)",0,True
+rows the design does not define,0,True
+groups written more than once,0,True
+files whose manifest entries disagree,0,True
+raw files no row names,0,True
+commit recorded by the rows,48093e19702f67b2272854d25d101b625f5245a8,True
+"python, numpy, scipy, highs",3.12.10; 2.4.6; 1.18.0; 1.12.0,True
+analysis tables equal their manifest,6/6,True
+sensitivity groups with the seeds and R of their Layer A counterpart,54/54,True
+freeze record of the frozen analysis files,frozen files unchanged,True
+the public run log names no local path,clean,True
+code of the runs: src/simulation/perturb.py,f3c09116b7a0f9d6c8006111bcc9f422df5bb97837e3124e501f1b5cda2064d4 (recorded now),True
+code of the runs: src/experiments/design.py,a6cf9057cac12cb39e52c3df36492153a2d5c4a5e11eac73efe18a75da5a3c1c (recorded now),True
+code of the runs: src/experiments/status.py,b3d79b50e92f0c866064593f2a535a9112ac02343990fa6e53355124dd11cefc (recorded now),True
+code of the runs: scripts/stage9_run.py,ac606745250c1f192faaa75a8d27635dd338674d35ffc2914a4547f764abe76a (recorded now),True
+code of the analysis: scripts/posthoc_analysis.py,979c820d4dbeb3d3f2a1fd37e23d17d17ac89a982c00e74b09cde0d450a09ee4 (recorded now),True
+code of the analysis: src/experiments/analysis.py,a802ac0eaf4684b8eebadd501be75559af596bcf97f76dae17de877e4e2326f5 (recorded now),True
+code of the analysis: src/experiments/stats.py,f5bf48af39e2fd7c013a6a72ce01a2d0f6b18599ee14434d6bee5b6f36aa775f (recorded now),True
+posthoc-C-reviewer: largest half-width of G (share of J(P6)),0.001431,True
+posthoc-C-reviewer: largest half-width of P8 against any benchmark (share of J(P6)),0.112033,True
+posthoc-D-tail: largest half-width of G (share of J(P6)),0.002533,True
+posthoc-D-tail: largest half-width of P8 against any benchmark (share of J(P6)),0.002533,True

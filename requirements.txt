@@ -1,0 +1,13 @@
+# Python 3.12 (the results were produced with Python 3.12.10 on Windows 11).
+# The versions are pinned: bit-for-bit reproduction of the simulations needs the same versions.
+numpy==2.4.6
+scipy==1.18.0
+matplotlib==3.11.1
+pillow==12.2.0
+PyYAML==6.0.4
+httpx==0.28.1
+jsonschema==4.26.0
+PuLP==3.3.2
+highspy==1.15.1         # the HiGHS solver for the independent PuLP reference in tests/reference/
+pytest==8.4.2
+PyMuPDF==1.28.2        # read by tests/test_figures.py (the figure PDFs)

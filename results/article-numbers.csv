@@ -1,0 +1,342 @@
+name,value,source,sha256
+ci_level,95,"pre-specified: 95% BCa intervals (src/experiments/stats.py, LEVEL)",
+rope_pct,1,"pre-specified region of practical equivalence, ±1% of J(P6) (src/experiments/analysis.py; online supplement S4.7)",
+axis_linear_pct,2,"figure axis, linear within ±2% and logarithmic beyond (scripts/figures.py)",
+alpha,0.95,"data/calibrated_params/stage6-parameters.csv: column base, the row where param = alpha",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+lambda,1,"data/calibrated_params/stage6-parameters.csv: column base, the row where param = lambda",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+sim_overtime_days,5,"data/raw/stage8-assumptions.csv: column base, the row where id = S18",16958bf71a77533dce362c6f1fc8a5f1b2ed32a4237c627df0c38e3480693476
+sim_load_window,5,"data/raw/stage8-assumptions.csv: column base, the row where id = S21",16958bf71a77533dce362c6f1fc8a5f1b2ed32a4237c627df0c38e3480693476
+sim_warmup,24,"data/raw/stage8-assumptions.csv: column base, the row where id = S03",16958bf71a77533dce362c6f1fc8a5f1b2ed32a4237c627df0c38e3480693476
+sim_measured,48,"data/raw/stage8-assumptions.csv: column base, the row where id = S04",16958bf71a77533dce362c6f1fc8a5f1b2ed32a4237c627df0c38e3480693476
+sim_event_month,24,"data/raw/stage8-assumptions.csv: column base, the row where id = S36",16958bf71a77533dce362c6f1fc8a5f1b2ed32a4237c627df0c38e3480693476
+sim_shock_pct,30,"data/raw/stage8-assumptions.csv: column base, the row where id = S33",16958bf71a77533dce362c6f1fc8a5f1b2ed32a4237c627df0c38e3480693476
+sim_event_months,3,"data/raw/stage8-assumptions.csv: column base, the row where id = S34",16958bf71a77533dce362c6f1fc8a5f1b2ed32a4237c627df0c38e3480693476
+sim_drift,0.5,"data/raw/stage8-assumptions.csv: column base, the row where id = S31",16958bf71a77533dce362c6f1fc8a5f1b2ed32a4237c627df0c38e3480693476
+sim_drift_months,3,"data/raw/stage8-assumptions.csv: column base, the row where id = S32",16958bf71a77533dce362c6f1fc8a5f1b2ed32a4237c627df0c38e3480693476
+sim_shortage_pct,30,"data/raw/stage8-assumptions.csv: column base, the row where id = S35",16958bf71a77533dce362c6f1fc8a5f1b2ed32a4237c627df0c38e3480693476
+sim_mser_synth,380,"results/stage8-validation.csv: column value, the row where test = warmup, statistic = largest_truncation_days",28d3be17a5d5a78b25d307c4124aa42a4e1d113bac70f69a93c9c403b117d340
+sim_mser_limit,480,"results/stage8-validation.csv: column bound, the row where test = warmup, statistic = largest_truncation_days",28d3be17a5d5a78b25d307c4124aa42a4e1d113bac70f69a93c9c403b117d340
+sim_mser_calib,30,results/stage9/warmup-check.csv: max of column truncation_days,0f12d216bb59983594a9c60fe77d54e7eda36395411951a733cd7820edbf41b2
+plan_q,"1,000","planning scenarios per plan (data/calibrated_params/stage6-parameters.csv, q_scenarios)",
+eval_q,"10,000","evaluation scenarios of the model-evaluated J (src/experiments/plans.py, eval_q)",
+milp_gap,10⁻⁶,"relative MILP gap (src/allocation/milp.py, gap)",
+highs_version,1.12.0,"HiGHS version recorded in every cell row (results/stage9/cells-*.csv, column highs)",
+lhs_points,128,Layer C design (data/experiments/stage9-layer-c-design.csv),
+lhs_spool_lo,0.25,"data/calibrated_params/stage6-parameters.csv: column low, the row where param = s_pool",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+lhs_spool_hi,0.90,"data/calibrated_params/stage6-parameters.csv: column high, the row where param = s_pool",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+lhs_pscale_lo,0.5,Layer C design (data/experiments/stage9-layer-c-design.csv),
+lhs_pscale_hi,1.75,Layer C design (data/experiments/stage9-layer-c-design.csv),
+lhs_rhod_lo,0,"data/calibrated_params/stage6-parameters.csv: column low, the row where param = rho_D",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+lhs_rhod_hi,0.807,"data/calibrated_params/stage6-parameters.csv: column high, the row where param = rho_D",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+lhs_beta0_lo,0,"data/calibrated_params/stage6-parameters.csv: column low, the row where param = beta0",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+lhs_beta0_hi,0.632,"data/calibrated_params/stage6-parameters.csv: column high, the row where param = beta0",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+lhs_mindist,0.196,"Layer C design, header (data/experiments/stage9-layer-c-design.csv)",
+lhs_cd,0.000817,"Layer C design, header (data/experiments/stage9-layer-c-design.csv)",
+grid_levels,5,phase grids of five by five levels (src/experiments/design.py),
+boot_B,"10,000","bootstrap resamples (src/experiments/stats.py, B_REPORT)",
+holm_level,0.025,"one-sided family-wise level of Holm's procedure (src/experiments/stats.py, HOLM_ALPHA)",
+pilot_R0,20,results/stage9/seed-rule.json: key R_A.R0.0,502652500b68120793ebb3af907f5df4128c1bc435d855b650cd07cd6367c7e2
+seed_R_min,30,the seed rule (results/stage9/seed-rule.json),
+seed_R_cap,300,the seed rule (results/stage9/seed-rule.json),
+seed_hw_ab,0.5,the seed rule (results/stage9/seed-rule.json),
+seed_hw_c,1,the seed rule (results/stage9/seed-rule.json),
+R_A,300,results/stage9/seed-rule.json: key R_A.R,502652500b68120793ebb3af907f5df4128c1bc435d855b650cd07cd6367c7e2
+R_C,20,results/stage9/seed-rule.json: key R_C.R,502652500b68120793ebb3af907f5df4128c1bc435d855b650cd07cd6367c7e2
+v2_pct,0.4,verification check V2 (online supplement S4.8; tests/test_sim_chain.py),
+v8_tail_lo,4.2,"results/stage8-validation.csv: min of column value, over the rows where test = V8, item = round0, statistic = bias_cvar_loss, instance in {calibrated-opus, calibrated-gemini, calibrated-luna}",28d3be17a5d5a78b25d307c4124aa42a4e1d113bac70f69a93c9c403b117d340
+v8_tail_hi,8.5,"results/stage8-validation.csv: max of column value, over the rows where test = V8, item = round0, statistic = bias_cvar_loss, instance in {calibrated-opus, calibrated-gemini, calibrated-luna}",28d3be17a5d5a78b25d307c4124aa42a4e1d113bac70f69a93c9c403b117d340
+n_tasks,35,data/raw/task-catalogue.csv: number of rows,14c16f20d485d5c93780d7e85c921e844741831f64175493014b0018cb1d4a69
+n_links,39,data/raw/propagation-links.csv: number of rows,37a96081015900aaa14be427cba02e2f41875fbb6251589a4ddaf4e7bc650847
+n_links_assumed,15,"data/raw/propagation-links.csv: number of rows, over the rows where basis = assumption",37a96081015900aaa14be427cba02e2f41875fbb6251589a4ddaf4e7bc650847
+arm_opus,Claude Opus 5.5,measured model (results/experiment_logs/20261114T102748-main-meta.json),
+arm_gemini,Gemini 3.8 Flash,measured model (results/experiment_logs/20261114T102748-main-meta.json),
+arm_luna,GPT-6 Luna,measured model (results/experiment_logs/20261114T102748-main-meta.json),
+jev_name,Jev 1.13,measured decision engine (results/experiment_logs/20261114T102748-main-meta.json),
+cutoff_date,1 July 2026,customs decisions issued after this date form the post-cutoff set (data/instances/A1.jsonl; online supplement S3.1),
+main_date,14 November 2026,date of the main measurement run (results/experiment_logs/20261114T102748-main-meta.json),
+n_calls,"27,229",scored single calls of the main run (results/experiment_logs/20261114T102748-main-scored.jsonl),
+n_episodes,"1,200",agent episodes of the main run (results/experiment_logs/20261114T102748-main-agents.jsonl),
+n_main,300,instances per main variant and arm (data/instances/),
+n_sec_lo,150,instances per secondary variant (data/instances/),
+n_sec_hi,200,instances per secondary variant (data/instances/),
+a1_post_n,"1,000",post-cutoff customs decisions (data/instances/A1.jsonl),
+a1_contam_n,195,"data/calibrated_params/stage5-error-rates.csv: column n, the row where arm = anthropic/claude-opus-5.5@anthropic, archetype = A1, variant = contamination",84ee7b3834b5d229c1b70d1a04b80060dd265456183273b685f86be12f90b5ba
+ea1_opus,0.291,"data/calibrated_params/stage5-error-rates.csv: column error_rate, the row where arm = anthropic/claude-opus-5.5@anthropic, archetype = A1, variant = post_cutoff",84ee7b3834b5d229c1b70d1a04b80060dd265456183273b685f86be12f90b5ba
+auc_opus,0.782,"data/calibrated_params/stage5-error-rates.csv: column auroc, the row where arm = anthropic/claude-opus-5.5@anthropic, archetype = A1, variant = post_cutoff",84ee7b3834b5d229c1b70d1a04b80060dd265456183273b685f86be12f90b5ba
+ez_opus,27,"data/calibrated_params/stage6-task-parameters.csv: number of rows, over the rows where param = eAI, arm = anthropic/claude-opus-5.5@anthropic, base = 0",b5a83760b38c6a6869cda873bf59f44360d43ef0992ab45ed99c5b71c3208c86
+ea1_gemini,0.318,"data/calibrated_params/stage5-error-rates.csv: column error_rate, the row where arm = google/gemini-3.8-flash@google-ai-studio, archetype = A1, variant = post_cutoff",84ee7b3834b5d229c1b70d1a04b80060dd265456183273b685f86be12f90b5ba
+auc_gemini,0.685,"data/calibrated_params/stage5-error-rates.csv: column auroc, the row where arm = google/gemini-3.8-flash@google-ai-studio, archetype = A1, variant = post_cutoff",84ee7b3834b5d229c1b70d1a04b80060dd265456183273b685f86be12f90b5ba
+ez_gemini,27,"data/calibrated_params/stage6-task-parameters.csv: number of rows, over the rows where param = eAI, arm = google/gemini-3.8-flash@google-ai-studio, base = 0",b5a83760b38c6a6869cda873bf59f44360d43ef0992ab45ed99c5b71c3208c86
+ea1_luna,0.405,"data/calibrated_params/stage5-error-rates.csv: column error_rate, the row where arm = openai/gpt-6-luna@openai, archetype = A1, variant = post_cutoff",84ee7b3834b5d229c1b70d1a04b80060dd265456183273b685f86be12f90b5ba
+auc_luna,0.717,"data/calibrated_params/stage5-error-rates.csv: column auroc, the row where arm = openai/gpt-6-luna@openai, archetype = A1, variant = post_cutoff",84ee7b3834b5d229c1b70d1a04b80060dd265456183273b685f86be12f90b5ba
+ez_luna,15,"data/calibrated_params/stage6-task-parameters.csv: number of rows, over the rows where param = eAI, arm = openai/gpt-6-luna@openai, base = 0",b5a83760b38c6a6869cda873bf59f44360d43ef0992ab45ed99c5b71c3208c86
+ea1c_lo,0.37,"data/calibrated_params/stage5-error-rates.csv: min of column error_rate, over the rows where archetype = A1, variant = contamination, arm in {anthropic/claude-opus-5.5@anthropic, google/gemini-3.8-flash@google-ai-studio, openai/gpt-6-luna@openai}",84ee7b3834b5d229c1b70d1a04b80060dd265456183273b685f86be12f90b5ba
+ea1c_hi,0.45,"data/calibrated_params/stage5-error-rates.csv: max of column error_rate, over the rows where archetype = A1, variant = contamination, arm in {anthropic/claude-opus-5.5@anthropic, google/gemini-3.8-flash@google-ai-studio, openai/gpt-6-luna@openai}",84ee7b3834b5d229c1b70d1a04b80060dd265456183273b685f86be12f90b5ba
+erule_max,0.063,"data/calibrated_params/stage5-error-rates.csv: max of column error_rate, over the rows where arm in {anthropic/claude-opus-5.5@anthropic, google/gemini-3.8-flash@google-ai-studio, openai/gpt-6-luna@openai}, archetype in {A3, A4, A5, A6, A7, A8}",84ee7b3834b5d229c1b70d1a04b80060dd265456183273b685f86be12f90b5ba
+auc_lo,0.50,"data/calibrated_params/stage6-parameters.csv: column low, the row where param = A, scope = A3 domestic, arm = anthropic/claude-opus-5.5@anthropic",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+m4_episodes,200,"data/calibrated_params/stage5-m4.csv: column episodes, the row where arm = anthropic/claude-opus-5.5@anthropic, archetype = A3",9a202c107538bc54d5b486ce50ab2ad7b33bb2cc32adca139f10a79ab49552e7
+kappa_lo,1.15,data/calibrated_params/stage5-m4.csv: min of column kappa_cost_ratio,9a202c107538bc54d5b486ce50ab2ad7b33bb2cc32adca139f10a79ab49552e7
+kappa_hi,1.95,data/calibrated_params/stage5-m4.csv: max of column kappa_cost_ratio,9a202c107538bc54d5b486ce50ab2ad7b33bb2cc32adca139f10a79ab49552e7
+ea_luna,0.025,"data/calibrated_params/stage5-m4.csv: column e_A, the row where arm = openai/gpt-6-luna@openai, archetype = A5",9a202c107538bc54d5b486ce50ab2ad7b33bb2cc32adca139f10a79ab49552e7
+ea_hi,0.041,"data/calibrated_params/stage6-parameters.csv: column high, the row where param = eA, scope = A3 (measured), arm = anthropic/claude-opus-5.5@anthropic",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+pi_lo,0.286,"data/calibrated_params/stage6-parameters.csv: column low, the row where param = pi, scope = A3 (measured), arm = anthropic/claude-opus-5.5@anthropic",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+phi_lo,0.50,"data/calibrated_params/stage6-parameters.csv: min of column base, over the rows where param = phi_within_A1",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+phi_hi,0.58,"data/calibrated_params/stage6-parameters.csv: max of column base, over the rows where param = phi_within_A1",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+rhoD_base,0.403,"data/calibrated_params/stage6-parameters.csv: column base, the row where param = rho_D",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+rhoD_hi,0.807,"data/calibrated_params/stage6-parameters.csv: column high, the row where param = rho_D",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+rhoS_base,0.085,"data/calibrated_params/stage6-parameters.csv: column base, the row where param = rho_S",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+rhoS_hi,0.328,"data/calibrated_params/stage6-parameters.csv: column high, the row where param = rho_S",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+n_threads,300,"data/calibrated_params/stage5-threads.csv: column threads, the row where arm = anthropic/claude-opus-5.5@anthropic",5ac37bfb0982eb54c94f779e2dfe74e68e8139f77984dcdca1f3fef9461931ff
+thr_lo,−0.02,data/calibrated_params/stage5-threads.csv: min of column mean_pairwise_correlation,5ac37bfb0982eb54c94f779e2dfe74e68e8139f77984dcdca1f3fef9461931ff
+thr_hi,0.04,data/calibrated_params/stage5-threads.csv: max of column mean_pairwise_correlation,5ac37bfb0982eb54c94f779e2dfe74e68e8139f77984dcdca1f3fef9461931ff
+stale_lo,0.92,"data/calibrated_params/stage5-staleness.csv: min of column stale_share, over the rows where condition = none, arm in {anthropic/claude-opus-5.5@anthropic, google/gemini-3.8-flash@google-ai-studio, openai/gpt-6-luna@openai}",832fcec85540738352de65d517a4808e48ccd186f6c890bc25bc711d3dff5a6c
+stale_hi,1.00,"data/calibrated_params/stage5-staleness.csv: max of column stale_share, over the rows where condition = none, arm in {anthropic/claude-opus-5.5@anthropic, google/gemini-3.8-flash@google-ai-studio, openai/gpt-6-luna@openai}",832fcec85540738352de65d517a4808e48ccd186f6c890bc25bc711d3dff5a6c
+upd_lo,0.94,"data/calibrated_params/stage5-staleness.csv: min of column new_rule_share, over the rows where arm in {anthropic/claude-opus-5.5@anthropic, google/gemini-3.8-flash@google-ai-studio, openai/gpt-6-luna@openai}, condition in {partial, full}",832fcec85540738352de65d517a4808e48ccd186f6c890bc25bc711d3dff5a6c
+upd_hi,1.00,"data/calibrated_params/stage5-staleness.csv: max of column new_rule_share, over the rows where arm in {anthropic/claude-opus-5.5@anthropic, google/gemini-3.8-flash@google-ai-studio, openai/gpt-6-luna@openai}, condition in {partial, full}",832fcec85540738352de65d517a4808e48ccd186f6c890bc25bc711d3dff5a6c
+rep_n,"1,022","data/calibrated_params/stage5-consistency.csv: column instances_repeated, the row where arm = anthropic/claude-opus-5.5@anthropic",0b8d225289660f416212d5ed78cdb3906dee46901f827de94135f9ad2f2dc8cc
+rep_lo,0.93,"data/calibrated_params/stage5-consistency.csv: min of column identical_correctness_share, over the rows where arm in {anthropic/claude-opus-5.5@anthropic, google/gemini-3.8-flash@google-ai-studio, openai/gpt-6-luna@openai}",0b8d225289660f416212d5ed78cdb3906dee46901f827de94135f9ad2f2dc8cc
+rep_hi,0.97,"data/calibrated_params/stage5-consistency.csv: max of column identical_correctness_share, over the rows where arm in {anthropic/claude-opus-5.5@anthropic, google/gemini-3.8-flash@google-ai-studio, openai/gpt-6-luna@openai}",0b8d225289660f416212d5ed78cdb3906dee46901f827de94135f9ad2f2dc8cc
+eh_class,0.020,"data/calibrated_params/stage6-parameters.csv: column base, the row where param = eH, scope = classification",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+eh_hi,0.20,"data/calibrated_params/stage6-parameters.csv: max of column base, over the rows where param = eH, scope_type = decision_type",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+hr_ratio,0.76,"data/calibrated_params/stage6-parameters.csv: column base, the row where param = hR_ratio",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+beta0,0.483,"data/calibrated_params/stage6-parameters.csv: column base, the row where param = beta0",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+beta0_lo,0,"data/calibrated_params/stage6-parameters.csv: column low, the row where param = beta0",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+beta0_hi,0.632,"data/calibrated_params/stage6-parameters.csv: column high, the row where param = beta0",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+s,0.18,"data/calibrated_params/stage6-parameters.csv: column base, the row where param = s",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+s_lo,0,"data/calibrated_params/stage6-parameters.csv: column low, the row where param = s",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+s_hi,0.74,"data/calibrated_params/stage6-parameters.csv: column high, the row where param = s",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+m,1.83,"data/calibrated_params/stage6-parameters.csv: column base, the row where param = m",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+m_lo,1,"data/calibrated_params/stage6-parameters.csv: column low, the row where param = m",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+m_hi,3.66,"data/calibrated_params/stage6-parameters.csv: column high, the row where param = m",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+rho0,0.7,"data/calibrated_params/stage6-parameters.csv: column base, the row where param = rho0",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+rho0_lo,0.5,"data/calibrated_params/stage6-parameters.csv: column low, the row where param = rho0",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+rho0_hi,0.9,"data/calibrated_params/stage6-parameters.csv: column high, the row where param = rho0",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+bmax,0.80,"data/calibrated_params/stage6-parameters.csv: column base, the row where param = beta_max",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+bmax_lo,0.63,"data/calibrated_params/stage6-parameters.csv: column low, the row where param = beta_max",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+bmax_hi,0.95,"data/calibrated_params/stage6-parameters.csv: column high, the row where param = beta_max",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+spool,0.35,"data/calibrated_params/stage6-parameters.csv: column base, the row where param = s_pool",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+spool_lo,0.25,"data/calibrated_params/stage6-parameters.csv: column low, the row where param = s_pool",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+spool_hi,0.90,"data/calibrated_params/stage6-parameters.csv: column high, the row where param = s_pool",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+wage,45,"data/calibrated_params/stage6-parameters.csv: column base, the row where param = w",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+wage_lo,30,"data/calibrated_params/stage6-parameters.csv: column low, the row where param = w",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+wage_hi,70,"data/calibrated_params/stage6-parameters.csv: column high, the row where param = w",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+r0_v1,0.34,"data/calibrated_params/stage6-parameters.csv: column base, the row where param = r0_robustness",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+o_v1,0.034,"data/calibrated_params/stage6-parameters.csv: column base, the row where param = o_robustness",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+cai_lo,0.0001,"data/calibrated_params/stage6-parameters.csv: min of column base, over the rows where param = cAI, arm in {anthropic/claude-opus-5.5@anthropic, google/gemini-3.8-flash@google-ai-studio, openai/gpt-6-luna@openai}",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+cai_hi,0.015,"data/calibrated_params/stage6-parameters.csv: max of column base, over the rows where param = cAI, arm in {anthropic/claude-opus-5.5@anthropic, google/gemini-3.8-flash@google-ai-studio, openai/gpt-6-luna@openai}",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+L1,20,"data/calibrated_params/stage6-parameters.csv: column base, the row where param = L_i, scope = L1",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+L4,"2,500","data/calibrated_params/stage6-parameters.csv: column base, the row where param = L_i, scope = L4",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+rhomax,1,"data/calibrated_params/stage6-parameters.csv: column base, the row where param = rho_max",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+chi_window,0.090,"data/calibrated_params/stage6-parameters.csv: column base, the row where param = chi_window",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+nu,0.0025,"data/calibrated_params/stage6-parameters.csv: column base, the row where param = rule_volatility",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+chi_window_lo,0.069,"data/calibrated_params/stage6-parameters.csv: column low, the row where param = chi_window",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+nu_lo,0.0019,"data/calibrated_params/stage6-parameters.csv: column low, the row where param = rule_volatility",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+chi_window_hi,0.125,"data/calibrated_params/stage6-parameters.csv: column high, the row where param = chi_window",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+nu_hi,0.0035,"data/calibrated_params/stage6-parameters.csv: column high, the row where param = rule_volatility",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+chi_class,0.05,"data/calibrated_params/stage6-parameters.csv: column base, the row where param = chi_event, scope = classification rules",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+chi_other,0.1,"data/calibrated_params/stage6-parameters.csv: column base, the row where param = chi_event, scope = non-customs rules",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+tau1,1,"data/calibrated_params/stage6-parameters.csv: column base, the row where param = tau_rules",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+tau_hi,3,"data/calibrated_params/stage6-parameters.csv: column high, the row where param = tau_rules",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+tau0,0.5,"data/calibrated_params/stage6-parameters.csv: column base, the row where param = tau_0",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+gamma,0.5,"data/calibrated_params/stage6-parameters.csv: column base, the row where param = gamma",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+eta,0.25,"data/calibrated_params/stage6-parameters.csv: column base, the row where param = eta",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+n_measured,224,"data/calibrated_params/stage6-parameters.csv: number of rows, over the rows where provenance = measured",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+n_sourced,9,"data/calibrated_params/stage6-parameters.csv: number of rows, over the rows where provenance = sourced",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+n_sourced_assumed,6,"data/calibrated_params/stage6-parameters.csv: number of rows, over the rows where provenance = sourced+assumption",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+n_assumed,37,"data/calibrated_params/stage6-parameters.csv: number of rows, over the rows where provenance = assumption",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+n_stage4,25,"data/calibrated_params/stage6-parameters.csv: number of rows, over the rows where provenance = assumption (Stage 4)",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+n_design,5,"data/calibrated_params/stage6-parameters.csv: number of rows, over the rows where provenance = design",9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+n_rows,306,data/calibrated_params/stage6-parameters.csv: number of rows,9bde8a8f7b6506e4ec8465aaf92bfe280786b99ff624de3a8f94b0380c84a3aa
+gC_hw_max,0.69,achieved precision of the Layer C intervals of G (results/stage9/analysis/paired.csv),
+milp_gap_lo,32,"results/stage9/analysis-extra/extra_milp.csv: max of column rel_gap, over the rows where policy in {P6, P6-n, P7, P7-d, P7-p, P8, P8-c}",7b9707285fbafe6f9e4cb7009c5bcd8720da8e0d57e3d63e78e0ce935775be9a
+milp_gap_hi,65,"results/stage9/analysis-extra/extra_milp.csv: min of column rel_gap, over the rows where policy in {P6, P6-n, P7, P7-d, P7-p, P8, P8-c}",7b9707285fbafe6f9e4cb7009c5bcd8720da8e0d57e3d63e78e0ce935775be9a
+milp_rule_lo,−90,"results/stage9/analysis-extra/extra_milp.csv: min of column rel_gap, over the rows where policy in {P1, P2, P3, P4, P5, P5-r, P-Mahala}",7b9707285fbafe6f9e4cb7009c5bcd8720da8e0d57e3d63e78e0ce935775be9a
+milp_rule_hi,106,"results/stage9/analysis-extra/extra_milp.csv: max of column rel_gap, over the rows where policy in {P1, P2, P3, P4, P5, P5-r, P-Mahala}",7b9707285fbafe6f9e4cb7009c5bcd8720da8e0d57e3d63e78e0ce935775be9a
+trunc_lo,0.5,"results/stage9/analysis-extra/extra_ops.csv: min of column estimate, over the rows where measure = truncation_share, scenario = baseline, echelon = all",61781abeadeca49b5af493a06f349ce8616d9907999864625f09377cbbab7465
+trunc_hi,3.3,"results/stage9/analysis-extra/extra_ops.csv: max of column estimate, over the rows where measure = truncation_share, scenario = baseline, echelon = all",61781abeadeca49b5af493a06f349ce8616d9907999864625f09377cbbab7465
+bd_points,13,"results/stage9/analysis/boundary.csv: column points_lowest_decile, the row where variant = main, arm = opus, basis = base",2e8799da5f5f6828c37c81c64a6c2d9ec818d1469a246e71e2b158bd2d51f0bb
+bd_G_lo,0.34,results/stage9/analysis/boundary.csv: min of column G_lowest_decile,2e8799da5f5f6828c37c81c64a6c2d9ec818d1469a246e71e2b158bd2d51f0bb
+bd_G_hi,0.79,results/stage9/analysis/boundary.csv: max of column G_lowest_decile,2e8799da5f5f6828c37c81c64a6c2d9ec818d1469a246e71e2b158bd2d51f0bb
+h4_max,0.39,results/stage9/analysis/h4.csv: max of column estimate,c0e21f3013cff9b77286e9f0d9557a881df2f72f2b79cd8e8626044a5d9b4d08
+mm_m4_lo,14,"results/stage9/analysis/modemap.csv: min over arm, s_pool, a of the number of rows, over the rows where policy = P8, variant = measured, mode = M4, arm in {opus, gemini}, a in {0.25, 0.5, 0.75, 1.0, 1.5, 2.0, 3.0, 4.0}",d1fed7b83a4f2dfd78abdf018b88f2034e5f070ca7023405cab9e265ea8bc3f3
+mm_m4_hi,15,"results/stage9/analysis/modemap.csv: max over arm, s_pool, a of the number of rows, over the rows where policy = P8, variant = measured, mode = M4, arm in {opus, gemini}, a in {0.25, 0.5, 0.75, 1.0, 1.5, 2.0, 3.0, 4.0}",d1fed7b83a4f2dfd78abdf018b88f2034e5f070ca7023405cab9e265ea8bc3f3
+mm_lift_m4_hi,1,"results/stage9/analysis/modemap.csv: max over arm, s_pool, a of the number of rows, over the rows where policy = P8, variant = lifted, mode = M4, a in {0.25, 0.5, 0.75, 1.0, 1.5, 2.0, 3.0, 4.0}",d1fed7b83a4f2dfd78abdf018b88f2034e5f070ca7023405cab9e265ea8bc3f3
+mm_lift_m1_lo,20,"results/stage9/analysis/modemap.csv: min over arm, s_pool, a of the number of rows, over the rows where policy = P8, variant = lifted, mode = M1, a in {0.25, 0.5, 0.75, 1.0, 1.5, 2.0, 3.0, 4.0}",d1fed7b83a4f2dfd78abdf018b88f2034e5f070ca7023405cab9e265ea8bc3f3
+mm_lift_m1_hi,26,"results/stage9/analysis/modemap.csv: max over arm, s_pool, a of the number of rows, over the rows where policy = P8, variant = lifted, mode = M1, a in {0.25, 0.5, 0.75, 1.0, 1.5, 2.0, 3.0, 4.0}",d1fed7b83a4f2dfd78abdf018b88f2034e5f070ca7023405cab9e265ea8bc3f3
+mm_differ_lo,3,the mode map (results/stage9/analysis/modemap.csv),
+mm_differ_hi,9,the mode map (results/stage9/analysis/modemap.csv),
+nu_star_luna,0.008,"results/stage9/analysis/pvmap.csv: column nu_star, the row where arm = luna, family = classification, a = 1.0, policy = P8, task = E3-10",b9bb22655c12d23fd9693947fe43f0330ba41141293505dfe21c5546ece2794a
+stab_min,97,"results/stage9/analysis/stability.csv: min of column share_same_mode, over the rows where policy = P8",bcefe7048691806765ba2f63502e302211e055a2d227cf1c76bc0b9f610f6613
+stab_J_max,0.00023,"results/stage9/analysis/stability.csv: min of column milp_J_rel_diff, over the rows where policy = P8",bcefe7048691806765ba2f63502e302211e055a2d227cf1c76bc0b9f610f6613
+p6_m3_max,4,"results/stage9/analysis/points.csv: max of column nM3_6, over the rows where layer = C",517374fa4064cd2689202b35820c61fa0d73dfcc57c29de0ad7e6ef122beaafb
+e2_m4_P8_og_lo,14,"results/stage9/analysis-exploratory/e2_plans.csv: min of column M4, over the rows where policy = P8, arm in {opus, gemini}",d2752142de7e7bce5beaa0a4d6763e3b49aa84ac37be6dec3ba5c1924f374ee6
+e2_m4_P8_og_hi,15,"results/stage9/analysis-exploratory/e2_plans.csv: max of column M4, over the rows where policy = P8, arm in {opus, gemini}",d2752142de7e7bce5beaa0a4d6763e3b49aa84ac37be6dec3ba5c1924f374ee6
+e2_m4_P8_luna,7,"results/stage9/analysis-exploratory/e2_plans.csv: column M4, the row where policy = P8, arm = luna",d2752142de7e7bce5beaa0a4d6763e3b49aa84ac37be6dec3ba5c1924f374ee6
+e2_m4_P7_lo,9,"results/stage9/analysis-exploratory/e2_plans.csv: min of column M4, over the rows where policy = P7, arm in {opus, gemini}",d2752142de7e7bce5beaa0a4d6763e3b49aa84ac37be6dec3ba5c1924f374ee6
+e2_m4_P7_hi,10,"results/stage9/analysis-exploratory/e2_plans.csv: max of column M4, over the rows where policy = P7, arm in {opus, gemini}",d2752142de7e7bce5beaa0a4d6763e3b49aa84ac37be6dec3ba5c1924f374ee6
+e2_m4_rules_og,0,"results/stage9/analysis-exploratory/e2_plans.csv: max of column M4, over the rows where arm in {opus, gemini}, policy in {P2, P5, P5-r, P-Mahala}",d2752142de7e7bce5beaa0a4d6763e3b49aa84ac37be6dec3ba5c1924f374ee6
+g_med_lo,0.34,"results/stage9/analysis/paired.csv: min over layer, arm, basis of the median of column estimate, over the rows where comparison = G, layer in {C, robust-v1-C, robust-gamma-C}",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+g_med_hi,0.62,"results/stage9/analysis/paired.csv: max over layer, arm, basis of the median of column estimate, over the rows where comparison = G, layer in {C, robust-v1-C, robust-gamma-C}",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+g_max_lo,1.05,"results/stage9/analysis/paired.csv: min over layer, arm, basis of the max of column estimate, over the rows where comparison = G, layer in {C, robust-v1-C, robust-gamma-C}",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+g_max_hi,3.01,"results/stage9/analysis/paired.csv: max over layer, arm, basis of the max of column estimate, over the rows where comparison = G, layer in {C, robust-v1-C, robust-gamma-C}",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+g_better_hi,28,"results/stage9/analysis/paired.csv: max over layer, arm, basis of the number of rows, over the rows where comparison = P8-vs-P6, cls = better, layer in {C, robust-v1-C, robust-gamma-C}",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+rq2_points_hi,28,"results/stage9/analysis/rq2.csv: max of column points, over the rows where externality = dilution",bd1c49ac82afb6cb2dad7d16d4d3c97f127b4bd702b5924ef1718c156066025e
+rq2_dil_max,0,"results/stage9/analysis/rq2.csv: max of column pooled_share, over the rows where externality = dilution",bd1c49ac82afb6cb2dad7d16d4d3c97f127b4bd702b5924ef1718c156066025e
+rq2_tail_lo,51,"results/stage9/analysis/rq2.csv: min of column pooled_share, over the rows where externality = tail aversion",bd1c49ac82afb6cb2dad7d16d4d3c97f127b4bd702b5924ef1718c156066025e
+rq2_tail_hi,987,"results/stage9/analysis/rq2.csv: max of column pooled_share, over the rows where externality = tail aversion",bd1c49ac82afb6cb2dad7d16d4d3c97f127b4bd702b5924ef1718c156066025e
+delta_p68,0.5170,"results/stage9/analysis-extra/extra_rq.csv: min of column estimate, over the rows where measure = delta, policy in {P6, P8}, scenario in {baseline, ai_drift, demand_shock, regime, regime-nosurge, shortage}",00fd37ee6607a21ebf1fa95d22aedc17b1e2a5193c6f4a8a030875860d8e7ec5
+util_og,0.26,"results/stage9/analysis/points.csv: max of column util6, over the rows where layer = C, arm in {opus, gemini}",517374fa4064cd2689202b35820c61fa0d73dfcc57c29de0ad7e6ef122beaafb
+util_luna,0.65,"results/stage9/analysis/points.csv: max of column util6, over the rows where layer = C, arm in {luna}",517374fa4064cd2689202b35820c61fa0d73dfcc57c29de0ad7e6ef122beaafb
+a_rules_lo,11,"results/stage9/analysis/paired.csv: max of column estimate, over the rows where layer = A, comparison in {P8-vs-P1, P8-vs-P2, P8-vs-P3, P8-vs-P4, P8-vs-P5, P8-vs-P5-r, P8-vs-P-Mahala}",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+a_rules_hi,589,"results/stage9/analysis/paired.csv: min of column estimate, over the rows where layer = A, comparison in {P8-vs-P1, P8-vs-P2, P8-vs-P3, P8-vs-P4, P8-vs-P5, P8-vs-P5-r, P8-vs-P-Mahala}",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+a_p6_og_lo,0.07,"results/stage9/analysis/paired.csv: max of column estimate, over the rows where layer = A, comparison = P8-vs-P6, arm in {opus, gemini}",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+a_p6_og_hi,0.36,"results/stage9/analysis/paired.csv: min of column estimate, over the rows where layer = A, comparison = P8-vs-P6, arm in {opus, gemini}",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+a_p6_luna_lo,1.0,"results/stage9/analysis/paired.csv: max of column estimate, over the rows where layer = A, comparison = P8-vs-P6, arm = luna, basis = base",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+a_p6_luna_hi,1.3,"results/stage9/analysis/paired.csv: min of column estimate, over the rows where layer = A, comparison = P8-vs-P6, arm = luna, basis = base",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+a_p7_og_base_lo,0.03,"results/stage9/analysis/paired.csv: min of column estimate, over the rows where layer = A, comparison = P8-vs-P7, basis = base, arm in {opus, gemini}",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+a_p7_og_base_hi,0.30,"results/stage9/analysis/paired.csv: max of column estimate, over the rows where layer = A, comparison = P8-vs-P7, basis = base, arm in {opus, gemini}",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+a_p7_luna_base_lo,10,"results/stage9/analysis/paired.csv: max of column estimate, over the rows where layer = A, comparison = P8-vs-P7, arm = luna, basis = base",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+a_p7_luna_base_hi,12,"results/stage9/analysis/paired.csv: min of column estimate, over the rows where layer = A, comparison = P8-vs-P7, arm = luna, basis = base",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+a_p7_og_L_lo,2.7,"results/stage9/analysis/paired.csv: max of column estimate, over the rows where layer = A, comparison = P8-vs-P7, basis = L, arm in {opus, gemini}",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+a_p7_og_L_hi,3.4,"results/stage9/analysis/paired.csv: min of column estimate, over the rows where layer = A, comparison = P8-vs-P7, basis = L, arm in {opus, gemini}",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+a_p7_luna_L_lo,9.4,"results/stage9/analysis/paired.csv: max of column estimate, over the rows where layer = A, comparison = P8-vs-P7, arm = luna, basis = L",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+a_p7_luna_L_hi,11.2,"results/stage9/analysis/paired.csv: min of column estimate, over the rows where layer = A, comparison = P8-vs-P7, arm = luna, basis = L",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+a_p8c_luna_base_lo,2.4,"results/stage9/analysis/paired.csv: max of column estimate, over the rows where layer = A, comparison = P8-vs-P8-c, arm = luna, basis = base",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+a_p8c_luna_base_hi,2.9,"results/stage9/analysis/paired.csv: min of column estimate, over the rows where layer = A, comparison = P8-vs-P8-c, arm = luna, basis = base",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+a_p8c_luna_L_lo,6.5,"results/stage9/analysis/paired.csv: max of column estimate, over the rows where layer = A, comparison = P8-vs-P8-c, arm = luna, basis = L",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+a_p8c_luna_L_hi,8.1,"results/stage9/analysis/paired.csv: min of column estimate, over the rows where layer = A, comparison = P8-vs-P8-c, arm = luna, basis = L",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+cr_pool_og_lo,11,"results/stage9/analysis/criteria.csv: min of column estimate, over the rows where layer = A, comparison = P8-vs-P6, criterion = pool_hours, arm in {opus, gemini}",1c980e34a1ac67e35b931aa038ed9f2b9325daaa44d00409d25a60bf9088a89c
+cr_pool_og_hi,13,"results/stage9/analysis/criteria.csv: max of column estimate, over the rows where layer = A, comparison = P8-vs-P6, criterion = pool_hours, arm in {opus, gemini}",1c980e34a1ac67e35b931aa038ed9f2b9325daaa44d00409d25a60bf9088a89c
+cr_esc_lo,8,"results/stage9/analysis/criteria.csv: min of column estimate, over the rows where layer = A, comparison = P8-vs-P6, criterion = escalations",1c980e34a1ac67e35b931aa038ed9f2b9325daaa44d00409d25a60bf9088a89c
+cr_esc_hi,18,"results/stage9/analysis/criteria.csv: max of column estimate, over the rows where layer = A, comparison = P8-vs-P6, criterion = escalations",1c980e34a1ac67e35b931aa038ed9f2b9325daaa44d00409d25a60bf9088a89c
+catch_m3_lo,0.14,"results/stage9/analysis-extra/extra_rq.csv: min of column estimate, over the rows where measure = catch, policy in {P4, P5}, period in {normal, episode}, scenario in {baseline, ai_drift, demand_shock, regime, regime-nosurge, shortage}",00fd37ee6607a21ebf1fa95d22aedc17b1e2a5193c6f4a8a030875860d8e7ec5
+catch_m3_hi,0.35,"results/stage9/analysis-extra/extra_rq.csv: max of column estimate, over the rows where measure = catch, policy in {P4, P5}, period in {normal, episode}, scenario in {baseline, ai_drift, demand_shock, regime, regime-nosurge, shortage}",00fd37ee6607a21ebf1fa95d22aedc17b1e2a5193c6f4a8a030875860d8e7ec5
+b_regret_lo,93,"results/stage9/analysis/layer_b.csv: min of column estimate, over the rows where measure = regret, policy = P8",09e4864dfdbdec4f1fac2c04eb733a9c38686376aa0bf426767ba302a7e8e9ff
+b_regret_hi,214,"results/stage9/analysis/layer_b.csv: max of column estimate, over the rows where measure = regret, policy = P8",09e4864dfdbdec4f1fac2c04eb733a9c38686376aa0bf426767ba302a7e8e9ff
+b_p5_og_lo,32,"results/stage9/analysis/paired.csv: min of column estimate, over the rows where layer = B, comparison = P8-vs-P5, arm in {opus, gemini}",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+b_p5_og_hi,40,"results/stage9/analysis/paired.csv: max of column estimate, over the rows where layer = B, comparison = P8-vs-P5, arm in {opus, gemini}",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+b_p7_lo,1.8,"results/stage9/analysis/paired.csv: min of column estimate, over the rows where layer = B, comparison = P8-vs-P7, cls = worse",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+b_p7_hi,8.2,"results/stage9/analysis/paired.csv: max of column estimate, over the rows where layer = B, comparison = P8-vs-P7, cls = worse",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+b_cells,48,"results/stage9/analysis/paired.csv: number of rows, over the rows where layer = B, comparison = P8-vs-P2",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+b_p6_opus_lo,7.0,"results/stage9/analysis/paired.csv: min of column estimate, over the rows where layer = B, comparison = P8-vs-P6, arm = opus",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+b_p6_opus_hi,4.4,"results/stage9/analysis/paired.csv: max of column estimate, over the rows where layer = B, comparison = P8-vs-P6, arm = opus",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+b_p6_gemini_lo,1.9,"results/stage9/analysis/paired.csv: min of column estimate, over the rows where layer = B, comparison = P8-vs-P6, arm = gemini",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+b_p6_gemini_hi,1.4,"results/stage9/analysis/paired.csv: max of column estimate, over the rows where layer = B, comparison = P8-vs-P6, arm = gemini",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+sens_worse,10,"results/stage9/analysis/paired.csv: number of rows, over the rows where layer = sensitivity, cls = worse",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+sens_worse_est_lo,1.05,"results/stage9/analysis/paired.csv: min of column estimate, over the rows where layer = sensitivity, cls = worse",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+sens_worse_est_hi,2.46,"results/stage9/analysis/paired.csv: max of column estimate, over the rows where layer = sensitivity, cls = worse",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+s10_G_lo,0.7,"results/stage9/analysis/paired.csv: min of column estimate, over the rows where layer = sensitivity, comparison = G, label in {10-all-high:opus, 10-all-high:gemini, 10-all-high:luna}",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+s10_G_hi,1.0,"results/stage9/analysis/paired.csv: max of column estimate, over the rows where layer = sensitivity, comparison = G, label in {10-all-high:opus, 10-all-high:gemini, 10-all-high:luna}",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+s11c_hi_G_lo,−0.97,"results/stage9/analysis/paired.csv: min of column estimate, over the rows where layer = sensitivity, comparison = G, label in {11c-company-nu0.03:opus, 11c-company-nu0.03:gemini, 11c-company-nu0.03:luna}",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+s11c_hi_G_hi,−0.62,"results/stage9/analysis/paired.csv: max of column estimate, over the rows where layer = sensitivity, comparison = G, label in {11c-company-nu0.03:opus, 11c-company-nu0.03:gemini, 11c-company-nu0.03:luna}",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+sf_G_og_lo,0.47,"results/stage9/analysis/paired.csv: min of column estimate, over the rows where layer = added, comparison = G, label in {single-firm:opus, single-firm:gemini}",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+sf_G_og_hi,0.58,"results/stage9/analysis/paired.csv: max of column estimate, over the rows where layer = added, comparison = G, label in {single-firm:opus, single-firm:gemini}",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+sf_G_luna_lo,0.04,"results/stage9/analysis/paired.csv: min of column estimate, over the rows where layer = added, comparison = G, label = single-firm:luna",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+sf_G_luna_hi,0.10,"results/stage9/analysis/paired.csv: max of column estimate, over the rows where layer = added, comparison = G, label = single-firm:luna",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+jev_G_og_lo,0.66,"results/stage9/analysis/paired.csv: min of column estimate, over the rows where layer = added, comparison = G, label in {jev:opus, jev:gemini}",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+jev_G_og_hi,0.86,"results/stage9/analysis/paired.csv: max of column estimate, over the rows where layer = added, comparison = G, label in {jev:opus, jev:gemini}",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+jev_G_luna_base,−0.28,"results/stage9/analysis/paired.csv: column estimate, the row where layer = added, comparison = G, label = jev:luna, basis = base, scenario = baseline",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+jev_G_luna_L,0.26,"results/stage9/analysis/paired.csv: column estimate, the row where layer = added, comparison = G, label = jev:luna, basis = L, scenario = baseline",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+g5_med_lo,63,"results/stage9/analysis/grids.csv: min over arm, basis, measure of the median of column estimate, over the rows where grid = GRID-5, measure in {(J(P2) - J(P8)) / J(P8), (J(P5-r) - J(P8)) / J(P8)}",065b9686421467b39380ebbd66863dac28ad23de9fd8fcee6ce620d6fbd17abe
+g5_med_hi,99,"results/stage9/analysis/grids.csv: max over arm, basis, measure of the median of column estimate, over the rows where grid = GRID-5, measure in {(J(P2) - J(P8)) / J(P8), (J(P5-r) - J(P8)) / J(P8)}",065b9686421467b39380ebbd66863dac28ad23de9fd8fcee6ce620d6fbd17abe
+oat_dG_opus,3.2,"results/stage9/analysis/tornado.csv: max of column dG, over the rows where arm = opus",cb030cb494c61df18c14e62e0a63c49390104f0db0f79d569524957d20b46db6
+oat_dG_gemini,6.2,"results/stage9/analysis/tornado.csv: max of column dG, over the rows where arm = gemini",cb030cb494c61df18c14e62e0a63c49390104f0db0f79d569524957d20b46db6
+e2_eA_true,0.48,"results/stage9/analysis-exploratory/e2_truth.csv: column expected_true_sum, the row where arm = opus, parameter = eA, tasks = all tasks",749c80ff3d112575879c40948d6592301fd5d73abed08a103ad8c136fec78641
+e2_eAI_ratio_lo,1.17,"results/stage9/analysis-exploratory/e2_truth.csv: min of column ratio, over the rows where parameter = eAI, tasks = all tasks",749c80ff3d112575879c40948d6592301fd5d73abed08a103ad8c136fec78641
+e2_eAI_ratio_hi,1.24,"results/stage9/analysis-exploratory/e2_truth.csv: max of column ratio, over the rows where parameter = eAI, tasks = all tasks",749c80ff3d112575879c40948d6592301fd5d73abed08a103ad8c136fec78641
+h3_gap_opus,−0.22,"results/stage9/analysis/hypotheses.csv: column estimate, the row where variant = main, basis = base, subset = all, arm = opus, hypothesis = H3, part = mean S(P8) - S(P8-c)",260f1415ee86758c493f879afff6f2c2c301a06c4ec0087a76046fbda4003f93
+h3_gap_gemini,−0.26,"results/stage9/analysis/hypotheses.csv: column estimate, the row where variant = main, basis = base, subset = all, arm = gemini, hypothesis = H3, part = mean S(P8) - S(P8-c)",260f1415ee86758c493f879afff6f2c2c301a06c4ec0087a76046fbda4003f93
+h3_gap_luna,−1.70,"results/stage9/analysis/hypotheses.csv: column estimate, the row where variant = main, basis = base, subset = all, arm = luna, hypothesis = H3, part = mean S(P8) - S(P8-c)",260f1415ee86758c493f879afff6f2c2c301a06c4ec0087a76046fbda4003f93
+h3_pholm_max,0.0240,"results/stage9/analysis/hypotheses.csv: max of column p_holm, over the rows where hypothesis = H3",260f1415ee86758c493f879afff6f2c2c301a06c4ec0087a76046fbda4003f93
+h2_m3_og,0.28,"results/stage9/analysis/hypotheses.csv: column estimate, the row where variant = main, basis = base, subset = all, arm = opus, hypothesis = H2, part = mean gap in M3 tasks (P6 - P8)",260f1415ee86758c493f879afff6f2c2c301a06c4ec0087a76046fbda4003f93
+h2_m3_luna,0.59,"results/stage9/analysis/hypotheses.csv: column estimate, the row where variant = main, basis = base, subset = all, arm = luna, hypothesis = H2, part = mean gap in M3 tasks (P6 - P8)",260f1415ee86758c493f879afff6f2c2c301a06c4ec0087a76046fbda4003f93
+rq1_v3_m4,894,"results/stage9/analysis/rq1.csv: min of column P8_M4, over the rows where characteristic = V, tercile = 3, arm in {opus, gemini}",a207747237e347ea82525aa05b946b74ed7ba30ea2aebb07cad33ba92d509266
+rq1_v3_n,896,"results/stage9/analysis/rq1.csv: column n, the row where characteristic = V, tercile = 3, arm = opus",a207747237e347ea82525aa05b946b74ed7ba30ea2aebb07cad33ba92d509266
+mm_a_min,0.25,"the AI-accuracy grid of the mode map (src/experiments/design.py, A_GRID)",
+sens_flat_pts,0.01,sensitivity cases against Layer A (results/stage9/analysis/paired.csv),
+s11c_nu,0.03,the company-rule volatility grid (src/experiments/design.py),
+lit_fulltext,46,the literature map (online supplement S7),
+closest_n,21,Table 1 of the article,
+closest_recent,20,Table 1 of the article (publication years of its works),
+zav_corr_lo,0.27,"Zavattari et al. (2026), p. 5",
+zav_corr_hi,0.88,"Zavattari et al. (2026), p. 5",
+chk_n,300,numerical checks of the formal results (online supplement S1),
+chk_tasks_lo,6,numerical checks of the formal results (online supplement S1),
+chk_tasks_hi,10,numerical checks of the formal results (online supplement S1),
+chk_eq_opt,101,numerical checks of the formal results (online supplement S1),
+chk_strong,297,numerical checks of the formal results (online supplement S1),
+chk_neg_n,900,numerical checks of the formal results (online supplement S1),
+chk_neg_with,709,numerical checks of the formal results (online supplement S1),
+chk_piv_diff,143,numerical checks of the formal results (online supplement S1),
+chk_piv_loss,5.3,numerical checks of the formal results (online supplement S1),
+b_true_L,1.60,"results/stage9/analysis-exploratory/e2_truth.csv: column ratio, the row where arm = opus, parameter = L, tasks = all tasks",749c80ff3d112575879c40948d6592301fd5d73abed08a103ad8c136fec78641
+b_true_V,1.33,"results/stage9/analysis-exploratory/e2_truth.csv: column ratio, the row where arm = opus, parameter = V, tasks = all tasks",749c80ff3d112575879c40948d6592301fd5d73abed08a103ad8c136fec78641
+b_true_eH,1.21,"results/stage9/analysis-exploratory/e2_truth.csv: column ratio, the row where arm = opus, parameter = eH, tasks = all tasks",749c80ff3d112575879c40948d6592301fd5d73abed08a103ad8c136fec78641
+eb_rope,0.01,"region for the error-caused order-variance ratio (src/experiments/analysis.py, ABSOLUTE)",
+jd_chain_lo,"147,420","results/stage11-review/review-jgap.csv: min of column chain_P6, over the rows where basis = base",70a87f0e6c3f9565f2c1a9d381d8ba43354a972dfdfc5e2f35236d004614a2eb
+jd_chain_hi,"149,350","results/stage11-review/review-jgap.csv: max of column chain_P6, over the rows where basis = base",70a87f0e6c3f9565f2c1a9d381d8ba43354a972dfdfc5e2f35236d004614a2eb
+jd_err_lo,0.38,results/stage11-review/review-jgap.csv: min of column err_ratio_P8,70a87f0e6c3f9565f2c1a9d381d8ba43354a972dfdfc5e2f35236d004614a2eb
+jd_err_hi,1.35,results/stage11-review/review-jgap.csv: max of column err_ratio_P8,70a87f0e6c3f9565f2c1a9d381d8ba43354a972dfdfc5e2f35236d004614a2eb
+G_eur_opus,547,"results/stage11-review/review-jgap.csv: column G_eur, the row where arm = opus, scenario = baseline, basis = base",70a87f0e6c3f9565f2c1a9d381d8ba43354a972dfdfc5e2f35236d004614a2eb
+G_eur_gemini,787,"results/stage11-review/review-jgap.csv: column G_eur, the row where arm = gemini, scenario = baseline, basis = base",70a87f0e6c3f9565f2c1a9d381d8ba43354a972dfdfc5e2f35236d004614a2eb
+G_eur_luna,"3,211","results/stage11-review/review-jgap.csv: column G_eur, the row where arm = luna, scenario = baseline, basis = base",70a87f0e6c3f9565f2c1a9d381d8ba43354a972dfdfc5e2f35236d004614a2eb
+G_ctrl_lo,0.6,"results/stage11-review/review-jgap.csv: min of column G_ctrl_pct, over the rows where scenario = baseline, basis = base",70a87f0e6c3f9565f2c1a9d381d8ba43354a972dfdfc5e2f35236d004614a2eb
+G_ctrl_hi,3.0,"results/stage11-review/review-jgap.csv: max of column G_ctrl_pct, over the rows where scenario = baseline, basis = base",70a87f0e6c3f9565f2c1a9d381d8ba43354a972dfdfc5e2f35236d004614a2eb
+h3k_n,7,"results/stage11-review/review-h3k.csv: column points, the row where layer = C, arm = opus, k_bin = [0.95, 1.00]",4d94ef318a7f3f961dda3ff6d2cd8e5d89eaae4faedddbd474df465cd3fed2dd
+h3k_neg_lo,71,"results/stage11-review/review-h3k.csv: min of column share_negative, over the rows where layer = C, k_bin = [0.95, 1.00]",4d94ef318a7f3f961dda3ff6d2cd8e5d89eaae4faedddbd474df465cd3fed2dd
+h3k_neg_hi,100,"results/stage11-review/review-h3k.csv: max of column share_negative, over the rows where layer = C, k_bin = [0.95, 1.00]",4d94ef318a7f3f961dda3ff6d2cd8e5d89eaae4faedddbd474df465cd3fed2dd
+b_regret_mahala_lo,17,"results/stage9/analysis/layer_b.csv: min of column estimate, over the rows where measure = regret, policy = P-Mahala",09e4864dfdbdec4f1fac2c04eb733a9c38686376aa0bf426767ba302a7e8e9ff
+b_regret_mahala_hi,81,"results/stage9/analysis/layer_b.csv: max of column estimate, over the rows where measure = regret, policy = P-Mahala",09e4864dfdbdec4f1fac2c04eb733a9c38686376aa0bf426767ba302a7e8e9ff
+sf_delta_min,0.34,"results/stage11-review/review-dilution.csv: column min_delta, the row where layer = added:single-firm, policy_group = P6-P8 family",2c0c7712c826b027a2a21aab7899d321ce570ef190e6148da1d86c775184a2df
+dil_drop_max,0.004,"results/stage11-review/review-dilution.csv: max of column min_delta_drop, over the rows where policy_group = P6-P8 family, layer in {A, C, oat, grids, sensitivity, robust-v1-A, robust-v1-C, robust-gamma-A, robust-gamma-C}",2c0c7712c826b027a2a21aab7899d321ce570ef190e6148da1d86c775184a2df
+ex_cost_m4,"3,001","results/stage11-review/review-approval.csv: column cost_M4, the row where arm = opus, reviewer = derived, task = E3-10",12467e59e9b75db58bbff7b2d6e521676ea857468cee69539d6a63ce11527354
+ex_cost_m0,"3,039","results/stage11-review/review-approval.csv: column cost_M0, the row where arm = opus, reviewer = derived, task = E3-10",12467e59e9b75db58bbff7b2d6e521676ea857468cee69539d6a63ce11527354
+ex_eh,0.020,"data/calibrated_params/stage6-task-parameters.csv: column base, the row where task_id = E3-10, param = q (= eH)",b5a83760b38c6a6869cda873bf59f44360d43ef0992ab45ed99c5b71c3208c86
+h3k_u,0.95,"top bin of the dispersion lever (scripts/review_checks.py, K_BINS)",
+a_p2_lo,64,"results/stage9/analysis/paired.csv: max of column estimate, over the rows where layer = A, comparison = P8-vs-P2, scenario in {baseline, regime}",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+a_p2_hi,100,"results/stage9/analysis/paired.csv: min of column estimate, over the rows where layer = A, comparison = P8-vs-P2, scenario in {baseline, regime}",931c6291e05a650e2a9f6de284dbd9f7b0c3dc4d4e4e31552fcf747f8c568ccc
+ph1_m1_lo,24,"results/stage11-posthoc/analysis/modes.csv: min of column M1, over the rows where layer = posthoc-A-lifted, policy = P8",ad6d7838e0fd450418f33f306f943dbd29dbabde6e1c83169bb132c609123593
+ph1_m1_hi,25,"results/stage11-posthoc/analysis/modes.csv: max of column M1, over the rows where layer = posthoc-A-lifted, policy = P8",ad6d7838e0fd450418f33f306f943dbd29dbabde6e1c83169bb132c609123593
+ph1_p2_lo,1.4,"results/stage11-posthoc/analysis/paired.csv: max of column estimate, over the rows where layer = posthoc-A-lifted, comparison = P8-vs-P2",9a93788e35d0472bd61aa184333b782f43d0966d415838b418e546830b36e81f
+ph1_p2_hi,2.3,"results/stage11-posthoc/analysis/paired.csv: min of column estimate, over the rows where layer = posthoc-A-lifted, comparison = P8-vs-P2",9a93788e35d0472bd61aa184333b782f43d0966d415838b418e546830b36e81f
+ph1_p5r_og_lo,0.3,"results/stage11-posthoc/analysis/paired.csv: max of column estimate, over the rows where layer = posthoc-A-lifted, comparison = P8-vs-P5-r, arm in {opus, gemini}",9a93788e35d0472bd61aa184333b782f43d0966d415838b418e546830b36e81f
+ph1_p5r_og_hi,0.6,"results/stage11-posthoc/analysis/paired.csv: min of column estimate, over the rows where layer = posthoc-A-lifted, comparison = P8-vs-P5-r, arm in {opus, gemini}",9a93788e35d0472bd61aa184333b782f43d0966d415838b418e546830b36e81f
+ph1_p5r_luna_hi,1.2,"results/stage11-posthoc/analysis/paired.csv: min of column estimate, over the rows where layer = posthoc-A-lifted, comparison = P8-vs-P5-r, arm = luna",9a93788e35d0472bd61aa184333b782f43d0966d415838b418e546830b36e81f
+ph1_others_min,61,"results/stage11-posthoc/analysis/paired.csv: max of column estimate, over the rows where layer = posthoc-A-lifted, comparison in {P8-vs-P1, P8-vs-P3, P8-vs-P4, P8-vs-P5, P8-vs-P-Mahala}",9a93788e35d0472bd61aa184333b782f43d0966d415838b418e546830b36e81f
+ph1_G_og_lo,0.12,"results/stage11-posthoc/analysis/paired.csv: min of column estimate, over the rows where layer = posthoc-A-lifted, comparison = G, arm in {opus, gemini}",9a93788e35d0472bd61aa184333b782f43d0966d415838b418e546830b36e81f
+ph1_G_og_hi,0.17,"results/stage11-posthoc/analysis/paired.csv: max of column estimate, over the rows where layer = posthoc-A-lifted, comparison = G, arm in {opus, gemini}",9a93788e35d0472bd61aa184333b782f43d0966d415838b418e546830b36e81f
+ph1_G_luna_lo,0.7,"results/stage11-posthoc/analysis/paired.csv: min of column estimate, over the rows where layer = posthoc-A-lifted, comparison = G, arm = luna",9a93788e35d0472bd61aa184333b782f43d0966d415838b418e546830b36e81f
+ph1_G_luna_hi,1.2,"results/stage11-posthoc/analysis/paired.csv: max of column estimate, over the rows where layer = posthoc-A-lifted, comparison = G, arm = luna",9a93788e35d0472bd61aa184333b782f43d0966d415838b418e546830b36e81f
+ph1_p7_lo,26,"results/stage11-posthoc/analysis/paired.csv: max of column estimate, over the rows where layer = posthoc-A-lifted, comparison = P8-vs-P7",9a93788e35d0472bd61aa184333b782f43d0966d415838b418e546830b36e81f
+ph1_p7_hi,49,"results/stage11-posthoc/analysis/paired.csv: min of column estimate, over the rows where layer = posthoc-A-lifted, comparison = P8-vs-P7",9a93788e35d0472bd61aa184333b782f43d0966d415838b418e546830b36e81f
+ph1_p8c_lo,19,"results/stage11-posthoc/analysis/paired.csv: max of column estimate, over the rows where layer = posthoc-A-lifted, comparison = P8-vs-P8-c",9a93788e35d0472bd61aa184333b782f43d0966d415838b418e546830b36e81f
+ph1_p8c_hi,47,"results/stage11-posthoc/analysis/paired.csv: min of column estimate, over the rows where layer = posthoc-A-lifted, comparison = P8-vs-P8-c",9a93788e35d0472bd61aa184333b782f43d0966d415838b418e546830b36e81f
+ph2_regret_B_lo,93,"results/stage9/analysis/layer_b.csv: min of column estimate, over the rows where measure = regret, policy = P8, scenario in {baseline, regime}",09e4864dfdbdec4f1fac2c04eb733a9c38686376aa0bf426767ba302a7e8e9ff
+ph2_regret_B_hi,199,"results/stage9/analysis/layer_b.csv: max of column estimate, over the rows where measure = regret, policy = P8, scenario in {baseline, regime}",09e4864dfdbdec4f1fac2c04eb733a9c38686376aa0bf426767ba302a7e8e9ff
+ph2_regret_lo,37,"results/stage11-posthoc/analysis/layer_b.csv: min of column estimate, over the rows where measure = regret, policy = P8",874433b8c042b3c9a632f0eb00d4383186f97b27e5690c0c841c4642c7e8b989
+ph2_regret_hi,78,"results/stage11-posthoc/analysis/layer_b.csv: max of column estimate, over the rows where measure = regret, policy = P8",874433b8c042b3c9a632f0eb00d4383186f97b27e5690c0c841c4642c7e8b989
+ph2_p5_opus_class,13,"results/stage11-posthoc/analysis/paired.csv: max of column estimate, over the rows where layer = posthoc-B-holdeA, label = opus:class+hold:eA, comparison = P8-vs-P5, basis = base, cls = worse",9a93788e35d0472bd61aa184333b782f43d0966d415838b418e546830b36e81f
+ph2_cells,24,"results/stage11-posthoc/analysis/paired.csv: number of rows, over the rows where layer = posthoc-B-holdeA, comparison = P8-vs-P-Mahala",9a93788e35d0472bd61aa184333b782f43d0966d415838b418e546830b36e81f
+ph2_mahala_worse,12,"results/stage11-posthoc/analysis/paired.csv: number of rows, over the rows where layer = posthoc-B-holdeA, comparison = P8-vs-P-Mahala, cls = worse",9a93788e35d0472bd61aa184333b782f43d0966d415838b418e546830b36e81f
+ph2_mahala_lo,10,"results/stage11-posthoc/analysis/paired.csv: min of column estimate, over the rows where layer = posthoc-B-holdeA, comparison = P8-vs-P-Mahala, cls = worse",9a93788e35d0472bd61aa184333b782f43d0966d415838b418e546830b36e81f
+ph2_mahala_hi,30,"results/stage11-posthoc/analysis/paired.csv: max of column estimate, over the rows where layer = posthoc-B-holdeA, comparison = P8-vs-P-Mahala, cls = worse",9a93788e35d0472bd61aa184333b782f43d0966d415838b418e546830b36e81f
+ph2_regret_mahala_lo,19,"results/stage11-posthoc/analysis/layer_b.csv: min of column estimate, over the rows where measure = regret, policy = P-Mahala",874433b8c042b3c9a632f0eb00d4383186f97b27e5690c0c841c4642c7e8b989
+ph2_regret_mahala_hi,83,"results/stage11-posthoc/analysis/layer_b.csv: max of column estimate, over the rows where measure = regret, policy = P-Mahala",874433b8c042b3c9a632f0eb00d4383186f97b27e5690c0c841c4642c7e8b989
+rob_n,"5,468","results/stage11-review/review-robust.csv: column rows, the row where family = all families, measure = P8 against P6",5006158157748d205ee4c05f4867fda24bda331ca15e900a05d7ae9344f6417e
+rob_G_min,−1.4,"results/stage11-review/review-robust.csv: column minimum, the row where family = all families, measure = G",5006158157748d205ee4c05f4867fda24bda331ca15e900a05d7ae9344f6417e
+rob_G_max,7.0,"results/stage11-review/review-robust.csv: column maximum, the row where family = all families, measure = G",5006158157748d205ee4c05f4867fda24bda331ca15e900a05d7ae9344f6417e
+rob_c_points,"1,152","results/stage11-review/review-robust.csv: column rows, the row where family = Layer C, measure = P8 plans with approval",5006158157748d205ee4c05f4867fda24bda331ca15e900a05d7ae9344f6417e
+rob_mm_plans,162,"results/stage11-review/review-robust.csv: column rows, the row where family = mode map, measure = P8 plans with approval",5006158157748d205ee4c05f4867fda24bda331ca15e900a05d7ae9344f6417e
+rob_grid5,300,"results/stage11-review/review-robust.csv: column rows, the row where family = regime-change grid, measure = P8 against P2 and P5-r",5006158157748d205ee4c05f4867fda24bda331ca15e900a05d7ae9344f6417e
+when_other_max,1.4,"results/stage11-review/review-robust.csv: column maximum, the row where family = one-at-a-time sweeps, measure = largest change of G but the agent's fixed cost",5006158157748d205ee4c05f4867fda24bda331ca15e900a05d7ae9344f6417e
+sens_m_lo,0,"the complementary reviewer of the sensitivity run (src/experiments/design.py, REVIEWER_M)",
+sens_m_hi,0.5,"the complementary reviewer of the sensitivity run (src/experiments/design.py, REVIEWER_M)",
+sens_lam_opus,0.5,"results/stage11-sensitivity/analysis/paired.csv: min of column lam, over the rows where layer = posthoc-D-tail, comparison = P8-vs-P6, arm = opus, cls = better",79a31e5d8cd0f263c6bbf03e6c66795a32f6d6e6c6ac73ef6353eaf61dc4c847
+sens_lam_gemini,2,"results/stage11-sensitivity/analysis/paired.csv: min of column lam, over the rows where layer = posthoc-D-tail, comparison = P8-vs-P6, arm = gemini, cls = better",79a31e5d8cd0f263c6bbf03e6c66795a32f6d6e6c6ac73ef6353eaf61dc4c847
+sens_G_max,1.7,"results/stage11-sensitivity/analysis/paired.csv: max of column estimate, over the rows where layer = posthoc-D-tail, comparison = G",79a31e5d8cd0f263c6bbf03e6c66795a32f6d6e6c6ac73ef6353eaf61dc4c847
+sens_alpha_lo,0.2,"results/stage11-sensitivity/analysis/paired.csv: min of column estimate, over the rows where layer = posthoc-D-tail, comparison = G, label in {opus:alpha0.9, opus:alpha0.99, gemini:alpha0.9, gemini:alpha0.99, luna:alpha0.9, luna:alpha0.99}",79a31e5d8cd0f263c6bbf03e6c66795a32f6d6e6c6ac73ef6353eaf61dc4c847
+sens_alpha_hi,0.9,"results/stage11-sensitivity/analysis/paired.csv: max of column estimate, over the rows where layer = posthoc-D-tail, comparison = G, label in {opus:alpha0.9, opus:alpha0.99, gemini:alpha0.9, gemini:alpha0.99, luna:alpha0.9, luna:alpha0.99}",79a31e5d8cd0f263c6bbf03e6c66795a32f6d6e6c6ac73ef6353eaf61dc4c847
+sens_m4_p6,24,"results/stage11-sensitivity/analysis/modes.csv: max of column M4, over the rows where layer = posthoc-D-tail, policy = P6, label in {opus:lam4, gemini:lam4}",5695fa2797e5bc4957e7159c0a625f5e8476159fd7f18eb24eb46bcb4216783c
+sens_m4_p8,18,"results/stage11-sensitivity/analysis/modes.csv: max of column M4, over the rows where layer = posthoc-D-tail, policy = P8, label in {opus:lam4, gemini:lam4}",5695fa2797e5bc4957e7159c0a625f5e8476159fd7f18eb24eb46bcb4216783c
+sens_alpha_a,0.90,"tail levels of the sensitivity run (src/experiments/design.py, TAIL_VARIANTS)",
+sens_alpha_b,0.99,"tail levels of the sensitivity run (src/experiments/design.py, TAIL_VARIANTS)",

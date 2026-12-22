@@ -1,0 +1,5 @@
+oat started 2026-11-28T20:36:19+02:00
+extra_oat_paired: 4072 rows
+extra_oat_criteria: 9162 rows
+wrote 2 tables and the manifest to results\stage9\analysis-extra-oat
+oat ended 2026-11-28T21:01:59+02:00 (exit 0)

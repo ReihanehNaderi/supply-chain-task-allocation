@@ -1,0 +1,42 @@
+id,symbol,scope,base,low,high,unit,reasoning,anchor,face_validity
+S01,days_per_month,design,20,20,20,working days,a working month; the monthly allocation period of docs/model.md is split into working days so that queues and delays can form,ADR 0016 (period one month),no
+S02,review_days,design,5,5,5,working days,weekly order review at every internal echelon; the bullwhip time bucket T is this review period,Fransoo & Wouters 2000 p. 84 (T follows the planning cycle),no
+S03,warmup_months,design,24,24,24,months,discarded start-up so that inventories and queues reach their working range; raised from 12 by the MSER-5 check (ADR 0021 delegated review R3: a valid truncation point of 420 working days),Hoad Robinson & Davies 2010 (MSER-5),no
+S04,measured_months,design,48,48,48,months,four years of measured months per replication; the replication count is fixed by the Stage 9 seed rule,none,no
+S05,families,design,4,4,4,product families,a few product families so that bullwhip can be measured per product (omega_2) and per echelon (omega_4),Fransoo & Wouters 2000 pp. 81-82,no
+S06,mu_week,design,2500,2500,2500,units per family-week,scale of end-customer demand; only ratios matter for the measures and costs are per unit,none,no
+S07,ar1_rho,demand,0.5,0.1,0.9,autocorrelation,AR(1) end-customer demand; the range is the one simulated by Holland & Sodhi,Holland & Sodhi 2004 p. 257,yes
+S08,demand_cv,demand,0.2,0.1,0.3,sigma_eps / mu,week-to-week innovation of end-customer demand per family; moderate variability for a distributor network,none,yes
+S09,lead_E1,lead time,5,5,10,working days,distributor to retailer delivery (order to receipt),none,yes
+S10,lead_E2,lead time,10,5,20,working days,manufacturer to distributor delivery,none,yes
+S11,lead_E3,lead time,25,20,45,working days,foreign supplier to manufacturer (supply and ocean or road import) plus the manufacturer's transform time,none,yes
+S12,lead_E4_cv,lead time,0.2,0,0.4,coefficient of variation,variability of the foreign supplier's lead time (ADR 0016: E4 has a stochastic lead time); gamma distributed with the base lead time as mean,ADR 0016 decision 3,yes
+S13,safety_z,inventory,1.65,1.28,2.33,safety factor,safety stock of each echelon as z times the standard deviation of the forecast error over its lead time and review period (cycle service 95% at base),none,yes
+S14,unit_value,cost,50,20,200,EUR per unit,value of one unit of a product family at every echelon,none,yes
+S15,holding_rate,cost,0.25,0.15,0.35,share of value per year,annual inventory holding cost rate; charged per unit-day on every good an echelon owns: usable stock; goods in transit to it; receipts held at its gates (240 working days a year; ADR 0021 decision of 2026-11-21),none,yes
+S16,backorder_ratio_E1,cost,19,9,39,multiple of the daily holding cost,penalty per unit-day of a customer backorder at the retailer; 19 corresponds to a critical ratio of 0.95,none,yes
+S17,backorder_ratio_internal,cost,4,1,9,multiple of the daily holding cost,penalty per unit-day of an internal backorder at the distributor or the manufacturer,none,yes
+S18,overtime_after,pool,5,2,10,working days,work that has waited this long is done in overtime the same day; bounds every queue delay,none,yes
+S19,overtime_premium,pool,1.5,1.25,2.0,multiple of the wage,overtime pay relative to the regular wage w,none,yes
+S20,delay_cost_share,pool,0,0,0.05,share of L_i per case-day,sensitivity only: a cost per day of a late decision for tasks without a physical flow; the base case prices no delay there (flows that need a task are gated physically) and reports the queue delay as a measure,ADR 0021 review of 2026-11-20,no
+S21,load_window,pool,5,3,10,working days,window over which the realised pool load is measured for the reviewer's deference (docs/model.md section 4),none,yes
+S22,line_error_gross_share,events,0.1,0,0.3,share of order-line errors,an order-line error omits or duplicates the line (plus or minus one line quantity); this share are gross errors of ten times the line quantity,Holland & Sodhi 2004 p. 256 (deviations from the optimal order),yes
+S23,forecast_case_bias,events,0.5,0.2,1.0,relative error of one forecast case,a wrong item-store forecast is off by this share of that item's demand; it biases its family forecast for the month,none,yes
+S24,doc_delay,events,2,1,5,working days,a wrong order record or shipping document delays the shipment of that line until it is corrected,none,yes
+S25,clearance_delay,events,5,2,10,working days,a wrong import declaration holds the inbound shipment at customs,none,yes
+S26,carrier_delay,events,2,1,5,working days,a wrong carrier booking delays the shipment of that order,none,yes
+S27,supplier_lead_shift,events,5,2,10,working days,a wrongly selected supplier adds this to the foreign lead time,none,yes
+S28,supplier_shift_months,events,6,3,12,months,how long a wrong supplier choice stays in force,none,yes
+S29,plan_bias,events,0.1,0.05,0.3,relative bias of a family's monthly target,a wrong supply-plan case biases the manufacturer's ordering target of one family for the month,none,yes
+S30,production_delay,events,2,1,5,working days,a wrong production schedule delays the manufacturer's receipts of that week,none,yes
+S31,drift_shift,scenario,0.5,0.25,1.0,standard deviations of the latent index,AI drift: a model update raises the latent difficulty of every task run by that model (docs/model.md section 6),ADR 0015 amendment 2 (probit family),yes
+S32,drift_months,scenario,3,1,6,months,duration of the AI drift episode,none,yes
+S33,demand_shock,scenario,0.3,0.1,0.5,relative increase,demand shock: end-customer demand and the demand-driven task volumes rise by this share,none,yes
+S34,shock_months,scenario,3,1,6,months,duration of the demand shock and of the reviewer shortage,none,yes
+S35,reviewer_shortage,scenario,0.3,0.1,0.5,relative capacity cut,reviewer shortage: the pool capacity falls by this share,none,yes
+S36,shock_month,design,24,24,24,measured month,month in which every scenario event starts (the middle of the measured horizon),none,no
+S37,handling_cost,events,20,10,50,EUR per physical-mechanism error,a person still has to correct an error whose consequence is physical (wrong line; wrong document; wrong plan); the L1 tier 'a correction by a clerk with no customer effect'; added to the emerging inventory cost,stage4-values.csv L1 tier,yes
+S38,orders_truncated,design,1,1,1,flag,orders are max(0; target - inventory position): excess stock is not returned upstream; 0 (untruncated; the analytic model) is a sensitivity case and the configuration of the checks V1-V3,ADR 0021 review of 2026-11-20,no
+S39,e1_backorders,design,1,1,1,flag,unmet end-customer demand at the retailer is backordered; 0 (lost sales) is a sensitivity case,ADR 0021 review of 2026-11-20,yes
+S40,factor_persistence,scenario,0,0,0.8,AR(1) coefficient of the monthly shared difficulty,difficulty that persists from month to month; 0 matches the independent periods of the MILP; the marginal distribution of each month is unchanged,none,yes
+S41,e4_document_error,events,0.02,0.005,0.05,share of inbound lots,a foreign supplier's commercial document is wrong; it enters the import declaration; the receipt booking and the invoice match at the manufacturer as an induced error,ADR 0016 decision 3 (E4 document quality),yes

@@ -1,0 +1,45 @@
+{
+  "run_id": "20261114T102748-main",
+  "mode": "main",
+  "git_commit": "b0c9139a7885e6a66cbebe3cb48e410d11aa3fde",
+  "arms": [
+    "openai/gpt-6-luna@openai",
+    "google/gemini-3.8-flash@google-ai-studio",
+    "anthropic/claude-opus-5.5@anthropic"
+  ],
+  "jev_model": "typesafe/jev-1.13",
+  "prices_per_token": {
+    "openai/gpt-6-luna": [
+      1e-07,
+      5e-07
+    ],
+    "google/gemini-3.8-flash": [
+      8.25e-07,
+      4.125e-06
+    ],
+    "anthropic/claude-opus-5.5": [
+      4e-06,
+      2e-05
+    ]
+  },
+  "ceiling_usd": 350.0,
+  "pilot_ceiling_usd": 35.0,
+  "instances_manifest_sha256": "9561897ebf84e6cc8b7a322eed4a31b621f83a2bfbb1c08ac8ae7a9a1586ea60",
+  "prompt_hashes": [
+    "A1/v1:1003d8cde6530886",
+    "A2CN/v1:fa29934b05d7fd32",
+    "A3/v1:622d4194b9ba93c7",
+    "A4/v1:02d035e3fc00d0c6",
+    "A5/v1:19531a8053ab8d91",
+    "A6/v1:09205767722c9476",
+    "A7/v1:c01d053b964ca52f",
+    "A8/v1:38ab285cc2ab3aeb"
+  ],
+  "started_utc": "2026-11-14T08:27:54Z",
+  "finished_utc": "2026-11-14T19:49:45Z",
+  "status_counts": {
+    "ok": 27229,
+    "agent_completed": 1200
+  },
+  "spent_usd_total_ledger": 134.188411844
+}

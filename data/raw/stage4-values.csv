@@ -1,0 +1,26 @@
+parameter,symbol,level,base,low,high,unit,reasoning
+volume,V_i,H,4000,2000,10000,cases per month,routine transactions of a chain-wide flow (receipts; invoices; order lines)
+volume,V_i,M,800,300,2000,cases per month,transactions at a less frequent level (orders to the next echelon; allocations; returns at the store)
+volume,V_i,L,100,30,300,cases per month,occasional transactions (import shipments; new items; returns between firms)
+volume,V_i,VL,10,3,30,cases per month,rare decisions (supplier selection; supply plan families; regulatory publications)
+direct loss per error,L_i,L1,20,10,50,EUR,a correction by a clerk with no customer effect
+direct loss per error,L_i,L2,100,50,250,EUR,a correction with a customer or supplier contact or a small payment error
+direct loss per error,L_i,L3,500,250,1500,EUR,an error that delays an order or a clearance or costs a duty difference
+direct loss per error,L_i,L4,2500,1000,10000,EUR,an error in a decision that binds the chain for months (plan; supplier)
+rule coverage,phi_i,high,0.85,0.70,0.95,share of cases,standard cases follow fixed rules; exceptions remain
+rule coverage,phi_i,medium,0.60,0.40,0.80,share of cases,structured inputs follow rules; free-text or unusual cases do not
+rule coverage,phi_i,low,0.30,0.10,0.50,share of cases,most cases need judgement
+rule coverage,phi_i,none,0,0,0,share of cases,interpretation cannot be codified; M1 is infeasible
+rule error before a regime change,e^R_i,all,0.002,0.0005,0.01,errors per covered case,near zero by construction of a tested rule (online supplement S1)
+rule operating cost,c^R_i,all,0.05,0.01,0.20,EUR per covered case,machine cost of a rule run
+fixed cost of mode,F_im,M0,0,0,0,EUR per month,no build or maintenance
+fixed cost of mode,F_im,M1,1000,300,3000,EUR per month,amortised build and rule maintenance per task
+fixed cost of mode,F_im,M2,1500,500,5000,EUR per month,amortised build; evaluation and monitoring of an AI step (each threshold variant)
+fixed cost of mode,F_im,M3,1500,500,5000,EUR per month,the same AI step as M2 with an approval queue
+fixed cost of mode,F_im,M4,3000,1000,10000,EUR per month,agent build; tool integration; monitoring and governance
+wage per pool hour,w,all,45,30,70,EUR per hour,fully loaded hour of an operations clerk; replaced at Stage 6 if a sourced value is read
+pool size,s,all,0.35,0.25,0.90,share of all-manual hours,H = s times the sum of V_i h0_i; scarce at the base value as in the Stage 3 tests (ADR 0015)
+maximum load,rho_max,all,1.0,0.85,1.0,share of H,hard cap on the pool load
+propagation intensity,P_ij,weak,0.05,0.01,0.10,errors per error,an occasional knock-on error
+propagation intensity,P_ij,medium,0.20,0.10,0.35,errors per error,a frequent knock-on error
+propagation intensity,P_ij,strong,0.50,0.30,0.70,errors per error,the downstream task uses the erroneous output directly

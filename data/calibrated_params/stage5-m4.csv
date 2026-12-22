@@ -1,0 +1,7 @@
+arm,archetype,episodes,completed,pi,pi_low,pi_high,e_A,e_A_low,e_A_high,kappa_cost_ratio,mean_turns
+anthropic/claude-opus-5.5@anthropic,A3,200,200,1.0000,0.9812,1.0000,0.0000,0.0000,0.0188,1.683,2.00
+anthropic/claude-opus-5.5@anthropic,A5,200,200,1.0000,0.9812,1.0000,0.0000,0.0000,0.0188,1.468,2.00
+google/gemini-3.8-flash@google-ai-studio,A3,200,200,1.0000,0.9812,1.0000,0.0000,0.0000,0.0188,1.692,2.00
+google/gemini-3.8-flash@google-ai-studio,A5,200,200,1.0000,0.9812,1.0000,0.0000,0.0000,0.0188,1.945,2.00
+openai/gpt-6-luna@openai,A3,200,200,1.0000,0.9812,1.0000,0.0000,0.0000,0.0188,1.201,2.00
+openai/gpt-6-luna@openai,A5,200,200,1.0000,0.9812,1.0000,0.0250,0.0107,0.0572,1.151,2.00

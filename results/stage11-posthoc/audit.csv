@@ -1,0 +1,32 @@
+check,value,ok
+posthoc-A-lifted: groups done,84/84,True
+"posthoc-A-lifted: failed, missing or bad",0,True
+posthoc-A-lifted: replications,25200,True
+posthoc-B-holdeA: groups done,180/180,True
+"posthoc-B-holdeA: failed, missing or bad",0,True
+posthoc-B-holdeA: replications,54000,True
+"problems (R, seeds, row or manifest hash, missing file)",0,True
+rows the design does not define,0,True
+groups written more than once,0,True
+files whose manifest entries disagree,0,True
+raw files no row names,0,True
+commit recorded by the rows,48093e19702f67b2272854d25d101b625f5245a8,True
+"python, numpy, scipy, highs",3.12.10; 2.4.6; 1.18.0; 1.12.0,True
+analysis tables equal their manifest,6/6,True
+R1: lifted instances distinct across arms,3,True
+R1: lifted instance differs from the nominal Layer A instance,3/3,True
+R2: groups with the seeds and R of their Layer B counterpart,180/180,True
+R2: arm-design-scenario-basis combinations in vs_layer_b,24/24,True
+freeze record of the frozen analysis files,frozen files unchanged,True
+the public run log names no local path,clean,True
+code of the runs: src/simulation/perturb.py,f3c09116b7a0f9d6c8006111bcc9f422df5bb97837e3124e501f1b5cda2064d4 (as recorded),True
+code of the runs: src/experiments/design.py,b05221eccff9afe965d27303e897cc69ba184bb4bccff1d3ac5994a4964214b2 (as recorded),True
+code of the runs: src/experiments/status.py,b3d79b50e92f0c866064593f2a535a9112ac02343990fa6e53355124dd11cefc (as recorded),True
+code of the runs: scripts/stage9_run.py,ac606745250c1f192faaa75a8d27635dd338674d35ffc2914a4547f764abe76a (as recorded),True
+code of the analysis: scripts/posthoc_analysis.py,d12956b0e431a2fb3ec5bd938ae5170eca66d1fc1af3a87a19dadd151498b0c2 (as recorded),True
+code of the analysis: src/experiments/analysis.py,a802ac0eaf4684b8eebadd501be75559af596bcf97f76dae17de877e4e2326f5 (as recorded),True
+code of the analysis: src/experiments/stats.py,f5bf48af39e2fd7c013a6a72ce01a2d0f6b18599ee14434d6bee5b6f36aa775f (as recorded),True
+posthoc-A-lifted: largest half-width of G (share of J(P6)),0.001011,True
+posthoc-A-lifted: largest half-width of P8 against any benchmark (share of J(P6)),0.19722,True
+posthoc-B-holdeA: largest half-width of G (share of J(P6)),0.007781,True
+posthoc-B-holdeA: largest half-width of P8 against any benchmark (share of J(P6)),0.314426,True

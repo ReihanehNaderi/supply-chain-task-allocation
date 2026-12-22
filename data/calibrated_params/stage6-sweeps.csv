@@ -1,0 +1,213 @@
+sweep_id,kind,param_1,scope_1,arm_1,levels_1,param_2,scope_2,levels_2,note
+OAT-001,one-at-a-time,beta0,reviewer,,0;0.483;0.632,,,,rule 10
+OAT-002,one-at-a-time,s,reviewer,,0;0.184444;0.737778,,,,rule 10
+OAT-003,one-at-a-time,m,reviewer,,1;1.83;3.66,,,,rule 10
+OAT-004,one-at-a-time,rho0,pool,,0.5;0.7;0.9,,,,rule 10
+OAT-005,one-at-a-time,beta_max,pool,,0.632;0.8;0.95,,,,rule 10
+OAT-006,one-at-a-time,var_S,S_A and S_B,,0;0.1;0.4,,,,rule 10; Gamma sensitivity family only
+OAT-007,one-at-a-time,mu_frac,all M4 tasks,,0;0;0.2,,,,rule 10
+OAT-008,one-at-a-time,r0_robustness,pre-specified reviewer,,0.198;0.342;0.633,,,,rule 10
+OAT-009,one-at-a-time,o_robustness,pre-specified reviewer,,0.0054;0.03415;0.221,,,,rule 10
+OAT-010,one-at-a-time,eH,allocation,,0.025;0.05;0.1,,,,rule 10
+OAT-011,one-at-a-time,h0,allocation,,0.0833333;0.166667;0.333333,,,,rule 10
+OAT-012,one-at-a-time,eH,availability,,0.015;0.03;0.06,,,,rule 10
+OAT-013,one-at-a-time,h0,availability,,0.025;0.05;0.1,,,,rule 10
+OAT-014,one-at-a-time,eH,classification,,0.00578325;0.0201;0.0625787,,,,rule 10
+OAT-015,one-at-a-time,h0,classification,,0.166667;0.333333;0.666667,,,,rule 10
+OAT-016,one-at-a-time,k,data-capture,,6;12;30,,,,rule 10
+OAT-017,one-at-a-time,eH,data-capture,,0.0172743;0.0940813;0.24901,,,,rule 10
+OAT-018,one-at-a-time,h0,data-capture,,0.026191;0.05606;0.13678,,,,rule 10
+OAT-019,one-at-a-time,hR,data-capture,,0.0108323;0.0266627;0.0833133,,,,rule 10
+OAT-020,one-at-a-time,k,document-generation,,6;12;30,,,,rule 10
+OAT-021,one-at-a-time,eH,document-generation,,0.0172743;0.0940813;0.24901,,,,rule 10
+OAT-022,one-at-a-time,h0,document-generation,,0.0428577;0.0893933;0.203447,,,,rule 10
+OAT-023,one-at-a-time,hR,document-generation,,0.0108323;0.0266627;0.0833133,,,,rule 10
+OAT-024,one-at-a-time,eH,forecast,,0.1;0.2;0.4,,,,rule 10
+OAT-025,one-at-a-time,h0,forecast,,0.00833333;0.0166667;0.0333333,,,,rule 10
+OAT-026,one-at-a-time,eH,matching,,0.015;0.03;0.06,,,,rule 10
+OAT-027,one-at-a-time,h0,matching,,0.0333333;0.0666667;0.133333,,,,rule 10
+OAT-028,one-at-a-time,eH,planning,,0.05;0.1;0.2,,,,rule 10
+OAT-029,one-at-a-time,h0,planning,,1;2;4,,,,rule 10
+OAT-030,one-at-a-time,eH,policy-decision,,0.015;0.03;0.06,,,,rule 10
+OAT-031,one-at-a-time,h0,policy-decision,,0.0416667;0.0833333;0.166667,,,,rule 10
+OAT-032,one-at-a-time,eH,quantity,,0.015;0.03;0.06,,,,rule 10
+OAT-033,one-at-a-time,h0,quantity,,0.025;0.05;0.1,,,,rule 10
+OAT-034,one-at-a-time,eH,regulatory-assessment,,0.05;0.1;0.2,,,,rule 10
+OAT-035,one-at-a-time,h0,regulatory-assessment,,2;4;8,,,,rule 10
+OAT-036,one-at-a-time,eH,scheduling,,0.025;0.05;0.1,,,,rule 10
+OAT-037,one-at-a-time,h0,scheduling,,0.5;1;2,,,,rule 10
+OAT-038,one-at-a-time,eH,selection,,0.025;0.05;0.1,,,,rule 10
+OAT-039,one-at-a-time,h0,E2-07,,0.0833333;0.166667;0.333333,,,,rule 10
+OAT-040,one-at-a-time,h0,E3-06,,2;4;8,,,,rule 10
+OAT-041,one-at-a-time,h0,E3-07,,4;8;16,,,,rule 10
+OAT-042,one-at-a-time,hR_ratio,decision types other than A4,,0.379;0.758;1.516,,,,rule 10
+OAT-043,one-at-a-time,eAI,A1 post_cutoff,anthropic/claude-opus-5.5@anthropic,0.2637;0.291;0.3199,,,,rule 10
+OAT-044,one-at-a-time,A,A1 post_cutoff,anthropic/claude-opus-5.5@anthropic,0.748;0.782;0.812,,,,rule 10
+OAT-045,one-at-a-time,eAI,A3 domestic,anthropic/claude-opus-5.5@anthropic,0;0;0.0126,,,,rule 10
+OAT-046,one-at-a-time,A,A3 domestic,anthropic/claude-opus-5.5@anthropic,0.5;0.685;0.782,,,,rule 10
+OAT-047,one-at-a-time,eAI,A3 foreign,anthropic/claude-opus-5.5@anthropic,0;0;0.0126,,,,rule 10
+OAT-048,one-at-a-time,A,A3 foreign,anthropic/claude-opus-5.5@anthropic,0.5;0.685;0.782,,,,rule 10
+OAT-049,one-at-a-time,eAI,A4 capture,anthropic/claude-opus-5.5@anthropic,0;0;0.0126,,,,rule 10
+OAT-050,one-at-a-time,A,A4 capture,anthropic/claude-opus-5.5@anthropic,0.5;0.685;0.782,,,,rule 10
+OAT-051,one-at-a-time,eAI,A4 invoice,anthropic/claude-opus-5.5@anthropic,0;0;0.0126,,,,rule 10
+OAT-052,one-at-a-time,A,A4 invoice,anthropic/claude-opus-5.5@anthropic,0.5;0.685;0.782,,,,rule 10
+OAT-053,one-at-a-time,eAI,A5 allocate,anthropic/claude-opus-5.5@anthropic,0;0;0.0188,,,,rule 10
+OAT-054,one-at-a-time,A,A5 allocate,anthropic/claude-opus-5.5@anthropic,0.5;0.685;0.782,,,,rule 10
+OAT-055,one-at-a-time,eAI,A5 promise,anthropic/claude-opus-5.5@anthropic,0;0;0.0126,,,,rule 10
+OAT-056,one-at-a-time,A,A5 promise,anthropic/claude-opus-5.5@anthropic,0.5;0.685;0.782,,,,rule 10
+OAT-057,one-at-a-time,eAI,A6 net_requirements,anthropic/claude-opus-5.5@anthropic,0;0;0.0126,,,,rule 10
+OAT-058,one-at-a-time,A,A6 net_requirements,anthropic/claude-opus-5.5@anthropic,0.5;0.685;0.782,,,,rule 10
+OAT-059,one-at-a-time,eAI,A6 order_up_to,anthropic/claude-opus-5.5@anthropic,0;0.0633;0.0968,,,,rule 10
+OAT-060,one-at-a-time,A,A6 order_up_to,anthropic/claude-opus-5.5@anthropic,0.288;0.396;0.502,,,,rule 10
+OAT-061,one-at-a-time,eAI,A6 po_release,anthropic/claude-opus-5.5@anthropic,0;0.035;0.0705,,,,rule 10
+OAT-062,one-at-a-time,A,A6 po_release,anthropic/claude-opus-5.5@anthropic,0.5;0.685;0.782,,,,rule 10
+OAT-063,one-at-a-time,eAI,A7 carrier,anthropic/claude-opus-5.5@anthropic,0;0;0.025,,,,rule 10
+OAT-064,one-at-a-time,A,A7 carrier,anthropic/claude-opus-5.5@anthropic,0.5;0.685;0.782,,,,rule 10
+OAT-065,one-at-a-time,eAI,A7 prequalify,anthropic/claude-opus-5.5@anthropic,0;0;0.025,,,,rule 10
+OAT-066,one-at-a-time,A,A7 prequalify,anthropic/claude-opus-5.5@anthropic,0.5;0.685;0.782,,,,rule 10
+OAT-067,one-at-a-time,eAI,A7 supplier,anthropic/claude-opus-5.5@anthropic,0;0;0.0126,,,,rule 10
+OAT-068,one-at-a-time,A,A7 supplier,anthropic/claude-opus-5.5@anthropic,0.5;0.685;0.782,,,,rule 10
+OAT-069,one-at-a-time,eAI,A8 acceptance,anthropic/claude-opus-5.5@anthropic,0;0;0.025,,,,rule 10
+OAT-070,one-at-a-time,A,A8 acceptance,anthropic/claude-opus-5.5@anthropic,0.5;0.685;0.782,,,,rule 10
+OAT-071,one-at-a-time,eAI,A8 disposition,anthropic/claude-opus-5.5@anthropic,0;0;0.025,,,,rule 10
+OAT-072,one-at-a-time,A,A8 disposition,anthropic/claude-opus-5.5@anthropic,0.5;0.685;0.782,,,,rule 10
+OAT-073,one-at-a-time,eAI,A8 returns,anthropic/claude-opus-5.5@anthropic,0;0;0.0188,,,,rule 10
+OAT-074,one-at-a-time,A,A8 returns,anthropic/claude-opus-5.5@anthropic,0.5;0.685;0.782,,,,rule 10
+OAT-075,one-at-a-time,eAI,A1 post_cutoff,google/gemini-3.8-flash@google-ai-studio,0.2899;0.318;0.3475,,,,rule 10
+OAT-076,one-at-a-time,A,A1 post_cutoff,google/gemini-3.8-flash@google-ai-studio,0.65;0.685;0.716,,,,rule 10
+OAT-077,one-at-a-time,eAI,A3 domestic,google/gemini-3.8-flash@google-ai-studio,0;0;0.0126,,,,rule 10
+OAT-078,one-at-a-time,A,A3 domestic,google/gemini-3.8-flash@google-ai-studio,0.5;0.685;0.782,,,,rule 10
+OAT-079,one-at-a-time,eAI,A3 foreign,google/gemini-3.8-flash@google-ai-studio,0;0;0.0126,,,,rule 10
+OAT-080,one-at-a-time,A,A3 foreign,google/gemini-3.8-flash@google-ai-studio,0.5;0.685;0.782,,,,rule 10
+OAT-081,one-at-a-time,eAI,A4 capture,google/gemini-3.8-flash@google-ai-studio,0;0;0.0126,,,,rule 10
+OAT-082,one-at-a-time,A,A4 capture,google/gemini-3.8-flash@google-ai-studio,0.5;0.685;0.782,,,,rule 10
+OAT-083,one-at-a-time,eAI,A4 invoice,google/gemini-3.8-flash@google-ai-studio,0;0;0.0126,,,,rule 10
+OAT-084,one-at-a-time,A,A4 invoice,google/gemini-3.8-flash@google-ai-studio,0.5;0.685;0.782,,,,rule 10
+OAT-085,one-at-a-time,eAI,A5 allocate,google/gemini-3.8-flash@google-ai-studio,0;0;0.0188,,,,rule 10
+OAT-086,one-at-a-time,A,A5 allocate,google/gemini-3.8-flash@google-ai-studio,0.5;0.685;0.782,,,,rule 10
+OAT-087,one-at-a-time,eAI,A5 promise,google/gemini-3.8-flash@google-ai-studio,0;0.0033;0.0186,,,,rule 10
+OAT-088,one-at-a-time,A,A5 promise,google/gemini-3.8-flash@google-ai-studio,0.5;0.685;0.782,,,,rule 10
+OAT-089,one-at-a-time,eAI,A6 net_requirements,google/gemini-3.8-flash@google-ai-studio,0;0.04;0.0686,,,,rule 10
+OAT-090,one-at-a-time,A,A6 net_requirements,google/gemini-3.8-flash@google-ai-studio,0.321;0.481;0.65,,,,rule 10
+OAT-091,one-at-a-time,eAI,A6 order_up_to,google/gemini-3.8-flash@google-ai-studio,0;0;0.0126,,,,rule 10
+OAT-092,one-at-a-time,A,A6 order_up_to,google/gemini-3.8-flash@google-ai-studio,0.5;0.685;0.782,,,,rule 10
+OAT-093,one-at-a-time,eAI,A6 po_release,google/gemini-3.8-flash@google-ai-studio,0;0;0.0188,,,,rule 10
+OAT-094,one-at-a-time,A,A6 po_release,google/gemini-3.8-flash@google-ai-studio,0.5;0.685;0.782,,,,rule 10
+OAT-095,one-at-a-time,eAI,A7 carrier,google/gemini-3.8-flash@google-ai-studio,0;0;0.025,,,,rule 10
+OAT-096,one-at-a-time,A,A7 carrier,google/gemini-3.8-flash@google-ai-studio,0.5;0.685;0.782,,,,rule 10
+OAT-097,one-at-a-time,eAI,A7 prequalify,google/gemini-3.8-flash@google-ai-studio,0;0;0.025,,,,rule 10
+OAT-098,one-at-a-time,A,A7 prequalify,google/gemini-3.8-flash@google-ai-studio,0.5;0.685;0.782,,,,rule 10
+OAT-099,one-at-a-time,eAI,A7 supplier,google/gemini-3.8-flash@google-ai-studio,0;0;0.0126,,,,rule 10
+OAT-100,one-at-a-time,A,A7 supplier,google/gemini-3.8-flash@google-ai-studio,0.5;0.685;0.782,,,,rule 10
+OAT-101,one-at-a-time,eAI,A8 acceptance,google/gemini-3.8-flash@google-ai-studio,0;0;0.025,,,,rule 10
+OAT-102,one-at-a-time,A,A8 acceptance,google/gemini-3.8-flash@google-ai-studio,0.5;0.685;0.782,,,,rule 10
+OAT-103,one-at-a-time,eAI,A8 disposition,google/gemini-3.8-flash@google-ai-studio,0;0;0.025,,,,rule 10
+OAT-104,one-at-a-time,A,A8 disposition,google/gemini-3.8-flash@google-ai-studio,0.5;0.685;0.782,,,,rule 10
+OAT-105,one-at-a-time,eAI,A8 returns,google/gemini-3.8-flash@google-ai-studio,0;0;0.0188,,,,rule 10
+OAT-106,one-at-a-time,A,A8 returns,google/gemini-3.8-flash@google-ai-studio,0.5;0.685;0.782,,,,rule 10
+OAT-107,one-at-a-time,eAI,A1 post_cutoff,openai/gpt-6-luna@openai,0.375;0.405;0.4357,,,,rule 10
+OAT-108,one-at-a-time,A,A1 post_cutoff,openai/gpt-6-luna@openai,0.682;0.717;0.75,,,,rule 10
+OAT-109,one-at-a-time,eAI,A3 domestic,openai/gpt-6-luna@openai,0;0;0.0126,,,,rule 10
+OAT-110,one-at-a-time,A,A3 domestic,openai/gpt-6-luna@openai,0.5;0.685;0.782,,,,rule 10
+OAT-111,one-at-a-time,eAI,A3 foreign,openai/gpt-6-luna@openai,0;0;0.0126,,,,rule 10
+OAT-112,one-at-a-time,A,A3 foreign,openai/gpt-6-luna@openai,0.5;0.685;0.782,,,,rule 10
+OAT-113,one-at-a-time,eAI,A4 capture,openai/gpt-6-luna@openai,0;0;0.0126,,,,rule 10
+OAT-114,one-at-a-time,A,A4 capture,openai/gpt-6-luna@openai,0.5;0.685;0.782,,,,rule 10
+OAT-115,one-at-a-time,eAI,A4 invoice,openai/gpt-6-luna@openai,0;0.0233;0.0474,,,,rule 10
+OAT-116,one-at-a-time,A,A4 invoice,openai/gpt-6-luna@openai,0.5;0.685;0.782,,,,rule 10
+OAT-117,one-at-a-time,eAI,A5 allocate,openai/gpt-6-luna@openai,0;0.055;0.0958,,,,rule 10
+OAT-118,one-at-a-time,eAI,A5 promise,openai/gpt-6-luna@openai,0;0.05;0.0808,,,,rule 10
+OAT-119,one-at-a-time,A,A5 promise,openai/gpt-6-luna@openai,0.455;0.583;0.728,,,,rule 10
+OAT-120,one-at-a-time,eAI,A6 net_requirements,openai/gpt-6-luna@openai,0;0.0133;0.0338,,,,rule 10
+OAT-121,one-at-a-time,A,A6 net_requirements,openai/gpt-6-luna@openai,0.5;0.685;0.782,,,,rule 10
+OAT-122,one-at-a-time,eAI,A6 order_up_to,openai/gpt-6-luna@openai,0;0.0233;0.0474,,,,rule 10
+OAT-123,one-at-a-time,A,A6 order_up_to,openai/gpt-6-luna@openai,0.5;0.685;0.782,,,,rule 10
+OAT-124,one-at-a-time,eAI,A6 po_release,openai/gpt-6-luna@openai,0;0.03;0.0639,,,,rule 10
+OAT-125,one-at-a-time,A,A6 po_release,openai/gpt-6-luna@openai,0.5;0.685;0.782,,,,rule 10
+OAT-126,one-at-a-time,eAI,A7 carrier,openai/gpt-6-luna@openai,0;0.0067;0.0368,,,,rule 10
+OAT-127,one-at-a-time,A,A7 carrier,openai/gpt-6-luna@openai,0.5;0.685;0.782,,,,rule 10
+OAT-128,one-at-a-time,eAI,A7 prequalify,openai/gpt-6-luna@openai,0;0;0.025,,,,rule 10
+OAT-129,one-at-a-time,A,A7 prequalify,openai/gpt-6-luna@openai,0.5;0.685;0.782,,,,rule 10
+OAT-130,one-at-a-time,eAI,A7 supplier,openai/gpt-6-luna@openai,0;0.0133;0.0338,,,,rule 10
+OAT-131,one-at-a-time,A,A7 supplier,openai/gpt-6-luna@openai,0.5;0.685;0.782,,,,rule 10
+OAT-132,one-at-a-time,eAI,A8 acceptance,openai/gpt-6-luna@openai,0;0;0.025,,,,rule 10
+OAT-133,one-at-a-time,A,A8 acceptance,openai/gpt-6-luna@openai,0.5;0.685;0.782,,,,rule 10
+OAT-134,one-at-a-time,eAI,A8 disposition,openai/gpt-6-luna@openai,0;0.06;0.1101,,,,rule 10
+OAT-135,one-at-a-time,A,A8 disposition,openai/gpt-6-luna@openai,0.5;0.685;0.782,,,,rule 10
+OAT-136,one-at-a-time,eAI,A8 returns,openai/gpt-6-luna@openai,0;0;0.0188,,,,rule 10
+OAT-137,one-at-a-time,A,A8 returns,openai/gpt-6-luna@openai,0.5;0.685;0.782,,,,rule 10
+OAT-138,one-at-a-time,eAI,A3 domestic,typesafe/jev-1.13@openrouter,0;0.39;0.4463,,,,rule 10
+OAT-139,one-at-a-time,A,A3 domestic,typesafe/jev-1.13@openrouter,0.598;0.66;0.721,,,,rule 10
+OAT-140,one-at-a-time,eAI,A3 foreign,typesafe/jev-1.13@openrouter,0;0.2733;0.3264,,,,rule 10
+OAT-141,one-at-a-time,A,A3 foreign,typesafe/jev-1.13@openrouter,0.949;0.967;0.984,,,,rule 10
+OAT-142,one-at-a-time,eAI,A7 carrier,typesafe/jev-1.13@openrouter,0;0.3133;0.3914,,,,rule 10
+OAT-143,one-at-a-time,A,A7 carrier,typesafe/jev-1.13@openrouter,0.728;0.804;0.87,,,,rule 10
+OAT-144,one-at-a-time,eAI,A7 prequalify,typesafe/jev-1.13@openrouter,0;0.08;0.1346,,,,rule 10
+OAT-145,one-at-a-time,A,A7 prequalify,typesafe/jev-1.13@openrouter,0.817;0.901;0.965,,,,rule 10
+OAT-146,one-at-a-time,eAI,A7 supplier,typesafe/jev-1.13@openrouter,0;0.2133;0.2632,,,,rule 10
+OAT-147,one-at-a-time,A,A7 supplier,typesafe/jev-1.13@openrouter,0.7;0.765;0.825,,,,rule 10
+OAT-148,one-at-a-time,eAI,A8 acceptance,typesafe/jev-1.13@openrouter,0;0.0133;0.0473,,,,rule 10
+OAT-149,one-at-a-time,A,A8 acceptance,typesafe/jev-1.13@openrouter,0.5;0.685;0.782,,,,rule 10
+OAT-150,one-at-a-time,eAI,A8 disposition,typesafe/jev-1.13@openrouter,0;0.0867;0.1426,,,,rule 10
+OAT-151,one-at-a-time,A,A8 disposition,typesafe/jev-1.13@openrouter,0.815;0.901;0.967,,,,rule 10
+OAT-152,one-at-a-time,eAI,A8 returns,typesafe/jev-1.13@openrouter,0;0.075;0.12,,,,rule 10
+OAT-153,one-at-a-time,A,A8 returns,typesafe/jev-1.13@openrouter,0.916;0.949;0.977,,,,rule 10
+OAT-154,one-at-a-time,pi,A3 (measured),anthropic/claude-opus-5.5@anthropic,0.286;1;1,,,,rule 10
+OAT-155,one-at-a-time,eA,A3 (measured),anthropic/claude-opus-5.5@anthropic,0;0;0.041,,,,rule 10
+OAT-156,one-at-a-time,kappa,A3 (measured),anthropic/claude-opus-5.5@anthropic,1;1.683;12,,,,rule 10
+OAT-157,one-at-a-time,pi,A5 (measured),anthropic/claude-opus-5.5@anthropic,0.286;1;1,,,,rule 10
+OAT-158,one-at-a-time,eA,A5 (measured),anthropic/claude-opus-5.5@anthropic,0;0;0.041,,,,rule 10
+OAT-159,one-at-a-time,kappa,A5 (measured),anthropic/claude-opus-5.5@anthropic,1;1.468;12,,,,rule 10
+OAT-160,one-at-a-time,pi,A3 (measured),google/gemini-3.8-flash@google-ai-studio,0.286;1;1,,,,rule 10
+OAT-161,one-at-a-time,eA,A3 (measured),google/gemini-3.8-flash@google-ai-studio,0;0;0.041,,,,rule 10
+OAT-162,one-at-a-time,kappa,A3 (measured),google/gemini-3.8-flash@google-ai-studio,1;1.692;12,,,,rule 10
+OAT-163,one-at-a-time,pi,A5 (measured),google/gemini-3.8-flash@google-ai-studio,0.286;1;1,,,,rule 10
+OAT-164,one-at-a-time,eA,A5 (measured),google/gemini-3.8-flash@google-ai-studio,0;0;0.041,,,,rule 10
+OAT-165,one-at-a-time,kappa,A5 (measured),google/gemini-3.8-flash@google-ai-studio,1;1.945;12,,,,rule 10
+OAT-166,one-at-a-time,pi,A3 (measured),openai/gpt-6-luna@openai,0.286;1;1,,,,rule 10
+OAT-167,one-at-a-time,eA,A3 (measured),openai/gpt-6-luna@openai,0;0;0.041,,,,rule 10
+OAT-168,one-at-a-time,kappa,A3 (measured),openai/gpt-6-luna@openai,1;1.201;12,,,,rule 10
+OAT-169,one-at-a-time,pi,A5 (measured),openai/gpt-6-luna@openai,0.286;1;1,,,,rule 10
+OAT-170,one-at-a-time,eA,A5 (measured),openai/gpt-6-luna@openai,0.0107;0.025;0.0572,,,,rule 10
+OAT-171,one-at-a-time,kappa,A5 (measured),openai/gpt-6-luna@openai,1;1.151;12,,,,rule 10
+OAT-172,one-at-a-time,var_D,shared difficulty,,0;0.667088;1.33418,,,,rule 10; Gamma sensitivity family only
+OAT-173,one-at-a-time,rho_D,shared difficulty,,0;0.403379;0.806758,,,,rule 10; probit base family (ADR 0015 amendment 2)
+OAT-174,one-at-a-time,rho_S,model factor,,0;0.0847808;0.327694,,,,rule 10; probit base family (ADR 0015 amendment 2)
+OAT-175,one-at-a-time,chi_window,classification rules,,0.0693;0.0897;0.1252,,,,rule 10
+OAT-176,one-at-a-time,rule_volatility,classification rules,,0.001925;0.00249167;0.00347778,,,,rule 10
+OAT-177,one-at-a-time,chi_event,non-customs rules,,0.05;0.1;0.4,,,,rule 10
+OAT-178,one-at-a-time,chi_event,classification rules,,0.02;0.05;0.125,,,,rule 10
+OAT-179,one-at-a-time,tau_rules,all tasks,,0;1;3,,,,rule 10
+OAT-180,one-at-a-time,tau_AI,all AI tasks,,0;1;3,,,,rule 10
+OAT-181,one-at-a-time,tau_0,all manual work,,0.25;0.5;1,,,,rule 10
+OAT-182,one-at-a-time,gamma,exception surge,,0.25;0.5;1,,,,rule 10
+OAT-183,one-at-a-time,eta,loss increase,,0.125;0.25;0.5,,,,rule 10
+OAT-184,one-at-a-time,V_i,H,,2000;4000;10000,,,,rule 10
+OAT-185,one-at-a-time,V_i,M,,300;800;2000,,,,rule 10
+OAT-186,one-at-a-time,V_i,L,,30;100;300,,,,rule 10
+OAT-187,one-at-a-time,V_i,VL,,3;10;30,,,,rule 10
+OAT-188,one-at-a-time,L_i,L1,,10;20;50,,,,rule 10
+OAT-189,one-at-a-time,L_i,L2,,50;100;250,,,,rule 10
+OAT-190,one-at-a-time,L_i,L3,,250;500;1500,,,,rule 10
+OAT-191,one-at-a-time,L_i,L4,,1000;2500;10000,,,,rule 10
+OAT-192,one-at-a-time,phi_i,high,,0.7;0.85;0.95,,,,rule 10
+OAT-193,one-at-a-time,phi_i,medium,,0.4;0.6;0.8,,,,rule 10
+OAT-194,one-at-a-time,phi_i,low,,0.1;0.3;0.5,,,,rule 10
+OAT-195,one-at-a-time,e^R_i,all,,0.0005;0.002;0.01,,,,rule 10
+OAT-196,one-at-a-time,c^R_i,all,,0.01;0.05;0.2,,,,rule 10
+OAT-197,one-at-a-time,F_im,M1,,300;1000;3000,,,,rule 10
+OAT-198,one-at-a-time,F_im,M2,,500;1500;5000,,,,rule 10
+OAT-199,one-at-a-time,F_im,M3,,500;1500;5000,,,,rule 10
+OAT-200,one-at-a-time,F_im,M4,,1000;3000;10000,,,,rule 10
+OAT-201,one-at-a-time,w,all,,30;45;70,,,,rule 10
+OAT-202,one-at-a-time,s_pool,all,,0.25;0.35;0.9,,,,rule 10
+OAT-203,one-at-a-time,rho_max,all,,0.85;1;1,,,,rule 10
+OAT-204,one-at-a-time,P_ij,weak,,0.01;0.05;0.1,,,,rule 10
+OAT-205,one-at-a-time,P_ij,medium,,0.1;0.2;0.35,,,,rule 10
+OAT-206,one-at-a-time,P_ij,strong,,0.3;0.5;0.7,,,,rule 10
+GRID-1,two-way grid,beta0,reviewer,,0;0.2415;0.483;0.5575;0.632,s,reviewer,0;0.092222;0.184444;0.461111;0.737778,H2: deference and its rise with load
+GRID-2,two-way grid,beta0,reviewer,,0;0.2415;0.483;0.5575;0.632,rho_D,shared difficulty,0;0.201689;0.403379;0.605069;0.806758,"H3/P-iii with review (probit family; var_D for the Gamma sensitivity, ADR 0015 amendment 2)"
+GRID-3,two-way grid,m,reviewer,,1;1.415;1.83;2.745;3.66,beta0,reviewer,0;0.2415;0.483;0.5575;0.632,reviewer form
+GRID-4,two-way grid,P_scale,,,0.5;0.75;1;1.375;1.75,beta0,reviewer,0;0.2415;0.483;0.5575;0.632,"H1/P-iv: propagation under review; P_scale multiplies all P intensities, from the medium tier's range (0.10/0.20 to 0.35/0.20)"
+GRID-5,two-way grid,chi_event,classification rules,,0.02;0.035;0.05;0.0875;0.125,tau_AI,all AI tasks,0;0.5;1;2;3,H4/P-v
+SCEN-ROBUST,scenario,r0,global,,0.342,o,global,0.03415,"pre-specified reviewer (ADR 0019 decision 12): global r(rho) = r0 delta(rho) / delta(0), global o (corrected 2026-11-19, ADR 0020)"

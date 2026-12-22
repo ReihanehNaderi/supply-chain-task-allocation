@@ -1,0 +1,4 @@
+arm,threads,mean_errors_per_thread,variance_observed,variance_if_independent,mean_pairwise_correlation,ci_low,ci_high,errors_per_thread_distribution
+anthropic/claude-opus-5.5@anthropic,300,0.2533,0.2099,0.2132,-0.0176,-0.1137,0.0984,"{""0"": 227, ""1"": 70, ""2"": 3}"
+google/gemini-3.8-flash@google-ai-studio,300,0.2567,0.2182,0.2095,0.0375,-0.0516,0.1648,"{""0"": 227, ""1"": 69, ""2"": 4}"
+openai/gpt-6-luna@openai,300,0.3967,0.3070,0.3053,0.0022,-0.0468,0.0566,"{""0"": 190, ""1"": 102, ""2"": 7, ""3"": 1}"

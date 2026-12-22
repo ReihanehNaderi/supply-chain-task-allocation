@@ -1,0 +1,46 @@
+id,symbol,scope_type,scope,base,low,high,unit,reasoning,anchor,face_validity
+A01,k,decision_type,data-capture,12,6,30,fields per case,"an order of about three lines (item, quantity, date each) plus header fields (customer, ship-to, reference); only fields keyed or checked by a person count","V030-V035 are per field; ERPBench (V049, V074) gives the per-task error for comparison",yes
+A02,k,decision_type,document-generation,12,6,30,fields per case,"a delivery note, an invoice or a declaration data set of 10-30 fields, of which a person keys or checks about a dozen",as A01,yes
+A03,h0_overhead,decision_type,data-capture,3,1.5,6,minutes per case,"reading the source (an e-mail or a form), looking up the customer and items, saving; added to the sourced keying time",none,yes
+A04,h0_overhead,decision_type,document-generation,5,2.5,10,minutes per case,"assembling the shipment, the price list and the terms and checking totals; added to the sourced keying time",none,yes
+A05,hR_overhead,decision_type,data-capture,1,0.5,2,minutes per case,"opening the AI proposal, comparing it with the source, approving; added to the sourced checking time per field (V041)",none,yes
+A06,hR_overhead,decision_type,document-generation,1,0.5,2,minutes per case,as A05,none,yes
+A07,h0,decision_type,matching,4,2,8,minutes per case,"comparing purchase order, receipt and invoice line by line for a few lines, applying the tolerance rule; foreign invoices take longer",none,yes
+A08,h0,decision_type,availability,3,1.5,6,minutes per case,"checking stock, scheduled receipts and reservations for a few order lines and stating a date",none,yes
+A09,h0,decision_type,allocation,10,5,20,minutes per case,"allocating short stock across competing orders by priority class and fair share",none,yes
+A10,h0,decision_type,quantity,3,1.5,6,minutes per case,"reviewing or computing one order quantity from the stated policy (order-up-to, (s,S) or net requirements)",none,yes
+A11,h0,task,E2-07,10,5,20,minutes per case,"comparing a few carriers on price and arrival and booking one",none,yes
+A12,h0,task,E3-06,240,120,480,minutes per case,"prequalifying a supplier: checking certificates, capacity and knock-out criteria",none,yes
+A13,h0,task,E3-07,480,240,960,minutes per case,"evaluating offers on weighted criteria and selecting a supplier for a sourcing event",none,yes
+A14,h0,decision_type,policy-decision,5,2.5,10,minutes per case,"checking one return request or inspection result against the written policy",none,yes
+A15,h0,decision_type,classification,20,10,40,minutes per case,"classifying a new item in the CN: reading the description, the explanatory notes and earlier rulings",Grainger 2024 describes the work qualitatively (no time),yes
+A16,h0,decision_type,forecast,1,0.5,2,minutes per case,"reviewing one item-store forecast; most are accepted, exceptions take longer",none,yes
+A17,h0,decision_type,planning,120,60,240,minutes per case,"preparing one monthly supply plan for a product family",none,yes
+A18,h0,decision_type,scheduling,60,30,120,minutes per case,"building or revising one production schedule",none,yes
+A19,h0,decision_type,regulatory-assessment,240,120,480,minutes per case,"assessing one customs rule change and revising the affected classification rules",none,yes
+A20,eH,decision_type,matching,0.03,0.015,0.06,errors per case,"a routine check against documents; of the order of the ERPBench expert error per record task (0-0.05)",V074 (context for the level),yes
+A21,eH,decision_type,availability,0.03,0.015,0.06,errors per case,as A20,V074,yes
+A22,eH,decision_type,allocation,0.05,0.025,0.10,errors per case,"allocation under shortage involves conflicting priorities, so above the routine level",V074,yes
+A23,eH,decision_type,quantity,0.03,0.015,0.06,errors per case,"computing a quantity from a stated policy; routine level",V074,yes
+A24,eH,decision_type,selection,0.05,0.025,0.10,errors per case,"weighted multi-criteria choice; above the routine level",none,yes
+A25,eH,decision_type,policy-decision,0.03,0.015,0.06,errors per case,"applying a written policy to one case; routine level",V074,yes
+A26,eH,decision_type,forecast,0.20,0.10,0.40,errors per case,"share of forecasts biased beyond tolerance; judgmental adjustments are wrong in direction for 20-50% of adjusted forecasts (Fildes et al. 2009, Tables 5a-5b)",V006-V007 (context),yes
+A27,eH,decision_type,planning,0.10,0.05,0.20,errors per case,"a monthly supply plan with a material error; judgement-heavy",none,yes
+A28,eH,decision_type,scheduling,0.05,0.025,0.10,errors per case,"a schedule with an infeasible or late order; computation with judgement",none,yes
+A29,eH,decision_type,regulatory-assessment,0.10,0.05,0.20,errors per case,"a rule change misread or a revision missed; interpretive",none,yes
+A30,mu_frac,global,all M4 tasks,0,0,0.2,share of h0 per agent case,"monitoring of an autonomous agent by exception; zero in the base model (online supplement S1), up to a fifth of the manual time as a sampled audit",none,no
+A31,rho0,global,pool,0.7,0.5,0.9,share of pool capacity,"load at which deference starts to rise; no source (ADR 0019 decision 12)",none,no
+A32,beta_max,global,pool,0.8,0.632,0.95,probability,"cap of deference under overload; at least the highest deference measured at normal load (0.632)",V059,no
+A33,rho_normal,global,conversion,0.5,0.5,0.5,share of pool capacity,"normal operating load assumed for converting the reading-speed study into a slope s (ADR 0019 decision 12); the range of s carries the uncertainty",V026,no
+A34,var_S,global,S_A and S_B,0.1,0,0.4,variance (mean 1),"period-to-period drift specific to one model (S_A for the AI step, S_B for the agent); no measurement of drift across periods; Stage 5 repeat consistency (93-97% identical correctness) concerns single cases, not periods",none,no
+A35,chi_event,scenario,non-customs rules,0.10,0.05,0.40,share of codified rules,"share of a task's codified rules made wrong by one policy change outside customs (returns, tolerance)",none,yes
+A36,chi_event,scenario,classification rules,0.05,0.02,0.125,share of codified rules,"one nomenclature change event: an annual CN amendment invalidates about a third of the three-year window share; an HS edition more; the high end is the largest three-year window share",V079-V083,yes
+A37,tau_rules,scenario,all tasks,1,0,3,months,"lag until codified rules are updated after a change applies; can be zero for changes announced in advance (the CN 2027 amendment was published on 17 September 2026, data/raw/eurlex/cn-measures-2026-11-13.csv), weeks to months for rulings and measures",none,yes
+A38,tau_AI,scenario,all AI tasks,1,0,3,months,"lag until the AI step's context or knowledge base carries the new rule; Stage 5 shows that once the rule is in context the AI applies it (stage5-staleness.csv), the lag is organisational",stage5-staleness.csv,yes
+A39,tau_0,scenario,all manual work,0.5,0.25,1,months,"people adapt after a briefing or training",none,yes
+A40,gamma,scenario,exception surge,0.5,0.25,1.0,factor,"rise in M1 exceptions and M2 escalations during a regime change",none,yes
+A41,eta,scenario,loss increase,0.25,0.125,0.5,factor,"rise in loss per error during a regime change (penalties, delays)",none,yes
+A42,eAI_anchor,task,E1-01,,,,rule,"forecast: no Stage 5 archetype; anchored on A1 post-cutoff of the same arm, the only judgement archetype; base the point, low half, high twice (ADR 0019 decision 13)",A1 post_cutoff,yes
+A43,eAI_anchor,task,E3-03,,,,rule,"planning: as A42",A1 post_cutoff,yes
+A44,eAI_anchor,task,E3-11,,,,rule,"regulatory assessment: as A42; the closest measured task is customs classification",A1 post_cutoff,yes
+A45,eAI_anchor,task,E3-05,,,,rule,"scheduling: anchored on A5 allocate of the same arm; base the Wilson upper bound, low the point, high four times the base (ADR 0019 decision 13)",A5 allocate,yes

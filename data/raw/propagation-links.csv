@@ -1,0 +1,40 @@
+from_task,to_task,error_carried,mechanism,basis,locator,tier
+E1-01,E1-02,wrong forecast,the forecast is an input of the replenishment policy,assumption,,strong
+E1-02,E2-04,wrong order quantity,the retailer's order passes through the distributor's order entry and availability check into its replenishment signal (bullwhip),scor-workflow,S2.2; O2.2; O2.3 workflow diagrams; precedent Holland & Sodhi 2004 pp. 256-259,medium
+E1-03,E1-04,wrong receipt record,matching uses the goods receipt,scor-definition,S2.7 definition (invoice matching with receiving),medium
+E1-05,E1-06,wrongly accepted return,an accepted consumer return of a non-defective item becomes a wrong return request upstream,assumption,S4.1; S4.2 workflow diagrams,weak
+E1-06,E2-10,wrong return request,the distributor authorises on the basis of the request,scor-workflow,S4.2 workflow diagram (return authorisation request to R1.1),medium
+E2-01,E2-02,wrong order record,the availability check uses the validated order,scor-workflow,O2.2 workflow diagram (validated order to O2.3),strong
+E2-01,E2-08,wrong order record,shipping documents are produced from the order,assumption,,medium
+E2-01,E2-09,wrong order record,the invoice is produced from the order and its terms,assumption,,medium
+E2-02,E2-03,wrong promise,allocation uses the confirmed availability,scor-workflow,O2.3 workflow diagram (to O2.4),medium
+E2-02,E2-04,wrong availability picture,the replenishment signal comes from the availability check,scor-workflow,S2.2 workflow diagram (replenishment signal from O2.3),medium
+E2-04,E3-03,wrong order quantity,the distributor's orders enter the manufacturer's demand and supply plan (bullwhip),scor-workflow,P1.2 workflow diagram (order backlog to P1.2); P1.3 workflow diagram,medium
+E2-05,E2-06,wrong receipt record,matching uses the goods receipt,scor-definition,S2.7 definition (invoice matching with receiving),medium
+E2-07,E2-08,wrong carrier booking,shipping documents follow the transport schedule,scor-workflow,F2.6 workflow diagram (to F2.7); F2.8 workflow diagram (from F2.7),weak
+E2-08,E1-03,wrong shipping notice,the retailer books receipts against the distributor's shipping notice,assumption,S2.4 workflow diagram (scheduled receipts; product),medium
+E2-08,E2-09,wrong shipping documents,the invoice is triggered by the documented shipment,scor-workflow,F2.8 workflow diagram (to F2.9),medium
+E2-09,E1-04,wrong invoice,the retailer matches the distributor's invoice,scor-definition,S2.7 definition (invoice collection and matching),medium
+E2-10,E2-11,wrongly authorised return,the disposition is decided for every authorised return,scor-workflow,R1.1 workflow diagram (to R1.2); R1.5 workflow diagram (from R1.4),weak
+E2-11,E3-17,wrong disposition,a wrong decision to return upstream becomes a wrong return request to the manufacturer,assumption,the distributor's S4.2 step is not modelled separately,weak
+E3-01,E3-02,wrong order record,the availability check uses the validated order,scor-workflow,O2.2 workflow diagram (validated order to O2.3),strong
+E3-01,E3-15,wrong order record,shipping documents are produced from the order,assumption,,medium
+E3-01,E3-16,wrong order record,the invoice is produced from the order and its terms,assumption,,medium
+E3-02,E2-02,wrong confirmed date,the manufacturer's confirmation sets the distributor's scheduled receipts and so its promises,scor-workflow,S2.2 workflow diagram (scheduled receipts); O2.3 workflow diagram (anticipated inventory),weak
+E3-03,E3-04,wrong supply plan,material requirements are derived from the supply plan,assumption,P1.3; P3.2 workflow diagrams,strong
+E3-03,E3-05,wrong supply plan,the production schedule follows the plan,scor-workflow,T1.2 workflow diagram (S&OP plan to T1.2),strong
+E3-04,E3-08,wrong net requirement,purchase orders are released from the requirements,scor-workflow,S2.2 workflow diagram (sourcing plans to S2.2),strong
+E3-05,E3-08,wrong production schedule,order timing follows the production schedule,scor-workflow,S2.2 workflow diagram (production schedule to S2.2),weak
+E3-06,E3-07,wrong prequalification,selection is made from the prequalified list,scor-workflow,S1.6 workflow diagram (to S1.8); S1.9 workflow diagram,medium
+E3-07,E3-13,wrong supplier,a wrong supplier delivers more non-conforming lots,assumption,docs/model.md section 5 (wrong supplier choice),medium
+E3-07,E3-08,wrong supplier,a lead-time shift changes order timing,assumption,docs/model.md section 5 (wrong supplier choice),weak
+E3-10,E3-09,misclassification,the declaration carries the item's code,assumption,docs/model.md section 5 (HS misclassification),strong
+E3-11,E3-10,missed or misread rule change,stale rules misclassify every affected item,scor-workflow,OE8.2; OE8.3; OE2.2 workflow diagrams,strong
+E3-09,E3-12,wrong declaration,a clearance delay delays the receipt,assumption,,weak
+E3-09,E3-14,wrong declaration,wrong duty or customs charges enter the payment check,assumption,,weak
+E3-12,E3-13,wrong receipt record,inspection works on the booked receipt,scor-workflow,S2.5 workflow diagram (receipt verification from S2.4),weak
+E3-12,E3-14,wrong receipt record,matching uses the goods receipt,scor-definition,S2.7 definition (invoice matching with receiving),medium
+E3-13,E3-18,wrong acceptance decision,a rejected lot triggers a return request to the supplier,scor-workflow,S4.2 workflow diagram (defective product condition from S4.1),medium
+E3-15,E2-05,wrong shipping notice,the distributor books receipts against the manufacturer's shipping notice,assumption,S2.4 workflow diagram (scheduled receipts; product),medium
+E3-15,E3-16,wrong shipping documents,the invoice is triggered by the documented shipment,scor-workflow,F2.8 workflow diagram (to F2.9),medium
+E3-16,E2-06,wrong invoice,the distributor matches the manufacturer's invoice,scor-definition,S2.7 definition (invoice collection and matching),medium

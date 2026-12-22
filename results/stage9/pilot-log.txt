@@ -1,0 +1,94 @@
+﻿pilot started 11/22/2026 01:35:33 (R0 = 20)
+== pilot
+phase 1: 57 planning jobs on 6 workers
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+phase 2: 10200 replications in 510 groups on 6 workers
+simulation 103/10200 replications; 1.9 min
+simulation 229/10200 replications; 2.9 min
+simulation 398/10200 replications; 3.9 min
+simulation 478/10200 replications; 4.9 min
+simulation 584/10200 replications; 6.0 min
+simulation 686/10200 replications; 7.0 min
+simulation 836/10200 replications; 8.0 min
+simulation 1002/10200 replications; 9.0 min
+simulation 1163/10200 replications; 10.0 min
+simulation 1320/10200 replications; 11.0 min
+simulation 1486/10200 replications; 12.0 min
+simulation 1623/10200 replications; 13.0 min
+simulation 1723/10200 replications; 14.0 min
+simulation 1813/10200 replications; 15.1 min
+simulation 1916/10200 replications; 16.1 min
+simulation 2071/10200 replications; 17.1 min
+simulation 2154/10200 replications; 18.1 min
+simulation 2247/10200 replications; 19.1 min
+simulation 2346/10200 replications; 20.1 min
+simulation 2479/10200 replications; 21.1 min
+simulation 2650/10200 replications; 22.1 min
+simulation 2812/10200 replications; 23.1 min
+simulation 2976/10200 replications; 24.1 min
+simulation 3141/10200 replications; 25.1 min
+simulation 3288/10200 replications; 26.1 min
+simulation 3394/10200 replications; 27.1 min
+simulation 3478/10200 replications; 28.1 min
+simulation 3579/10200 replications; 29.1 min
+simulation 3727/10200 replications; 30.2 min
+simulation 3805/10200 replications; 31.2 min
+simulation 3896/10200 replications; 32.2 min
+simulation 3996/10200 replications; 33.2 min
+simulation 4104/10200 replications; 34.2 min
+simulation 4245/10200 replications; 35.2 min
+simulation 4384/10200 replications; 36.2 min
+simulation 4518/10200 replications; 37.2 min
+simulation 4654/10200 replications; 38.2 min
+simulation 4790/10200 replications; 39.2 min
+simulation 4926/10200 replications; 40.2 min
+simulation 5041/10200 replications; 41.2 min
+simulation 5122/10200 replications; 42.3 min
+simulation 5197/10200 replications; 43.3 min
+simulation 5282/10200 replications; 44.3 min
+simulation 5370/10200 replications; 45.3 min
+simulation 5460/10200 replications; 46.3 min
+simulation 5548/10200 replications; 47.3 min
+simulation 5644/10200 replications; 48.3 min
+simulation 5726/10200 replications; 49.3 min
+simulation 5803/10200 replications; 50.4 min
+simulation 5888/10200 replications; 51.4 min
+simulation 5975/10200 replications; 52.4 min
+simulation 6062/10200 replications; 53.4 min
+simulation 6149/10200 replications; 54.4 min
+simulation 6246/10200 replications; 55.4 min
+simulation 6326/10200 replications; 56.4 min
+simulation 6403/10200 replications; 57.4 min
+simulation 6486/10200 replications; 58.4 min
+simulation 6570/10200 replications; 59.4 min
+simulation 6656/10200 replications; 60.4 min
+simulation 6742/10200 replications; 61.4 min
+simulation 6837/10200 replications; 62.4 min
+simulation 7006/10200 replications; 63.5 min
+simulation 7176/10200 replications; 64.5 min
+simulation 7348/10200 replications; 65.5 min
+simulation 7519/10200 replications; 66.5 min
+simulation 7693/10200 replications; 67.5 min
+simulation 7871/10200 replications; 68.5 min
+simulation 8040/10200 replications; 69.5 min
+simulation 8214/10200 replications; 70.5 min
+simulation 8383/10200 replications; 71.5 min
+simulation 8559/10200 replications; 72.5 min
+simulation 8730/10200 replications; 73.5 min
+simulation 8904/10200 replications; 74.5 min
+simulation 9076/10200 replications; 75.5 min
+simulation 9210/10200 replications; 76.5 min
+simulation 9345/10200 replications; 77.5 min
+simulation 9479/10200 replications; 78.5 min
+simulation 9614/10200 replications; 79.5 min
+simulation 9750/10200 replications; 80.5 min
+simulation 9888/10200 replications; 81.5 min
+simulation 10025/10200 replications; 82.5 min
+simulation 10158/10200 replications; 83.5 min
+done: {'cells': 30, 'plan_jobs': 57, 'planning_failures': {}, 'replications': 10200, 'seconds_plan': 52.4, 'seconds_sim': 4976.9, 'retried': 0, 'crashed': 0}
+pilot finished 11/22/2026 02:59:26 (83.9 min)
+layer  groups  done  failed  failures  over_capacity  nonfinite_groups  invalid_reps  replications  sec_per_rep  plans  sec_per_plan
+pilot-A  252  252  0    48  0  0  5040  2.872  42  0.46
+pilot-B  90  90  0    16  0  0  1800  4.242  42  0.46
+pilot-C  168  168  0    0  0  0  3360  2.288  168  0.86
+R_A = 300 (capped); R_B = 300 (capped); R_C = 20  -> results\stage9\seed-rule.json

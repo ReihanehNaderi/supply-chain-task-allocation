@@ -1,0 +1,23 @@
+family,layers,measure,rows,minimum,maximum,better,equivalent,inconclusive,worse,with_approval
+Layer A,A,G,36,0.0007472250810294152,0.012988769134550087,,,,,
+Layer A,A,P8 against P6,36,,,5,29,2,0,
+Layer A reruns,robust-v1-A;robust-gamma-A,G,72,0.0006417835265267414,0.012988769134550087,,,,,
+Layer A reruns,robust-v1-A;robust-gamma-A,P8 against P6,72,,,5,65,2,0,
+Layer C,C;robust-v1-C;robust-gamma-C,G,2304,-0.006281267916375341,0.030147923276913777,,,,,
+Layer C,C;robust-v1-C;robust-gamma-C,P8 against P6,2304,,,225,1596,483,0,
+phase grids,grids,G,750,-0.0004179524510638111,0.024473357801544738,,,,,
+phase grids,grids,P8 against P6,750,,,16,527,207,0,
+one-at-a-time sweeps,oat,G,2036,-0.014082665071049646,0.06532103004171996,,,,,
+one-at-a-time sweeps,oat,P8 against P6,2036,,,21,1445,570,0,
+sensitivity cases,sensitivity,G,186,-0.00973883483659081,0.01626547767969632,,,,,
+sensitivity cases,sensitivity,P8 against P6,186,,,19,151,16,0,
+added runs,added,G,36,-0.0028630512235233428,0.012605734594818493,,,,,
+added runs,added,P8 against P6,36,,,2,34,0,0,
+Layer B,B,G,48,0.003797158941531894,0.07021690043408325,,,,,
+Layer B,B,P8 against P6,48,,,34,12,2,0,
+all families,,G,5468,-0.014082665071049646,0.07021690043408325,,,,,
+all families,,P8 against P6,5468,,,327,3859,1282,0,
+one-at-a-time sweeps,oat,largest change of G but the agent's fixed cost,838,,0.013683176974964696,,,,,
+regime-change grid,grids,P8 against P2 and P5-r,300,,,300,0,0,0,
+Layer C,C;robust-v1-C;robust-gamma-C,P8 plans with approval,1152,0,0,,,,,0
+mode map,modemap,P8 plans with approval,162,0,0,,,,,0

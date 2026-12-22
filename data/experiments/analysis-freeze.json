@@ -1,0 +1,12 @@
+{
+ "adr": "ADR 0022, decision 13",
+ "date": "2026-11-28",
+ "normalisation": "SHA-256 of the file with CRLF replaced by LF",
+ "files": {
+  "src/experiments/stats.py": "f5bf48af39e2fd7c013a6a72ce01a2d0f6b18599ee14434d6bee5b6f36aa775f",
+  "src/experiments/analysis.py": "a802ac0eaf4684b8eebadd501be75559af596bcf97f76dae17de877e4e2326f5",
+  "src/experiments/pilot.py": "b3c2bd4436697caecaeec5637a59e42e6e5aabcca2462e4b4ceadf7437e2ccca",
+  "scripts/analyze.py": "b0cdd06c27b48d483f759adbbcf0a8eb735a1b881178fc1f389ff958a5eb20e2"
+ },
+ "amendment": "ADR 0023, decision 2, option B (2026-11-28): src/experiments/analysis.py lines 457 and 476 loop over the sorted arm names (row order of boundary and rq2 only). The original freeze of 2026-11-21 (analysis.py 43bd23b8f23ff75773a208da4173a53474405dfc14664b4ae58858dbc2726d00) is in commit bf00fa9; the tables it produced are in results/stage9/analysis-original/."
+}

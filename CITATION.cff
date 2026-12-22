@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite the article and this package."
+type: software
+title: "Reproduction package: When is task-by-task design enough? Allocating interdependent supply chain tasks among workflows, AI agents and human approval"
+authors:
+  - family-names: "Naderi"
+    given-names: "Reihaneh"
+    orcid: "https://orcid.org/0009-0000-0215-6074"
+    affiliation: "LUT University"
+  - family-names: "Huiskonen"
+    given-names: "Janne"
+    orcid: "https://orcid.org/0000-0002-6716-470X"
+    affiliation: "LUT University"
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/ReihanehNaderi/supply-chain-task-allocation"
+keywords:
+  - task allocation
+  - generative AI
+  - human-in-the-loop
+  - supply chain risk
+  - conditional value-at-risk
+  - simulation
